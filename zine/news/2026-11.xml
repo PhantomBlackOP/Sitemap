@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/zine-animated-dailies-launch/</loc>
+    <lastmod>2026-11-29T09:34:37Z</lastmod>
+    <meta:title>From Still Images to Motion: Zine Animated Dailies Launches</meta:title>
+    <meta:published>2026-11-29T09:29:33Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#AIart", "#AnimatedDailies", "#Animation", "#SciFi", "DailyArt", "ZineMilestones"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/02/014.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/02/014-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/02/014.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/zine-completes-daily-storytelling-project/</loc>
     <lastmod>2026-11-26T21:44:53Z</lastmod>
     <meta:title>From Images to Stories: Zine Completes Its Daily Storytelling Project</meta:title>

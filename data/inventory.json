@@ -60,12 +60,12 @@
           "link": "https://zine.trevorion.io/category/uncategorised/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"robots\" content=\"max-image-preview:large, noindex\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/uncategorised/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/uncategorised\\/#listItem\",\"name\":\"Uncategorised\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/uncategorised\\/#listItem\",\"position\":2,\"name\":\"Uncategorised\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Uncategorised - zine.trevorion.io\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"robots\" content=\"noindex, max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/uncategorised/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/uncategorised\\/#listItem\",\"name\":\"Uncategorised\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/uncategorised\\/#listItem\",\"position\":2,\"name\":\"Uncategorised\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Uncategorised - zine.trevorion.io\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/uncategorised/",
         "description": "",
         "keywords": "",
-        "robots": "max-image-preview:large, noindex",
+        "robots": "noindex, max-image-preview:large",
         "schema": {
           "@context": "https://schema.org",
           "@graph": [
@@ -199,12 +199,12 @@
           "link": "https://zine.trevorion.io/category/system/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Classified\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large, noindex\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/system/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/system\\/#listItem\",\"name\":\"System Infrastructure\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/system\\/#listItem\",\"position\":2,\"name\":\"System Infrastructure\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"System Infrastructure - zine.trevorion.io\",\"description\":\"Classified\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Classified\" />\n\t<meta name=\"robots\" content=\"noindex, max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/system/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/system\\/#listItem\",\"name\":\"System Infrastructure\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/system\\/#listItem\",\"position\":2,\"name\":\"System Infrastructure\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"System Infrastructure - zine.trevorion.io\",\"description\":\"Classified\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/system/",
         "description": "Classified",
         "keywords": "",
-        "robots": "max-image-preview:large, noindex",
+        "robots": "noindex, max-image-preview:large",
         "schema": {
           "@context": "https://schema.org",
           "@graph": [
@@ -339,12 +339,12 @@
           "link": "https://zine.trevorion.io/category/news/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion’s projects.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large, noindex\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/news/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/news\\/#listItem\",\"name\":\"Zine News\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/news\\/#listItem\",\"position\":2,\"name\":\"Zine News\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Zine News - zine.trevorion.io\",\"description\":\"Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion\\u2019s projects.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion’s projects.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/news/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/news\\/#listItem\",\"name\":\"Zine News\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/news\\/#listItem\",\"position\":2,\"name\":\"Zine News\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Zine News - zine.trevorion.io\",\"description\":\"Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion\\u2019s projects.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/news/",
         "description": "Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion’s projects.",
         "keywords": "",
-        "robots": "max-image-preview:large, noindex",
+        "robots": "max-image-preview:large",
         "schema": {
           "@context": "https://schema.org",
           "@graph": [
@@ -423,7 +423,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 60,
+      "count": 63,
       "description": "Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion's projects.",
       "id": 137,
       "link": "https://zine.trevorion.io/category/news/",
@@ -479,12 +479,12 @@
           "link": "https://zine.trevorion.io/category/advert/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"TeePublic is a marketplace for independent creators, paying artists since 2013. Purchases directly support them. Explore over 1.2 million designs across 75+ products including tees, hoodies, stickers, mugs, phone cases, and tapestries. Quality matters, backed by 15 years of production standards and customer ratings. Art meets community, profit, and passion.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large, noindex\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/advert/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/advert\\/#listItem\",\"name\":\"TeePublic Advert\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/advert\\/#listItem\",\"position\":2,\"name\":\"TeePublic Advert\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"TeePublic Advert - zine.trevorion.io\",\"description\":\"TeePublic is a marketplace for independent creators, paying artists since 2013. Purchases directly support them. Explore over 1.2 million designs across 75+ products including tees, hoodies, stickers, mugs, phone cases, and tapestries. Quality matters, backed by 15 years of production standards and customer ratings. Art meets community, profit, and passion.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"TeePublic is a marketplace for independent creators, paying artists since 2013. Purchases directly support them. Explore over 1.2 million designs across 75+ products including tees, hoodies, stickers, mugs, phone cases, and tapestries. Quality matters, backed by 15 years of production standards and customer ratings. Art meets community, profit, and passion.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/advert/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/advert\\/#listItem\",\"name\":\"TeePublic Advert\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/advert\\/#listItem\",\"position\":2,\"name\":\"TeePublic Advert\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"TeePublic Advert - zine.trevorion.io\",\"description\":\"TeePublic is a marketplace for independent creators, paying artists since 2013. Purchases directly support them. Explore over 1.2 million designs across 75+ products including tees, hoodies, stickers, mugs, phone cases, and tapestries. Quality matters, backed by 15 years of production standards and customer ratings. Art meets community, profit, and passion.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/advert/",
         "description": "TeePublic is a marketplace for independent creators, paying artists since 2013. Purchases directly support them. Explore over 1.2 million designs across 75+ products including tees, hoodies, stickers, mugs, phone cases, and tapestries. Quality matters, backed by 15 years of production standards and customer ratings. Art meets community, profit, and passion.",
         "keywords": "",
-        "robots": "max-image-preview:large, noindex",
+        "robots": "max-image-preview:large",
         "schema": {
           "@context": "https://schema.org",
           "@graph": [
@@ -619,7 +619,7 @@
           "link": "https://zine.trevorion.io/category/comic/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it’s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/comic/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/comic\\/#listItem\",\"name\":\"Comics &amp; Memes\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/comic\\/#listItem\",\"position\":2,\"name\":\"Comics &amp; Memes\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Comics & Memes - zine.trevorion.io\",\"description\":\"A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it\\u2019s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it’s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/comic/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/comic\\/#listItem\",\"name\":\"Comics &amp; Memes\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/comic\\/#listItem\",\"position\":2,\"name\":\"Comics &amp; Memes\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Comics & Memes - zine.trevorion.io\",\"description\":\"A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it\\u2019s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/comic/",
         "description": "A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it’s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.",
@@ -703,7 +703,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 19,
+      "count": 20,
       "description": "A collection of original webcomics, anime-inspired memes, and the fan-favorite Papa Pun! series. Whether it’s sharp satire, nostalgic references, or painfully perfect puns, each panel is crafted to entertain fans of anime, gaming, and internet culture. Explore visual gags, chibi-style illustrations, and punchlines that bridge dad jokes with otaku energy.",
       "id": 649,
       "link": "https://zine.trevorion.io/category/comic/",
@@ -759,7 +759,7 @@
           "link": "https://zine.trevorion.io/category/daily/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/daily/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/daily\\/#listItem\",\"name\":\"Daily Anime AI Image\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/daily\\/#listItem\",\"position\":2,\"name\":\"Daily Anime AI Image\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Daily Anime AI Image - zine.trevorion.io\",\"description\":\"Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/daily/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/daily\\/#listItem\",\"name\":\"Daily Anime AI Image\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/daily\\/#listItem\",\"position\":2,\"name\":\"Daily Anime AI Image\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Daily Anime AI Image - zine.trevorion.io\",\"description\":\"Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/daily/",
         "description": "Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.",
@@ -843,7 +843,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 710,
+      "count": 716,
       "description": "Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.",
       "id": 8,
       "link": "https://zine.trevorion.io/category/daily/",
@@ -899,7 +899,7 @@
           "link": "https://zine.trevorion.io/category/article/"
         }
       ],
-      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.5.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Trevorion’s cosmic dispatches explore anime, AI, and media through myth-infused, rebellious clarity. No clickbait—just deep dives into digital avatars, meme culture, and AGI. If you seek substance over spectacle, insight over hype, this curated collection delivers fire-forged thought from solitude and vision.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/article/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.5.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/article\\/#listItem\",\"name\":\"Anime &amp; AI Articles\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/article\\/#listItem\",\"position\":2,\"name\":\"Anime &amp; AI Articles\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Anime & AI Articles - zine.trevorion.io\",\"description\":\"Trevorion\\u2019s cosmic dispatches explore anime, AI, and media through myth-infused, rebellious clarity. No clickbait\\u2014just deep dives into digital avatars, meme culture, and AGI. If you seek substance over spectacle, insight over hype, this curated collection delivers fire-forged thought from solitude and vision.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.1 - aioseo.com -->\n\t<meta name=\"description\" content=\"Trevorion’s cosmic dispatches explore anime, AI, and media through myth-infused, rebellious clarity. No clickbait—just deep dives into digital avatars, meme culture, and AGI. If you seek substance over spectacle, insight over hype, this curated collection delivers fire-forged thought from solitude and vision.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/article/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.1\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/article\\/#listItem\",\"name\":\"Anime &amp; AI Articles\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/article\\/#listItem\",\"position\":2,\"name\":\"Anime &amp; AI Articles\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Anime & AI Articles - zine.trevorion.io\",\"description\":\"Trevorion\\u2019s cosmic dispatches explore anime, AI, and media through myth-infused, rebellious clarity. No clickbait\\u2014just deep dives into digital avatars, meme culture, and AGI. If you seek substance over spectacle, insight over hype, this curated collection delivers fire-forged thought from solitude and vision.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
       "aioseo_head_json": {
         "canonical_url": "https://zine.trevorion.io/category/article/",
         "description": "Trevorion’s cosmic dispatches explore anime, AI, and media through myth-infused, rebellious clarity. No clickbait—just deep dives into digital avatars, meme culture, and AGI. If you seek substance over spectacle, insight over hype, this curated collection delivers fire-forged thought from solitude and vision.",
@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-11-28T11:16:52Z",
+  "last_sync": "2026-11-29T11:25:53Z",
   "pages": {
     "120": {
       "date_gmt": "2025-08-19T03:50:57",
@@ -6215,6 +6215,59 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-960x640.png",
       "title": {
         "rendered": "696: Crimson Crossing ☔🚦"
+      }
+    },
+    "24094": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-11-28T11:30:00",
+      "featured_media": 24095,
+      "id": 24094,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤.png",
+      "link": "https://zine.trevorion.io/20261128-1/",
+      "modified_gmt": "2026-11-28T19:34:07",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤-225x150.png",
+      "slug": "20261128-1",
+      "status": "publish",
+      "tags": [
+        3101,
+        12033,
+        2449,
+        12036,
+        12037,
+        12034,
+        12035
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤-960x640.png",
+      "title": {
+        "rendered": "697: Cocktail Hour 🍸🖤"
+      }
+    },
+    "24104": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-11-29T09:29:33",
+      "featured_media": 5707,
+      "id": 24104,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014.png",
+      "link": "https://zine.trevorion.io/zine-animated-dailies-launch/",
+      "modified_gmt": "2026-11-29T09:34:37",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-225x150.png",
+      "slug": "zine-animated-dailies-launch",
+      "status": "publish",
+      "tags": [
+        1359,
+        12038,
+        872,
+        33,
+        12026,
+        12029
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png",
+      "title": {
+        "rendered": "From Still Images to Motion: Zine Animated Dailies Launches"
       }
     },
     "2415": {
@@ -15197,10 +15250,10 @@
       "featured_media": 5703,
       "id": 5704,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/012.png",
-      "link": "https://zine.trevorion.io/20250112-1-2/",
-      "modified_gmt": "2026-11-25T20:57:39",
+      "link": "https://zine.trevorion.io/20250112-1/",
+      "modified_gmt": "2026-11-29T07:08:54",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/012-225x150.png",
-      "slug": "20250112-1-2",
+      "slug": "20250112-1",
       "status": "publish",
       "tags": [
         2980,
@@ -15220,10 +15273,10 @@
       "featured_media": 5705,
       "id": 5706,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/013.png",
-      "link": "https://zine.trevorion.io/20250113-1-2/",
-      "modified_gmt": "2026-11-25T20:57:34",
+      "link": "https://zine.trevorion.io/20250113-1/",
+      "modified_gmt": "2026-11-29T07:09:32",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/013-225x150.png",
-      "slug": "20250113-1-2",
+      "slug": "20250113-1",
       "status": "publish",
       "tags": [
         2982,
@@ -15243,17 +15296,17 @@
       "featured_media": 5707,
       "id": 5708,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014.png",
-      "link": "https://zine.trevorion.io/20250114-1-2/",
-      "modified_gmt": "2026-11-25T19:50:40",
+      "link": "https://zine.trevorion.io/20250114-1/",
+      "modified_gmt": "2026-11-29T09:27:59",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-225x150.png",
-      "slug": "20250114-1-2",
+      "slug": "20250114-1",
       "status": "publish",
       "tags": [
         2985,
         33,
         2987
       ],
-      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-853x640.png",
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png",
       "title": {
         "rendered": "014: Carrier 🚢🌅"
       }
@@ -15266,10 +15319,10 @@
       "featured_media": 5709,
       "id": 5710,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/015.png",
-      "link": "https://zine.trevorion.io/20250115-1-2/",
-      "modified_gmt": "2026-11-25T19:50:34",
+      "link": "https://zine.trevorion.io/20250115-1/",
+      "modified_gmt": "2026-11-29T07:10:09",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/015-225x150.png",
-      "slug": "20250115-1-2",
+      "slug": "20250115-1",
       "status": "publish",
       "tags": [
         2988,
@@ -15289,10 +15342,10 @@
       "featured_media": 5711,
       "id": 5712,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/016.png",
-      "link": "https://zine.trevorion.io/20250116-1-2/",
-      "modified_gmt": "2026-11-25T19:50:30",
+      "link": "https://zine.trevorion.io/20250116-1/",
+      "modified_gmt": "2026-11-29T07:10:39",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/016-225x150.png",
-      "slug": "20250116-1-2",
+      "slug": "20250116-1",
       "status": "publish",
       "tags": [
         2993,
@@ -23735,6 +23788,30 @@
     "12032": {
       "id": 12032,
       "name": "#RedUmbrella"
+    },
+    "12033": {
+      "id": 12033,
+      "name": "#BlackLace"
+    },
+    "12034": {
+      "id": 12034,
+      "name": "#MiniDress"
+    },
+    "12035": {
+      "id": 12035,
+      "name": "#Stiletto"
+    },
+    "12036": {
+      "id": 12036,
+      "name": "#Handbag"
+    },
+    "12037": {
+      "id": 12037,
+      "name": "#Martini"
+    },
+    "12038": {
+      "id": 12038,
+      "name": "#AnimatedDailies"
     },
     "1206": {
       "id": 1206,
