@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-11-29T11:25:53Z",
+  "last_sync": "2026-11-30T12:50:55Z",
   "pages": {
     "120": {
       "date_gmt": "2025-08-19T03:50:57",
@@ -6268,6 +6268,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png",
       "title": {
         "rendered": "From Still Images to Motion: Zine Animated Dailies Launches"
+      }
+    },
+    "24107": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-11-29T11:30:00",
+      "featured_media": 24108,
+      "id": 24107,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭.png",
+      "link": "https://zine.trevorion.io/20261129-1/",
+      "modified_gmt": "2026-11-29T19:09:40",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭-225x150.png",
+      "slug": "20261129-1",
+      "status": "publish",
+      "tags": [
+        12041,
+        12042,
+        12039,
+        12040,
+        12043
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭-960x640.png",
+      "title": {
+        "rendered": "698: Shopping Spree 🛍️👭"
       }
     },
     "2415": {
@@ -13748,7 +13773,7 @@
       "id": 5510,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/072.png",
       "link": "https://zine.trevorion.io/20250313-1/",
-      "modified_gmt": "2026-11-24T22:34:01",
+      "modified_gmt": "2026-11-30T04:55:27",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/072-225x150.png",
       "slug": "20250313-1",
       "status": "publish",
@@ -14353,7 +14378,7 @@
       "id": 5597,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/037.png",
       "link": "https://zine.trevorion.io/20250206-1/",
-      "modified_gmt": "2026-11-25T08:55:02",
+      "modified_gmt": "2026-11-30T10:05:39",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/037-225x150.png",
       "slug": "20250206-1",
       "status": "publish",
@@ -15293,12 +15318,12 @@
         8
       ],
       "date_gmt": "2025-01-14T11:30:00",
-      "featured_media": 5707,
+      "featured_media": 24115,
       "id": 5708,
-      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014.png",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅.png",
       "link": "https://zine.trevorion.io/20250114-1/",
-      "modified_gmt": "2026-11-29T09:27:59",
-      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-225x150.png",
+      "modified_gmt": "2026-11-30T10:09:09",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅-225x150.png",
       "slug": "20250114-1",
       "status": "publish",
       "tags": [
@@ -15306,7 +15331,7 @@
         33,
         2987
       ],
-      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png",
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅-853x640.png",
       "title": {
         "rendered": "014: Carrier 🚢🌅"
       }
@@ -23812,6 +23837,26 @@
     "12038": {
       "id": 12038,
       "name": "#AnimatedDailies"
+    },
+    "12039": {
+      "id": 12039,
+      "name": "#GirlsDayOut"
+    },
+    "12040": {
+      "id": 12040,
+      "name": "#ShoppingBags"
+    },
+    "12041": {
+      "id": 12041,
+      "name": "#BestFriends"
+    },
+    "12042": {
+      "id": 12042,
+      "name": "#Fashion"
+    },
+    "12043": {
+      "id": 12043,
+      "name": "#ShoppingMall"
     },
     "1206": {
       "id": 1206,
