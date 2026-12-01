@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-11-30T12:50:55Z",
+  "last_sync": "2026-12-01T20:18:56Z",
   "pages": {
     "120": {
       "date_gmt": "2025-08-19T03:50:57",
@@ -1165,7 +1165,7 @@
       "date_gmt": "2026-04-25T09:19:36",
       "id": 6677,
       "link": "https://zine.trevorion.io/copyright-usage-policy/",
-      "modified_gmt": "2026-11-04T23:06:57",
+      "modified_gmt": "2026-12-01T00:20:30",
       "slug": "copyright-usage-policy",
       "status": "publish",
       "title": {
@@ -6293,6 +6293,261 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭-960x640.png",
       "title": {
         "rendered": "698: Shopping Spree 🛍️👭"
+      }
+    },
+    "24118": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-11-30T11:30:00",
+      "featured_media": 24119,
+      "id": 24118,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/699-Fiddler-Crab-🦀🌿.png",
+      "link": "https://zine.trevorion.io/20261130-1/",
+      "modified_gmt": "2026-11-30T18:26:33",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/699-Fiddler-Crab-🦀🌿-225x150.png",
+      "slug": "20261130-1",
+      "status": "publish",
+      "tags": [
+        4366,
+        12044,
+        12047,
+        12048,
+        12045,
+        12046
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/699-Fiddler-Crab-🦀🌿-960x640.png",
+      "title": {
+        "rendered": "699: Fiddler Crab 🦀🌿"
+      }
+    },
+    "24125": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:32:00",
+      "featured_media": 24126,
+      "id": 24125,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Beyond-Our-World-🪐✨.png",
+      "link": "https://zine.trevorion.io/20261201-2/",
+      "modified_gmt": "2026-12-01T20:18:05",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Beyond-Our-World-🪐✨-225x150.png",
+      "slug": "20261201-2",
+      "status": "publish",
+      "tags": [
+        12051,
+        12054,
+        12052,
+        12053,
+        12050,
+        12049
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Beyond-Our-World-🪐✨-960x640.png",
+      "title": {
+        "rendered": "700: Beyond Our World 🪐✨"
+      }
+    },
+    "24128": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:33:00",
+      "featured_media": 24129,
+      "id": 24128,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Sylveon-🎀🦋.png",
+      "link": "https://zine.trevorion.io/20261201-3/",
+      "modified_gmt": "2026-12-01T19:29:33",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Sylveon-🎀🦋-225x150.png",
+      "slug": "20261201-3",
+      "status": "publish",
+      "tags": [
+        12056,
+        10676,
+        12057,
+        12055,
+        177
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Sylveon-🎀🦋-960x640.png",
+      "title": {
+        "rendered": "700: Sylveon 🎀🦋"
+      }
+    },
+    "24131": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:34:00",
+      "featured_media": 24132,
+      "id": 24131,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Divine-Empress-👑🐉.png",
+      "link": "https://zine.trevorion.io/20261201-4/",
+      "modified_gmt": "2026-12-01T19:35:19",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Divine-Empress-👑🐉-225x150.png",
+      "slug": "20261201-4",
+      "status": "publish",
+      "tags": [
+        12060,
+        12063,
+        12059,
+        12062,
+        12058,
+        12061
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Divine-Empress-👑🐉-960x640.png",
+      "title": {
+        "rendered": "700: Divine Empress 👑🐉"
+      }
+    },
+    "24134": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:35:00",
+      "featured_media": 24135,
+      "id": 24134,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Shinkansen-N700S-🚅🗻.png",
+      "link": "https://zine.trevorion.io/20261201-5/",
+      "modified_gmt": "2026-12-01T19:38:13",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Shinkansen-N700S-🚅🗻-225x150.png",
+      "slug": "20261201-5",
+      "status": "publish",
+      "tags": [
+        12064,
+        12067,
+        12068,
+        12066,
+        12065
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Shinkansen-N700S-🚅🗻-960x640.png",
+      "title": {
+        "rendered": "700: Shinkansen N700S 🚅🗻"
+      }
+    },
+    "24137": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:36:00",
+      "featured_media": 24138,
+      "id": 24137,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Song-of-God-🪷📿.png",
+      "link": "https://zine.trevorion.io/20261201-6/",
+      "modified_gmt": "2026-12-01T19:41:51",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Song-of-God-🪷📿-225x150.png",
+      "slug": "20261201-6",
+      "status": "publish",
+      "tags": [
+        12070,
+        12069,
+        12074,
+        12071,
+        12072,
+        12073
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Song-of-God-🪷📿-960x640.png",
+      "title": {
+        "rendered": "700: The Song of God 🪷📿"
+      }
+    },
+    "24140": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:37:00",
+      "featured_media": 24141,
+      "id": 24140,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Seventh-Hokage-🍥🍃.png",
+      "link": "https://zine.trevorion.io/20261201-7/",
+      "modified_gmt": "2026-12-01T19:44:37",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Seventh-Hokage-🍥🍃-225x150.png",
+      "slug": "20261201-7",
+      "status": "publish",
+      "tags": [
+        12077,
+        12075,
+        12076,
+        286,
+        553
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Seventh-Hokage-🍥🍃-960x640.png",
+      "title": {
+        "rendered": "700: The Seventh Hokage 🍥🍃"
+      }
+    },
+    "24143": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:38:00",
+      "featured_media": 24144,
+      "id": 24143,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️.png",
+      "link": "https://zine.trevorion.io/20261201-8/",
+      "modified_gmt": "2026-12-01T19:47:26",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-225x150.png",
+      "slug": "20261201-8",
+      "status": "publish",
+      "tags": [
+        12081,
+        12080,
+        11980,
+        12079,
+        12078,
+        3628
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-960x640.png",
+      "title": {
+        "rendered": "700: BMW 700 Coupé 🚗🏔️"
+      }
+    },
+    "24146": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:30:00",
+      "featured_media": 24147,
+      "id": 24146,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭.png",
+      "link": "https://zine.trevorion.io/20261201-0/",
+      "modified_gmt": "2026-12-01T19:50:22",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭-225x150.png",
+      "slug": "20261201-0",
+      "status": "publish",
+      "tags": [
+        12083,
+        12085,
+        12082,
+        12084,
+        5588
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭-960x640.png",
+      "title": {
+        "rendered": "700: Let the Play Begin 🎄🎭"
+      }
+    },
+    "24149": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-01T11:31:00",
+      "featured_media": 24150,
+      "id": 24149,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌.png",
+      "link": "https://zine.trevorion.io/20261201-1/",
+      "modified_gmt": "2026-12-01T19:53:23",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌-225x150.png",
+      "slug": "20261201-1",
+      "status": "publish",
+      "tags": [
+        12087,
+        12083,
+        12086,
+        12084,
+        12088
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌-960x640.png",
+      "title": {
+        "rendered": "700: Christmas Card 🎄💌"
       }
     },
     "2415": {
@@ -23858,9 +24113,189 @@
       "id": 12043,
       "name": "#ShoppingMall"
     },
+    "12044": {
+      "id": 12044,
+      "name": "#Male"
+    },
+    "12045": {
+      "id": 12045,
+      "name": "#Ocypodidae"
+    },
+    "12046": {
+      "id": 12046,
+      "name": "#OversizedClaw"
+    },
+    "12047": {
+      "id": 12047,
+      "name": "#Mangrove"
+    },
+    "12048": {
+      "id": 12048,
+      "name": "#Mudflat"
+    },
+    "12049": {
+      "id": 12049,
+      "name": "#TOI700"
+    },
+    "12050": {
+      "id": 12050,
+      "name": "#TESS"
+    },
+    "12051": {
+      "id": 12051,
+      "name": "#Exoplanets"
+    },
+    "12052": {
+      "id": 12052,
+      "name": "#NASA"
+    },
+    "12053": {
+      "id": 12053,
+      "name": "#RedDwarf"
+    },
+    "12054": {
+      "id": 12054,
+      "name": "#HabitableZone"
+    },
+    "12055": {
+      "id": 12055,
+      "name": "#Pokédex700"
+    },
+    "12056": {
+      "id": 12056,
+      "name": "#Eeveelution"
+    },
+    "12057": {
+      "id": 12057,
+      "name": "#FairyType"
+    },
+    "12058": {
+      "id": 12058,
+      "name": "#WuZetian"
+    },
+    "12059": {
+      "id": 12059,
+      "name": "#DragonThrone"
+    },
     "1206": {
       "id": 1206,
       "name": "#Creativity"
+    },
+    "12060": {
+      "id": 12060,
+      "name": "#AD700"
+    },
+    "12061": {
+      "id": 12061,
+      "name": "#ZhouDynasty"
+    },
+    "12062": {
+      "id": 12062,
+      "name": "#Luoyang"
+    },
+    "12063": {
+      "id": 12063,
+      "name": "#China"
+    },
+    "12064": {
+      "id": 12064,
+      "name": "#BulletTrain"
+    },
+    "12065": {
+      "id": 12065,
+      "name": "#N700Supreme"
+    },
+    "12066": {
+      "id": 12066,
+      "name": "#MountFuji"
+    },
+    "12067": {
+      "id": 12067,
+      "name": "#CherryBlossoms"
+    },
+    "12068": {
+      "id": 12068,
+      "name": "#JRCentral"
+    },
+    "12069": {
+      "id": 12069,
+      "name": "#BhagavadGita"
+    },
+    "12070": {
+      "id": 12070,
+      "name": "#Arjuna"
+    },
+    "12071": {
+      "id": 12071,
+      "name": "#Krishna"
+    },
+    "12072": {
+      "id": 12072,
+      "name": "#Kurukshetra"
+    },
+    "12073": {
+      "id": 12073,
+      "name": "#Mahabharata"
+    },
+    "12074": {
+      "id": 12074,
+      "name": "#Hindu"
+    },
+    "12075": {
+      "id": 12075,
+      "name": "#HiddenLeaf"
+    },
+    "12076": {
+      "id": 12076,
+      "name": "#HokageRock"
+    },
+    "12077": {
+      "id": 12077,
+      "name": "#Chapter700"
+    },
+    "12078": {
+      "id": 12078,
+      "name": "#ScenicDrive"
+    },
+    "12079": {
+      "id": 12079,
+      "name": "#BoxerEngine"
+    },
+    "12080": {
+      "id": 12080,
+      "name": "#AlpineRoad"
+    },
+    "12081": {
+      "id": 12081,
+      "name": "#1960s"
+    },
+    "12082": {
+      "id": 12082,
+      "name": "#SantaHelper"
+    },
+    "12083": {
+      "id": 12083,
+      "name": "#Costume"
+    },
+    "12084": {
+      "id": 12084,
+      "name": "#SchoolPlay"
+    },
+    "12085": {
+      "id": 12085,
+      "name": "#InternationalSchool"
+    },
+    "12086": {
+      "id": 12086,
+      "name": "#HanaMizuno"
+    },
+    "12087": {
+      "id": 12087,
+      "name": "#Cardboard"
+    },
+    "12088": {
+      "id": 12088,
+      "name": "#SeasonalGreetings"
     },
     "121": {
       "id": 121,
