@@ -1,8 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261202-1/</loc>
+    <lastmod>2026-12-02T10:51:22Z</lastmod>
+    <meta:title>701: Hot Chocolate ☕🍫</meta:title>
+    <meta:published>2026-12-02T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Costume", "#HotCocoa", "#LucasAlmeida", "#Marshmallows", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261201-8/</loc>
-    <lastmod>2026-12-01T19:47:26Z</lastmod>
+    <lastmod>2026-12-01T20:54:59Z</lastmod>
     <meta:title>700: BMW 700 Coupé 🚗🏔️</meta:title>
     <meta:published>2026-12-01T11:38:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -16,7 +30,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-7/</loc>
-    <lastmod>2026-12-01T19:44:37Z</lastmod>
+    <lastmod>2026-12-01T20:47:53Z</lastmod>
     <meta:title>700: The Seventh Hokage 🍥🍃</meta:title>
     <meta:published>2026-12-01T11:37:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -30,7 +44,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-6/</loc>
-    <lastmod>2026-12-01T19:41:51Z</lastmod>
+    <lastmod>2026-12-01T20:47:55Z</lastmod>
     <meta:title>700: The Song of God 🪷📿</meta:title>
     <meta:published>2026-12-01T11:36:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -44,7 +58,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-5/</loc>
-    <lastmod>2026-12-01T19:38:13Z</lastmod>
+    <lastmod>2026-12-01T20:47:58Z</lastmod>
     <meta:title>700: Shinkansen N700S 🚅🗻</meta:title>
     <meta:published>2026-12-01T11:35:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -58,7 +72,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-4/</loc>
-    <lastmod>2026-12-01T19:35:19Z</lastmod>
+    <lastmod>2026-12-01T20:48:00Z</lastmod>
     <meta:title>700: Divine Empress 👑🐉</meta:title>
     <meta:published>2026-12-01T11:34:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -72,7 +86,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-3/</loc>
-    <lastmod>2026-12-01T19:29:33Z</lastmod>
+    <lastmod>2026-12-01T20:32:20Z</lastmod>
     <meta:title>700: Sylveon 🎀🦋</meta:title>
     <meta:published>2026-12-01T11:33:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -86,7 +100,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-2/</loc>
-    <lastmod>2026-12-01T20:18:05Z</lastmod>
+    <lastmod>2026-12-01T20:32:23Z</lastmod>
     <meta:title>700: Beyond Our World 🪐✨</meta:title>
     <meta:published>2026-12-01T11:32:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -100,7 +114,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-1/</loc>
-    <lastmod>2026-12-01T19:53:23Z</lastmod>
+    <lastmod>2026-12-01T21:16:00Z</lastmod>
     <meta:title>700: Christmas Card 🎄💌</meta:title>
     <meta:published>2026-12-01T11:31:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -114,7 +128,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-0/</loc>
-    <lastmod>2026-12-01T19:50:22Z</lastmod>
+    <lastmod>2026-12-01T21:16:05Z</lastmod>
     <meta:title>700: Let the Play Begin 🎄🎭</meta:title>
     <meta:published>2026-12-01T11:30:00Z</meta:published>
     <meta:category>Daily</meta:category>
