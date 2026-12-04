@@ -80,12 +80,6 @@
     <meta:published>2025-08-19T03:56:11Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
-  <!--search-->
-  <url>
-    <loc>https://zine.trevorion.io/search/</loc>
-    <meta:title>search</meta:title>
-    <meta:category>Page</meta:category>
-  </url>
   <!--Sitemap-->
   <url>
     <loc>https://zine.trevorion.io/sitemap/</loc>
@@ -94,11 +88,36 @@
     <meta:published>2026-10-07T09:15:17Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
-  <!--copyright-->
+  <!--Copyright & Usage Policy-->
   <url>
-    <loc>https://zine.trevorion.io/copyright/</loc>
+    <loc>https://zine.trevorion.io/copyright-usage-policy/</loc>
     <lastmod>2026-12-01T00:20:30Z</lastmod>
-    <meta:title>copyright</meta:title>
+    <meta:title>Copyright &amp; Usage Policy</meta:title>
+    <meta:published>2026-04-25T09:19:36Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
+  <!--Gamesroom-->
+  <url>
+    <loc>https://zine.trevorion.io/gamesroom/</loc>
+    <lastmod>2026-11-27T02:04:33Z</lastmod>
+    <meta:title>Gamesroom</meta:title>
+    <meta:published>2026-11-09T17:57:56Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
+  <!--Lyseth-->
+  <url>
+    <loc>https://zine.trevorion.io/lyseth/</loc>
+    <lastmod>2026-11-27T02:04:31Z</lastmod>
+    <meta:title>Lyseth</meta:title>
+    <meta:published>2026-11-09T17:26:15Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
+  <!--The Riftwalkers-->
+  <url>
+    <loc>https://zine.trevorion.io/the-riftwalkers/</loc>
+    <lastmod>2026-12-04T04:46:26Z</lastmod>
+    <meta:title>The Riftwalkers</meta:title>
+    <meta:published>2026-12-04T04:46:24Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
 </urlset>
