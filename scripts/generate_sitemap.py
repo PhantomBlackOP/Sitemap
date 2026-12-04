@@ -113,6 +113,7 @@ class Item:
     category: str | None = None
     period: str | None = None
     tags: tuple[str, ...] | None = None
+    tag_urls: tuple[str, ...] | None = None
     image: str | None = None
     thumbnail: str | None = None
     mosaic: str | None = None
@@ -460,7 +461,7 @@ def wp_inventory_full() -> tuple[
         "tags",
         {
             "hide_empty": "false",
-            "_fields": "id,name",
+            "_fields": "id,name,slug,link",
         },
     )
     tag_by_id = {
@@ -561,7 +562,10 @@ def wp_inventory_incremental(
     }
 
     missing_categories = category_ids - set(categories)
-    missing_tags = tag_ids - set(tags)
+    # Hydrate canonical term URLs for old cached tags as well as new/changed posts.
+    posts = merge_rows(state.get("posts"), changed_posts)
+    used_tag_ids = {int(tag_id) for post in posts for tag_id in (post.get("tags") or [])}
+    missing_tags = tag_ids | {tag_id for tag_id in used_tag_ids if not tags.get(tag_id, {}).get("link")}
     categories.update(
         fetch_terms_by_ids(
             "categories",
@@ -573,11 +577,9 @@ def wp_inventory_incremental(
         fetch_terms_by_ids(
             "tags",
             missing_tags,
-            "id,name",
+            "id,name,slug,link",
         )
     )
-
-    posts = merge_rows(state.get("posts"), changed_posts)
 
     if not posts:
         raise SitemapError(
@@ -801,7 +803,7 @@ def group_posts(
         loc = normalize_url(str(post.get("link") or ""))
         title = clean_title(post.get("title"))
 
-        tag_names = []
+        tag_names, tag_urls = [], []
         for tag_id in post.get("tags") or []:
             tag = tags.get(int(tag_id))
             if not tag:
@@ -810,7 +812,14 @@ def group_posts(
                 )
             tag_name = clean_title(tag.get("name"))
             if tag_name:
+                tag_url = str(tag.get("link") or "").strip()
+                parsed_tag = urlparse(tag_url)
+                if (parsed_tag.scheme != "https" or parsed_tag.netloc != "zine.trevorion.io"
+                        or not parsed_tag.path.startswith("/tag/") or parsed_tag.query
+                        or parsed_tag.fragment or any(c.isspace() for c in tag_url)):
+                    raise SitemapError(f"Missing or invalid canonical WordPress tag URL for tag {tag_id}: {tag_url}")
                 tag_names.append(tag_name)
+                tag_urls.append(tag_url)
 
         if not published or not loc or not title:
             raise SitemapError(
@@ -827,6 +836,7 @@ def group_posts(
                     title=title,
                     category=CATEGORY_LABELS[output],
                     tags=tuple(tag_names),
+                    tag_urls=tuple(tag_urls),
                     image=str(post.get("image_url") or "") or None,
                     thumbnail=str(post.get("thumbnail_url") or "") or None,
                     mosaic=str(post.get("mosaic_url") or "") or None,
@@ -1363,12 +1373,11 @@ def item_link_html(item: Item, show_meta: bool = True) -> str:
 
     if item.tags:
         tag_links = []
-        for tag in item.tags:
+        if not item.tag_urls or len(item.tags) != len(item.tag_urls):
+            raise SitemapError(f"Missing canonical tag URLs for {item.loc}")
+        for tag, canonical_tag_url in zip(item.tags, item.tag_urls):
             clean_tag = tag.lstrip("#")
-            tag_url = html.escape(
-                f"{ZINE_ROOT}/tag/{clean_tag.lower()}",
-                quote=True,
-            )
+            tag_url = html.escape(canonical_tag_url, quote=True)
             tag_links.append(
                 f'<a href="{tag_url}">#{html.escape(clean_tag)}</a>'
             )
