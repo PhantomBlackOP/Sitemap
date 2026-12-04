@@ -1122,6 +1122,47 @@ def write_urlset(
     print(f"✅ {path}: {count} URLs ({status})")
 
 
+def write_google_sitemap(groups: dict[str, list[Item]], page_map: dict[str, Item]) -> None:
+    """Flat, Zine-only search sitemap; preserve the rich hierarchical outputs."""
+    entries: dict[str, Item] = {}
+    for items in groups.values():
+        for item in items:
+            entries[item.loc] = item
+    # Include the public navigation pages, not search results, sitemap UI,
+    # account-only pages or filtered explore URLs.
+    for label, url in HOME_URLS:
+        if label in {"search", "sitemap", "profile"}:
+            continue
+        page = page_map.get(url.rstrip("/"))
+        if page:
+            entries.setdefault(page.loc, page)
+        elif label == "home":
+            entries.setdefault(url, Item(loc=url))
+    ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    root = ET.Element("urlset", xmlns=ns)
+    if not entries or not any(groups.values()) or len(entries) > 50000:
+        raise SitemapError("Invalid SEO sitemap inventory size")
+    for loc, item in sorted(entries.items()):
+        parsed = urlparse(loc)
+        if (parsed.scheme != "https" or parsed.netloc != "zine.trevorion.io"
+                or parsed.query or parsed.fragment):
+            raise SitemapError(f"Noncanonical SEO sitemap URL: {loc}")
+        node = ET.SubElement(root, "url")
+        ET.SubElement(node, "loc").text = loc
+        if item.lastmod and dt(item.lastmod):
+            ET.SubElement(node, "lastmod").text = item.lastmod
+        if item.image and item.image.startswith("https://"):
+            image_node = ET.SubElement(node, f"{{{IMAGE_NS}}}image")
+            ET.SubElement(image_node, f"{{{IMAGE_NS}}}loc").text = item.image
+    data = ET.tostring(root, encoding="utf-8", xml_declaration=True)
+    parsed_root = ET.fromstring(data)
+    if (len(data) > 52428800 or parsed_root.tag != f"{{{ns}}}urlset"
+            or len(parsed_root.findall(f"{{{ns}}}url")) != len(entries)):
+        raise SitemapError("SEO sitemap validation failed")
+    write_xml_if_changed(ROOT / "google.xml", root)
+    print(f"SEO google.xml: {len(entries)} unique Zine URLs")
+
+
 def write_explore(path: str, items: list[Item]) -> None:
     root = ET.Element(
         "urlset",
@@ -1551,7 +1592,7 @@ def validate(paths: list[str]) -> None:
     meta_category = f"{{{META_NS}}}category"
     meta_tags = f"{{{META_NS}}}tags"
 
-    all_paths = ["index.xml", "sitemap.xml", *TOP_LEVEL_OUTPUTS, *paths]
+    all_paths = ["index.xml", "sitemap.xml", "google.xml", *TOP_LEVEL_OUTPUTS, *paths]
     if len(all_paths) != len(set(all_paths)):
         raise SitemapError("Generated sitemap path list contains duplicates")
 
@@ -1734,6 +1775,7 @@ def main() -> int:
             groups,
             about,
         )
+        write_google_sitemap(groups, page_map)
         validate(generated_children)
 
         save_state(
