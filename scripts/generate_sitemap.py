@@ -63,9 +63,8 @@ HOME_URLS = (
     ("shop", f"{ZINE_ROOT}/shop/"),
     ("about", f"{ZINE_ROOT}/about/"),
     ("contact", f"{ZINE_ROOT}/contact/"),
-    ("search", f"{ZINE_ROOT}/search/"),
     ("sitemap", f"{ZINE_ROOT}/sitemap/"),
-    ("copyright", f"{ZINE_ROOT}/copyright/"),
+    ("copyright", f"{ZINE_ROOT}/copyright-usage-policy/"),
 )
 
 PROFILE_SECTIONS = {
@@ -1122,12 +1121,8 @@ def write_urlset(
     print(f"✅ {path}: {count} URLs ({status})")
 
 
-def write_google_sitemap(groups: dict[str, list[Item]], pages: list[dict]) -> None:
-    """Flat, Zine-only search sitemap; preserve the rich hierarchical outputs."""
-    entries: dict[str, Item] = {}
-    for items in groups.values():
-        for item in items:
-            entries[item.loc] = item
+def public_page_inventory(pages: list[dict]) -> dict[str, Item]:
+    """Shared current public page inventory for human and SEO sitemaps."""
     # Discover published pages automatically. Explicitly exclude utility,
     # account and administrator-testing routes even if accidentally published.
     excluded = {"account", "soulmate", "search", "wp-admin", "wp-login.php"}
@@ -1147,7 +1142,16 @@ def write_google_sitemap(groups: dict[str, list[Item]], pages: list[dict]) -> No
         if any(segment in excluded for segment in segments):
             continue
         eligible.append(page)
-    for page in page_inventory(eligible).values():
+    return page_inventory(eligible)
+
+
+def write_google_sitemap(groups: dict[str, list[Item]], pages: list[dict]) -> None:
+    """Flat, Zine-only search sitemap; preserve the rich hierarchical outputs."""
+    entries: dict[str, Item] = {}
+    for items in groups.values():
+        for item in items:
+            entries[item.loc] = item
+    for page in public_page_inventory(pages).values():
         entries.setdefault(page.loc, page)
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     root = ET.Element("urlset", xmlns=ns)
@@ -1469,53 +1473,21 @@ def write_html_ui(
         if urlparse(item.loc).netloc.lower() != "zine.trevorion.io"
     ]
 
-    zine = zine_home_map(home)
-    required = (
-        "/",
-        "/profile",
-        "/explore",
-        "/news",
-        "/articles",
-        "/archive",
-        "/comics",
-        "/shop",
-        "/about",
-        "/contact",
-        "/search",
-        "/sitemap",
-        "/copyright",
-    )
-    missing = [path for path in required if path not in zine]
-    if missing:
-        raise SitemapError(
-            "Human sitemap UI is missing Zine navigation entries: "
-            + ", ".join(missing)
-        )
-
-    zine_rows = [
-        item_html(zine["/"]),
-        details_branch(zine["/profile"], page_tree_html(profile)),
-        details_branch(zine["/explore"], explore_tree_html(explore)),
-        details_branch(zine["/news"], monthly_tree_html(groups["news"])),
-        details_branch(
-            zine["/articles"],
-            monthly_tree_html(groups["articles"]),
-        ),
-        details_branch(
-            zine["/archive"],
-            monthly_tree_html(groups["archive"]),
-        ),
-        details_branch(
-            zine["/comics"],
-            monthly_tree_html(groups["comics"]),
-        ),
-        details_branch(zine["/shop"], monthly_tree_html(groups["shop"])),
-        details_branch(zine["/about"], page_tree_html(about)),
-        item_html(zine["/contact"]),
-        item_html(zine["/search"]),
-        item_html(zine["/sitemap"]),
-        item_html(zine["/copyright"]),
-    ]
+    branches = {
+        "/profile": lambda: page_tree_html(profile),
+        "/explore": lambda: explore_tree_html(explore),
+        "/news": lambda: monthly_tree_html(groups["news"]),
+        "/articles": lambda: monthly_tree_html(groups["articles"]),
+        "/archive": lambda: monthly_tree_html(groups["archive"]),
+        "/comics": lambda: monthly_tree_html(groups["comics"]),
+        "/shop": lambda: monthly_tree_html(groups["shop"]),
+        "/about": lambda: page_tree_html(about),
+    }
+    zine_rows = []
+    for item in home:
+        path = urlparse(item.loc).path.rstrip("/") or "/"
+        branch = branches.get(path)
+        zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
 
     body = (
         '<details class="group">'
@@ -1729,10 +1701,15 @@ def main() -> int:
         page_map = page_inventory(pages)
         groups = group_posts(posts, categories, tags)
 
-        home = [
-            page_item(label, url, page_map)
-            for label, url in HOME_URLS
-        ]
+        public_pages = public_page_inventory(pages)
+        # Keep the familiar navigation order; append newly published pages.
+        # The preferred order is not an inclusion allowlist.
+        ordered_paths = [url.rstrip("/") for _, url in HOME_URLS]
+        home = [public_pages[key] for key in ordered_paths if key in public_pages]
+        home.extend(sorted(
+            (item for key, item in public_pages.items() if key not in ordered_paths),
+            key=lambda item: ((item.title or "").casefold(), item.loc),
+        ))
 
         profile = [
             (
