@@ -1387,7 +1387,7 @@ def details_branch(
     css_class: str = "branch",
 ) -> str:
     return (
-        f'<li class="{css_class}"><details>'
+        f'<li class="{css_class}"><details open>'
         f"<summary>{item_link_html(item)}</summary>"
         f"{children_html}"
         "</details></li>"
@@ -1403,7 +1403,7 @@ def explore_tree_html(items: list[Item]) -> str:
     parts = ['<ul class="tree nested">']
     for year in sorted(years, reverse=True):
         parts.append(
-            f'<li class="branch"><details><summary>{html.escape(year)}</summary><ul>'
+            f'<li class="branch"><details open><summary>{html.escape(year)}</summary><ul>'
         )
         for item in years[year]:
             parts.append(item_html(item))
@@ -1426,12 +1426,12 @@ def monthly_tree_html(items: list[Item]) -> str:
     parts = ['<ul class="tree nested">']
     for year in sorted(years, reverse=True):
         parts.append(
-            f'<li class="branch"><details><summary>{year}</summary><ul>'
+            f'<li class="branch"><details open><summary>{year}</summary><ul>'
         )
         for month in sorted(years[year], reverse=True):
             month_items = years[year][month]
             parts.append(
-                '<li class="branch"><details>'
+                '<li class="branch"><details open>'
                 f'<summary>{calendar.month_name[month]} '
                 f'<span class="count">({len(month_items)})</span></summary><ul>'
             )
@@ -1504,12 +1504,12 @@ def write_html_ui(
             zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
 
     body = (
-        '<details class="group">'
+        '<details class="group" open>'
         '<summary class="group-title">Trevorion</summary>'
         '<ul class="tree">'
         + "".join(item_html(item) for item in web_items)
         + "</ul></details>"
-        '<details class="group">'
+        '<details class="group" open>'
         '<summary class="group-title">Zine</summary>'
         '<ul class="tree">'
         + "".join(zine_rows)
