@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-04T03:50:45Z",
+  "last_sync": "2026-12-04T05:06:10Z",
   "pages": {
     "120": {
       "date_gmt": "2025-08-19T03:50:57",
@@ -1148,6 +1148,17 @@
       "status": "publish",
       "title": {
         "rendered": "Gamesroom"
+      }
+    },
+    "24218": {
+      "date_gmt": "2026-12-04T04:46:24",
+      "id": 24218,
+      "link": "https://zine.trevorion.io/the-riftwalkers/",
+      "modified_gmt": "2026-12-04T04:46:26",
+      "slug": "the-riftwalkers",
+      "status": "publish",
+      "title": {
+        "rendered": "The Riftwalkers"
       }
     },
     "6642": {
