@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/zine-monthly-review-november-2026/</loc>
+    <lastmod>2026-12-04T10:19:20Z</lastmod>
+    <meta:title>Zine Monthly Review – November 2026</meta:title>
+    <meta:published>2026-11-30T12:00:00Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#DailyAnimeArt", "#DailyStorytelling", "#MonthlyReview", "#November2026"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/zine-animated-dailies-launch/</loc>
     <lastmod>2026-11-29T09:34:37Z</lastmod>
     <meta:title>From Still Images to Motion: Zine Animated Dailies Launches</meta:title>
