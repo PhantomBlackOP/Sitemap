@@ -994,9 +994,12 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-04T05:06:10Z",
+  "last_sync": "2026-12-04T06:06:57Z",
   "pages": {
     "120": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:50:57",
       "id": 120,
       "link": "https://zine.trevorion.io/",
@@ -1008,6 +1011,9 @@
       }
     },
     "122": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:51:29",
       "id": 122,
       "link": "https://zine.trevorion.io/profile/",
@@ -1019,6 +1025,9 @@
       }
     },
     "124": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:51:51",
       "id": 124,
       "link": "https://zine.trevorion.io/explore/",
@@ -1030,6 +1039,9 @@
       }
     },
     "126": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:52:23",
       "id": 126,
       "link": "https://zine.trevorion.io/news/",
@@ -1041,6 +1053,9 @@
       }
     },
     "128": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:52:50",
       "id": 128,
       "link": "https://zine.trevorion.io/articles/",
@@ -1052,6 +1067,9 @@
       }
     },
     "130": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:55:18",
       "id": 130,
       "link": "https://zine.trevorion.io/shop/",
@@ -1063,6 +1081,9 @@
       }
     },
     "132": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:55:45",
       "id": 132,
       "link": "https://zine.trevorion.io/about/",
@@ -1074,6 +1095,9 @@
       }
     },
     "134": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:56:11",
       "id": 134,
       "link": "https://zine.trevorion.io/contact/",
@@ -1085,6 +1109,9 @@
       }
     },
     "136": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2025-08-19T03:57:41",
       "id": 136,
       "link": "https://zine.trevorion.io/archive/",
@@ -1096,6 +1123,9 @@
       }
     },
     "16906": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-10-07T09:15:17",
       "id": 16906,
       "link": "https://zine.trevorion.io/sitemap/",
@@ -1106,18 +1136,10 @@
         "rendered": "Sitemap"
       }
     },
-    "20520": {
-      "date_gmt": "2026-11-04T23:17:32",
-      "id": 20520,
-      "link": "https://zine.trevorion.io/soulmate/",
-      "modified_gmt": "2026-11-04T23:17:33",
-      "slug": "soulmate",
-      "status": "publish",
-      "title": {
-        "rendered": "Soulmate Generator"
-      }
-    },
     "20523": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-10-29T09:45:07",
       "id": 20523,
       "link": "https://zine.trevorion.io/account/",
@@ -1129,6 +1151,9 @@
       }
     },
     "22894": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-11-09T17:26:15",
       "id": 22894,
       "link": "https://zine.trevorion.io/lyseth/",
@@ -1140,6 +1165,9 @@
       }
     },
     "22895": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-11-09T17:57:56",
       "id": 22895,
       "link": "https://zine.trevorion.io/gamesroom/",
@@ -1151,6 +1179,9 @@
       }
     },
     "24218": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-12-04T04:46:24",
       "id": 24218,
       "link": "https://zine.trevorion.io/the-riftwalkers/",
@@ -1162,6 +1193,9 @@
       }
     },
     "6642": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-04-25T04:47:23",
       "id": 6642,
       "link": "https://zine.trevorion.io/comics/",
@@ -1173,6 +1207,9 @@
       }
     },
     "6677": {
+      "content": {
+        "protected": false
+      },
       "date_gmt": "2026-04-25T09:19:36",
       "id": 6677,
       "link": "https://zine.trevorion.io/copyright-usage-policy/",
