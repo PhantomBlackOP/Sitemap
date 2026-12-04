@@ -65,6 +65,7 @@ HOME_URLS = (
     ("contact", f"{ZINE_ROOT}/contact/"),
     ("sitemap", f"{ZINE_ROOT}/sitemap/"),
     ("copyright", f"{ZINE_ROOT}/copyright-usage-policy/"),
+    ("account", f"{ZINE_ROOT}/account/"),
 )
 
 PROFILE_SECTIONS = {
@@ -1121,11 +1122,13 @@ def write_urlset(
     print(f"✅ {path}: {count} URLs ({status})")
 
 
-def public_page_inventory(pages: list[dict]) -> dict[str, Item]:
-    """Shared current public page inventory for human and SEO sitemaps."""
+def public_page_inventory(pages: list[dict], *, for_seo: bool = True) -> dict[str, Item]:
+    """Current public pages; member entry points are human navigation only."""
     # Discover published pages automatically. Explicitly exclude utility,
     # account and administrator-testing routes even if accidentally published.
-    excluded = {"account", "soulmate", "search", "wp-admin", "wp-login.php"}
+    excluded = {"soulmate", "search", "wp-admin", "wp-login.php"}
+    if for_seo:
+        excluded.add("account")
     eligible = []
     for page in pages:
         if page.get("status") != "publish":
@@ -1473,7 +1476,20 @@ def write_html_ui(
         if urlparse(item.loc).netloc.lower() != "zine.trevorion.io"
     ]
 
+    # These are actual client-side tabs in Zine Members account-tabs.js,
+    # not independent indexable URLs. Never put fragment links in google.xml.
+    account_tabs = [
+        Item(loc=f"{ZINE_ROOT}/account/#zs-tab-{key}", title=title)
+        for key, title in (
+            ("tarot", "Tarot"),
+            ("horoscope", "Horoscope"),
+            ("profile", "Profile"),
+            ("credentials", "Credentials"),
+            ("avatars", "Avatars"),
+        )
+    ]
     branches = {
+        "/account": lambda: page_tree_html(account_tabs),
         "/profile": lambda: page_tree_html(profile),
         "/explore": lambda: explore_tree_html(explore),
         "/news": lambda: monthly_tree_html(groups["news"]),
@@ -1701,7 +1717,7 @@ def main() -> int:
         page_map = page_inventory(pages)
         groups = group_posts(posts, categories, tags)
 
-        public_pages = public_page_inventory(pages)
+        public_pages = public_page_inventory(pages, for_seo=False)
         # Keep the familiar navigation order; append newly published pages.
         # The preferred order is not an inclusion allowlist.
         ordered_paths = [url.rstrip("/") for _, url in HOME_URLS]
