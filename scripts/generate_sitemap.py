@@ -11,7 +11,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from collections import defaultdict
-from dataclasses import dataclass, replace
+from dataclasses import dataclass
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urljoin, urlparse, urlunparse
@@ -64,9 +64,6 @@ HOME_URLS = (
     ("about", f"{ZINE_ROOT}/about/"),
     ("contact", f"{ZINE_ROOT}/contact/"),
     ("account", f"{ZINE_ROOT}/account/"),
-    ("lyseth", f"{ZINE_ROOT}/lyseth/"),
-    ("gamesroom", f"{ZINE_ROOT}/gamesroom/"),
-    ("the riftwalkers", f"{ZINE_ROOT}/the-riftwalkers/"),
 )
 
 PROFILE_SECTIONS = {
@@ -1126,7 +1123,6 @@ def write_urlset(
 def public_page_inventory(pages: list[dict]) -> dict[str, Item]:
     """Current published canonical pages shared by human and SEO outputs."""
     # Exclude private administrator-testing and non-content utility routes.
-    # Account is a public membership entry point and is eligible for SEO.
     excluded = {"soulmate", "search", "wp-admin", "wp-login.php"}
     eligible = []
     for page in pages:
@@ -1475,7 +1471,20 @@ def write_html_ui(
         if urlparse(item.loc).netloc.lower() != "zine.trevorion.io"
     ]
 
+    # These are actual client-side tabs in Zine Members account-tabs.js,
+    # not independent indexable URLs. Never put fragment links in google.xml.
+    account_tabs = [
+        Item(loc=f"{ZINE_ROOT}/account/#zs-tab-{key}", title=title)
+        for key, title in (
+            ("tarot", "Tarot"),
+            ("horoscope", "Horoscope"),
+            ("profile", "Profile"),
+            ("credentials", "Credentials"),
+            ("avatars", "Avatars"),
+        )
+    ]
     branches = {
+        "/account": lambda: page_tree_html(account_tabs),
         "/profile": lambda: page_tree_html(profile),
         "/explore": lambda: explore_tree_html(explore),
         "/news": lambda: monthly_tree_html(groups["news"]),
@@ -1488,18 +1497,11 @@ def write_html_ui(
     zine_rows = []
     for item in home:
         path = urlparse(item.loc).path.rstrip("/") or "/"
-        if path == "/account":
-            # Match the actual member navigation (WordPress navigation 23047).
-            zine_rows.append(item_html(replace(item, loc=f"{item.loc}#zs-tab-profile")))
-            for key, title in (("tarot", "Tarot"), ("horoscope", "Horoscope")):
-                zine_rows.append(item_html(Item(
-                    loc=f"{item.loc}#zs-tab-{key}", title=title
-                )))
-            continue
-        if path == "/lyseth":
-            item = replace(item, title="Play Lyseth")
         branch = branches.get(path)
-        zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
+        if path == "/account" and branch:
+            zine_rows.append(details_branch(item, branch(), css_class="branch account-branch"))
+        else:
+            zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
 
     body = (
         '<details class="group">'
@@ -1539,6 +1541,8 @@ def write_html_ui(
     .tree.nested{{margin-top:6px}}
     .tree li{{margin:8px 0;overflow-wrap:anywhere}}
     .branch{{list-style:none;margin-left:-18px}}
+    .tree > li.account-branch{{margin-left:-18px}}
+    .tree > li.account-branch > details{{margin-left:0}}
     a{{color:var(--link);text-decoration:none}}
     a:hover{{text-decoration:underline}}
     .meta{{display:block;color:var(--muted);font-size:.84rem;margin-top:1px;font-weight:400}}
@@ -1714,11 +1718,11 @@ def main() -> int:
         groups = group_posts(posts, categories, tags)
 
         public_pages = public_page_inventory(pages)
-        # Main menu, member menu, other published pages, then utility/footer pages.
+        # Keep the familiar navigation order; append newly published pages.
         # The preferred order is not an inclusion allowlist.
         ordered_paths = [url.rstrip("/") for _, url in HOME_URLS]
-        footer_paths = [f"{ZINE_ROOT}/sitemap", f"{ZINE_ROOT}/copyright-usage-policy"]
         home = [public_pages[key] for key in ordered_paths if key in public_pages]
+        footer_paths = [f"{ZINE_ROOT}/sitemap", f"{ZINE_ROOT}/copyright-usage-policy"]
         home.extend(sorted(
             (item for key, item in public_pages.items()
              if key not in ordered_paths and key not in footer_paths),
