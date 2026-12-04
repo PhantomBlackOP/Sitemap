@@ -96,6 +96,14 @@
     <meta:published>2026-04-25T09:19:36Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
+  <!--Account-->
+  <url>
+    <loc>https://zine.trevorion.io/account/</loc>
+    <lastmod>2026-11-13T19:52:29Z</lastmod>
+    <meta:title>Account</meta:title>
+    <meta:published>2026-10-29T09:45:07Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
   <!--Gamesroom-->
   <url>
     <loc>https://zine.trevorion.io/gamesroom/</loc>
