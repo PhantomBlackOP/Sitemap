@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-03T01:29:28Z",
+  "last_sync": "2026-12-04T03:50:45Z",
   "pages": {
     "120": {
       "date_gmt": "2025-08-19T03:50:57",
@@ -6509,7 +6509,7 @@
       "id": 24146,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭.png",
       "link": "https://zine.trevorion.io/20261201-0/",
-      "modified_gmt": "2026-12-01T21:16:05",
+      "modified_gmt": "2026-12-03T18:42:12",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭-225x150.png",
       "slug": "20261201-0",
       "status": "publish",
@@ -6534,7 +6534,7 @@
       "id": 24149,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌.png",
       "link": "https://zine.trevorion.io/20261201-1/",
-      "modified_gmt": "2026-12-01T21:16:00",
+      "modified_gmt": "2026-12-03T17:50:39",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌-225x150.png",
       "slug": "20261201-1",
       "status": "publish",
@@ -6608,7 +6608,7 @@
       "id": 24180,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Empty-Stage-2-🎄🎭.png",
       "link": "https://zine.trevorion.io/let-the-christmas-play-begin-%f0%9f%8e%84%f0%9f%8e%ad/",
-      "modified_gmt": "2026-12-01T22:18:02",
+      "modified_gmt": "2026-12-03T18:50:36",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Empty-Stage-2-🎄🎭-225x150.png",
       "slug": "let-the-christmas-play-begin-%f0%9f%8e%84%f0%9f%8e%ad",
       "status": "publish",
@@ -6708,7 +6708,7 @@
       "id": 24213,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫.png",
       "link": "https://zine.trevorion.io/20261202-1/",
-      "modified_gmt": "2026-12-02T10:51:22",
+      "modified_gmt": "2026-12-03T18:03:47",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png",
       "slug": "20261202-1",
       "status": "publish",
@@ -6722,6 +6722,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-960x640.png",
       "title": {
         "rendered": "701: Hot Chocolate ☕🍫"
+      }
+    },
+    "24259": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-03T11:30:00",
+      "featured_media": 24260,
+      "id": 24259,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄.png",
+      "link": "https://zine.trevorion.io/20261203-1/",
+      "modified_gmt": "2026-12-03T18:33:06",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-225x150.png",
+      "slug": "20261203-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12104,
+        12105,
+        12106,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-960x640.png",
+      "title": {
+        "rendered": "702: Jingle Bells 🔔🎄"
       }
     },
     "2432": {
@@ -24478,6 +24503,18 @@
     "12103": {
       "id": 12103,
       "name": "#Marshmallows"
+    },
+    "12104": {
+      "id": 12104,
+      "name": "#GoldenBell"
+    },
+    "12105": {
+      "id": 12105,
+      "name": "#HolidayCheer"
+    },
+    "12106": {
+      "id": 12106,
+      "name": "#MillieSantos"
     },
     "122": {
       "id": 122,
