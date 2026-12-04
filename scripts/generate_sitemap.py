@@ -488,7 +488,7 @@ def wp_inventory_full() -> tuple[
             "status": "publish",
             "orderby": "modified",
             "order": "desc",
-            "_fields": "id,link,slug,title,date_gmt,modified_gmt,status",
+            "_fields": "id,link,slug,title,date_gmt,modified_gmt,status,content.protected",
         },
     )
 
@@ -536,14 +536,15 @@ def wp_inventory_incremental(
             ),
         },
     )
-    changed_pages = fetch_all(
+    # Pages are a small inventory. Refresh all published pages every run
+    # so unpublishing, deletion and slug changes cannot leave cached SEO URLs.
+    pages = fetch_all(
         "pages",
         {
             "status": "publish",
-            "modified_after": since_text,
             "orderby": "modified",
-            "order": "asc",
-            "_fields": "id,link,slug,title,date_gmt,modified_gmt,status",
+            "order": "desc",
+            "_fields": "id,link,slug,title,date_gmt,modified_gmt,status,content.protected",
         },
     )
 
@@ -579,7 +580,6 @@ def wp_inventory_incremental(
     )
 
     posts = merge_rows(state.get("posts"), changed_posts)
-    pages = merge_rows(state.get("pages"), changed_pages)
 
     if not posts:
         raise SitemapError(
@@ -588,7 +588,7 @@ def wp_inventory_incremental(
 
     print(
         f"✅ Incremental inventory: {len(changed_posts)} changed posts, "
-        f"{len(changed_pages)} changed pages; "
+        f"{len(pages)} current published pages; "
         f"{len(posts)} posts retained in cache"
     )
     return posts, pages, categories, tags
@@ -1122,22 +1122,33 @@ def write_urlset(
     print(f"✅ {path}: {count} URLs ({status})")
 
 
-def write_google_sitemap(groups: dict[str, list[Item]], page_map: dict[str, Item]) -> None:
+def write_google_sitemap(groups: dict[str, list[Item]], pages: list[dict]) -> None:
     """Flat, Zine-only search sitemap; preserve the rich hierarchical outputs."""
     entries: dict[str, Item] = {}
     for items in groups.values():
         for item in items:
             entries[item.loc] = item
-    # Include the public navigation pages, not search results, sitemap UI,
-    # account-only pages or filtered explore URLs.
-    for label, url in HOME_URLS:
-        if label in {"search", "sitemap", "profile"}:
+    # Discover published pages automatically. Explicitly exclude utility,
+    # account and administrator-testing routes even if accidentally published.
+    excluded = {"account", "soulmate", "search", "wp-admin", "wp-login.php"}
+    eligible = []
+    for page in pages:
+        if page.get("status") != "publish":
             continue
-        page = page_map.get(url.rstrip("/"))
-        if page:
-            entries.setdefault(page.loc, page)
-        elif label == "home":
-            entries.setdefault(url, Item(loc=url))
+        if (page.get("content") or {}).get("protected"):
+            continue
+        loc = normalize_url(str(page.get("link") or ""))
+        parsed = urlparse(loc)
+        if parsed.scheme != "https" or parsed.netloc != "zine.trevorion.io":
+            continue
+        if parsed.query or parsed.fragment:
+            continue
+        segments = parsed.path.strip("/").lower().split("/")
+        if any(segment in excluded for segment in segments):
+            continue
+        eligible.append(page)
+    for page in page_inventory(eligible).values():
+        entries.setdefault(page.loc, page)
     ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
     root = ET.Element("urlset", xmlns=ns)
     if not entries or not any(groups.values()) or len(entries) > 50000:
@@ -1775,7 +1786,7 @@ def main() -> int:
             groups,
             about,
         )
-        write_google_sitemap(groups, page_map)
+        write_google_sitemap(groups, pages)
         validate(generated_children)
 
         save_state(
