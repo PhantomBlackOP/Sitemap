@@ -64,6 +64,10 @@ HOME_URLS = (
     ("about", f"{ZINE_ROOT}/about/"),
     ("contact", f"{ZINE_ROOT}/contact/"),
     ("account", f"{ZINE_ROOT}/account/"),
+    ("gamesroom", f"{ZINE_ROOT}/gamesroom/"),
+    ("lyseth", f"{ZINE_ROOT}/lyseth/"),
+    ("the-riftwalkers", f"{ZINE_ROOT}/the-riftwalkers/"),
+    ("community", f"{ZINE_ROOT}/community/"),
 )
 
 PROFILE_SECTIONS = {
@@ -1396,7 +1400,7 @@ def details_branch(
     css_class: str = "branch",
 ) -> str:
     return (
-        f'<li class="{css_class}"><details open>'
+        f'<li class="{css_class}"><details>'
         f"<summary>{item_link_html(item)}</summary>"
         f"{children_html}"
         "</details></li>"
@@ -1412,7 +1416,7 @@ def explore_tree_html(items: list[Item]) -> str:
     parts = ['<ul class="tree nested">']
     for year in sorted(years, reverse=True):
         parts.append(
-            f'<li class="branch"><details open><summary>{html.escape(year)}</summary><ul>'
+            f'<li class="branch"><details><summary>{html.escape(year)}</summary><ul>'
         )
         for item in years[year]:
             parts.append(item_html(item))
@@ -1435,12 +1439,12 @@ def monthly_tree_html(items: list[Item]) -> str:
     parts = ['<ul class="tree nested">']
     for year in sorted(years, reverse=True):
         parts.append(
-            f'<li class="branch"><details open><summary>{year}</summary><ul>'
+            f'<li class="branch"><details><summary>{year}</summary><ul>'
         )
         for month in sorted(years[year], reverse=True):
             month_items = years[year][month]
             parts.append(
-                '<li class="branch"><details open>'
+                '<li class="branch"><details>'
                 f'<summary>{calendar.month_name[month]} '
                 f'<span class="count">({len(month_items)})</span></summary><ul>'
             )
@@ -1518,7 +1522,7 @@ def write_html_ui(
         '<ul class="tree">'
         + "".join(item_html(item) for item in web_items)
         + "</ul></details>"
-        '<details class="group" open>'
+        '<details class="group">'
         '<summary class="group-title">Zine</summary>'
         '<ul class="tree">'
         + "".join(zine_rows)
