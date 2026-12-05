@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-05T11:26:47Z",
+  "last_sync": "2026-12-05T22:09:47Z",
   "pages": {
     "120": {
       "content": {
@@ -6571,7 +6571,7 @@
       "id": 24146,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭.png",
       "link": "https://zine.trevorion.io/20261201-0/",
-      "modified_gmt": "2026-12-03T18:42:12",
+      "modified_gmt": "2026-12-05T21:19:39",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Let-the-Play-Begin-🎄🎭-225x150.png",
       "slug": "20261201-0",
       "status": "publish",
@@ -6596,7 +6596,7 @@
       "id": 24149,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌.png",
       "link": "https://zine.trevorion.io/20261201-1/",
-      "modified_gmt": "2026-12-03T17:50:39",
+      "modified_gmt": "2026-12-05T21:19:42",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Christmas-Card-🎄💌-225x150.png",
       "slug": "20261201-1",
       "status": "publish",
@@ -6770,7 +6770,7 @@
       "id": 24213,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫.png",
       "link": "https://zine.trevorion.io/20261202-1/",
-      "modified_gmt": "2026-12-03T18:03:47",
+      "modified_gmt": "2026-12-05T21:19:43",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png",
       "slug": "20261202-1",
       "status": "publish",
@@ -6795,7 +6795,7 @@
       "id": 24259,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄.png",
       "link": "https://zine.trevorion.io/20261203-1/",
-      "modified_gmt": "2026-12-03T18:33:06",
+      "modified_gmt": "2026-12-05T21:19:45",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-225x150.png",
       "slug": "20261203-1",
       "status": "publish",
@@ -6844,7 +6844,7 @@
       "id": 24301,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊.png",
       "link": "https://zine.trevorion.io/20261204-1/",
-      "modified_gmt": "2026-12-04T22:03:22",
+      "modified_gmt": "2026-12-05T21:19:47",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-225x150.png",
       "slug": "20261204-1",
       "status": "publish",
@@ -6907,6 +6907,57 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/262-960x640.jpg",
       "title": {
         "rendered": "262: Antique Rooster 🐓🌩️"
+      }
+    },
+    "24376": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-05T13:14:38",
+      "featured_media": 24375,
+      "id": 24376,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-zine-community-notebook.png",
+      "link": "https://zine.trevorion.io/welcome-to-the-zine-community/",
+      "modified_gmt": "2026-12-05T13:30:16",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-zine-community-notebook-225x150.png",
+      "slug": "welcome-to-the-zine-community",
+      "status": "publish",
+      "tags": [
+        11960,
+        158,
+        12118,
+        12119,
+        12117,
+        12116
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-zine-community-notebook-960x540.png",
+      "title": {
+        "rendered": "💬 Welcome to the Zine Community!"
+      }
+    },
+    "24379": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-05T11:30:00",
+      "featured_media": 24380,
+      "id": 24379,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png",
+      "link": "https://zine.trevorion.io/20261205-1/",
+      "modified_gmt": "2026-12-05T21:19:18",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-225x150.png",
+      "slug": "20261205-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12122,
+        12121,
+        12120,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-960x640.png",
+      "title": {
+        "rendered": "704: Mince Pie 🥧🎄"
       }
     },
     "2438": {
@@ -25631,6 +25682,48 @@
       "link": "https://zine.trevorion.io/tag/discography/",
       "name": "#Discography",
       "slug": "discography"
+    },
+    "12116": {
+      "id": 12116,
+      "link": "https://zine.trevorion.io/tag/zine-community/",
+      "name": "Zine Community",
+      "slug": "zine-community"
+    },
+    "12117": {
+      "id": 12117,
+      "link": "https://zine.trevorion.io/tag/membership/",
+      "name": "Membership",
+      "slug": "membership"
+    },
+    "12118": {
+      "id": 12118,
+      "link": "https://zine.trevorion.io/tag/ai-art/",
+      "name": "AI Art",
+      "slug": "ai-art"
+    },
+    "12119": {
+      "id": 12119,
+      "link": "https://zine.trevorion.io/tag/community-showcase/",
+      "name": "Community Showcase",
+      "slug": "community-showcase"
+    },
+    "12120": {
+      "id": 12120,
+      "link": "https://zine.trevorion.io/tag/pippaclarke/",
+      "name": "#PippaClarke",
+      "slug": "pippaclarke"
+    },
+    "12121": {
+      "id": 12121,
+      "link": "https://zine.trevorion.io/tag/pastrystar/",
+      "name": "#PastryStar",
+      "slug": "pastrystar"
+    },
+    "12122": {
+      "id": 12122,
+      "link": "https://zine.trevorion.io/tag/festivebaking/",
+      "name": "#FestiveBaking",
+      "slug": "festivebaking"
     },
     "122": {
       "id": 122,

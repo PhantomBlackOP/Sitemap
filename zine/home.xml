@@ -88,14 +88,6 @@
     <meta:published>2026-10-29T09:45:07Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
-  <!--Community-->
-  <url>
-    <loc>https://zine.trevorion.io/community/</loc>
-    <lastmod>2026-12-05T00:54:33Z</lastmod>
-    <meta:title>Community</meta:title>
-    <meta:published>2026-12-04T23:59:46Z</meta:published>
-    <meta:category>Page</meta:category>
-  </url>
   <!--Gamesroom-->
   <url>
     <loc>https://zine.trevorion.io/gamesroom/</loc>
@@ -118,6 +110,14 @@
     <lastmod>2026-12-04T04:46:26Z</lastmod>
     <meta:title>The Riftwalkers</meta:title>
     <meta:published>2026-12-04T04:46:24Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
+  <!--Community-->
+  <url>
+    <loc>https://zine.trevorion.io/community/</loc>
+    <lastmod>2026-12-05T00:54:33Z</lastmod>
+    <meta:title>Community</meta:title>
+    <meta:published>2026-12-04T23:59:46Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
   <!--Sitemap-->

@@ -1,8 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261205-1/</loc>
+    <lastmod>2026-12-05T21:19:18Z</lastmod>
+    <meta:title>704: Mince Pie 🥧🎄</meta:title>
+    <meta:published>2026-12-05T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Costume", "#FestiveBaking", "#PastryStar", "#PippaClarke", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261204-1/</loc>
-    <lastmod>2026-12-04T22:03:22Z</lastmod>
+    <lastmod>2026-12-05T21:19:47Z</lastmod>
     <meta:title>703: Mulled Wine 🍷🍊</meta:title>
     <meta:published>2026-12-04T11:30:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -16,7 +30,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261203-1/</loc>
-    <lastmod>2026-12-03T18:33:06Z</lastmod>
+    <lastmod>2026-12-05T21:19:45Z</lastmod>
     <meta:title>702: Jingle Bells 🔔🎄</meta:title>
     <meta:published>2026-12-03T11:30:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -30,7 +44,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261202-1/</loc>
-    <lastmod>2026-12-03T18:03:47Z</lastmod>
+    <lastmod>2026-12-05T21:19:43Z</lastmod>
     <meta:title>701: Hot Chocolate ☕🍫</meta:title>
     <meta:published>2026-12-02T11:30:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -142,7 +156,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-1/</loc>
-    <lastmod>2026-12-03T17:50:39Z</lastmod>
+    <lastmod>2026-12-05T21:19:42Z</lastmod>
     <meta:title>700: Christmas Card 🎄💌</meta:title>
     <meta:published>2026-12-01T11:31:00Z</meta:published>
     <meta:category>Daily</meta:category>
@@ -156,7 +170,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/20261201-0/</loc>
-    <lastmod>2026-12-03T18:42:12Z</lastmod>
+    <lastmod>2026-12-05T21:19:39Z</lastmod>
     <meta:title>700: Let the Play Begin 🎄🎭</meta:title>
     <meta:published>2026-12-01T11:30:00Z</meta:published>
     <meta:category>Daily</meta:category>
