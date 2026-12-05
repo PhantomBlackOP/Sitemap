@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/the-riftwalkers-have-a-new-home/</loc>
+    <lastmod>2026-12-04T22:19:17Z</lastmod>
+    <meta:title>🎸 The Riftwalkers Have a New Home!</meta:title>
+    <meta:published>2026-12-04T22:12:52Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#Band", "#BehindTheScenes", "#Discography", "#TheRiftwalkers", "#ZineCommunity"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/fists-of-rage-xarkhan-unleashes-the-eighth-riftwalkers-song/</loc>
     <lastmod>2026-12-02T08:36:39Z</lastmod>
     <meta:title>Fists of Rage – Xarkhan Unleashes Eighth Riftwalkers Song</meta:title>

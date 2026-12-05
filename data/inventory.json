@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-04T10:43:12Z",
+  "last_sync": "2026-12-05T11:26:47Z",
   "pages": {
     "120": {
       "content": {
@@ -1190,6 +1190,20 @@
       "status": "publish",
       "title": {
         "rendered": "The Riftwalkers"
+      }
+    },
+    "24311": {
+      "content": {
+        "protected": false
+      },
+      "date_gmt": "2026-12-04T23:59:46",
+      "id": 24311,
+      "link": "https://zine.trevorion.io/community/",
+      "modified_gmt": "2026-12-05T00:54:33",
+      "slug": "community",
+      "status": "publish",
+      "title": {
+        "rendered": "Community"
       }
     },
     "6642": {
@@ -5476,7 +5490,7 @@
       "id": 22829,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/YouTube-Banner.png",
       "link": "https://zine.trevorion.io/trevorion-zine-launches-its-youtube-channel/",
-      "modified_gmt": "2026-11-08T07:50:16",
+      "modified_gmt": "2026-12-04T10:52:00",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/YouTube-Banner-225x150.png",
       "slug": "trevorion-zine-launches-its-youtube-channel",
       "status": "publish",
@@ -5486,7 +5500,7 @@
         3018,
         11926
       ],
-      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/YouTube-Banner-960x540.png",
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/YouTube-Banner-960x640.png",
       "title": {
         "rendered": "Trevorion Zine Launches Its YouTube Channel"
       }
@@ -6819,6 +6833,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-960x640.png",
       "title": {
         "rendered": "Zine Monthly Review &#8211; November 2026"
+      }
+    },
+    "24301": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-04T11:30:00",
+      "featured_media": 24302,
+      "id": 24301,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊.png",
+      "link": "https://zine.trevorion.io/20261204-1/",
+      "modified_gmt": "2026-12-04T22:03:22",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-225x150.png",
+      "slug": "20261204-1",
+      "status": "publish",
+      "tags": [
+        12110,
+        12083,
+        12109,
+        12111,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-960x640.png",
+      "title": {
+        "rendered": "703: Mulled Wine 🍷🍊"
+      }
+    },
+    "24305": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-04T22:12:52",
+      "featured_media": 24221,
+      "id": 24305,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group.png",
+      "link": "https://zine.trevorion.io/the-riftwalkers-have-a-new-home/",
+      "modified_gmt": "2026-12-04T22:19:17",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group-225x150.png",
+      "slug": "the-riftwalkers-have-a-new-home",
+      "status": "publish",
+      "tags": [
+        12114,
+        12024,
+        12115,
+        11887,
+        11913
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Riftwalkers-Group-960x640.png",
+      "title": {
+        "rendered": "🎸 The Riftwalkers Have a New Home!"
       }
     },
     "2432": {
@@ -25537,6 +25601,36 @@
       "link": "https://zine.trevorion.io/tag/dailystorytelling/",
       "name": "#DailyStorytelling",
       "slug": "dailystorytelling"
+    },
+    "12109": {
+      "id": 12109,
+      "link": "https://zine.trevorion.io/tag/gluhwein/",
+      "name": "#Glühwein",
+      "slug": "gluhwein"
+    },
+    "12110": {
+      "id": 12110,
+      "link": "https://zine.trevorion.io/tag/benjiweber/",
+      "name": "#BenjiWeber",
+      "slug": "benjiweber"
+    },
+    "12111": {
+      "id": 12111,
+      "link": "https://zine.trevorion.io/tag/kinderpunsch/",
+      "name": "#Kinderpunsch",
+      "slug": "kinderpunsch"
+    },
+    "12114": {
+      "id": 12114,
+      "link": "https://zine.trevorion.io/tag/band/",
+      "name": "#Band",
+      "slug": "band"
+    },
+    "12115": {
+      "id": 12115,
+      "link": "https://zine.trevorion.io/tag/discography/",
+      "name": "#Discography",
+      "slug": "discography"
     },
     "122": {
       "id": 122,
