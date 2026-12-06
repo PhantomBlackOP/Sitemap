@@ -65,6 +65,7 @@ HOME_URLS = (
     ("contact", f"{ZINE_ROOT}/contact/"),
     ("account", f"{ZINE_ROOT}/account/"),
     ("gamesroom", f"{ZINE_ROOT}/gamesroom/"),
+    ("toybox", f"{ZINE_ROOT}/toybox/"),
     ("lyseth", f"{ZINE_ROOT}/lyseth/"),
     ("the-riftwalkers", f"{ZINE_ROOT}/the-riftwalkers/"),
     ("community", f"{ZINE_ROOT}/community/"),
