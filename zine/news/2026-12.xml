@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/%f0%9f%a7%a9-open-the-zine-toybox/</loc>
+    <lastmod>2026-12-06T13:03:38Z</lastmod>
+    <meta:title>🧩 Open the Zine Toybox!</meta:title>
+    <meta:published>2026-12-06T13:00:22Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["Member Achievements", "Puzzle Games", "Retro Toys", "Zine Gamesroom", "Zine Toybox"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Zine-Toybox.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Zine-Toybox-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Zine-Toybox-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/Zine-Toybox.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/welcome-to-the-zine-community/</loc>
     <lastmod>2026-12-05T13:30:16Z</lastmod>
     <meta:title>💬 Welcome to the Zine Community!</meta:title>
