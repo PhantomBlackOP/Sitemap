@@ -1536,6 +1536,7 @@ def write_html_ui(
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Trevorion Sitemap</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=1">
   <meta name="description" content="Trevorion human-readable sitemap.">
   <style>
     :root{{color-scheme:dark;--bg:#0d0f12;--panel:#151920;--line:#2b313b;--text:#eef2f7;--muted:#9ba6b2;--link:#8ec5ff}}
