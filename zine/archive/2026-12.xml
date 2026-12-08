@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261207-1/</loc>
+    <lastmod>2026-12-07T22:36:10Z</lastmod>
+    <meta:title>706: Chocolate Chip Cookie 🍪🎀</meta:title>
+    <meta:published>2026-12-07T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Biscotti", "#ChristmasBaking", "#Costume", "#EmiliaRossi", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261206-1/</loc>
     <lastmod>2026-12-06T16:36:17Z</lastmod>
     <meta:title>705: Candy Cane 🍬🎄</meta:title>

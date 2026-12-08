@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-07T12:34:13Z",
+  "last_sync": "2026-12-08T09:58:29Z",
   "pages": {
     "120": {
       "content": {
@@ -7045,6 +7045,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-960x640.png",
       "title": {
         "rendered": "705: Candy Cane 🍬🎄"
+      }
+    },
+    "24456": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-07T11:30:00",
+      "featured_media": 24457,
+      "id": 24456,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀.png",
+      "link": "https://zine.trevorion.io/20261207-1/",
+      "modified_gmt": "2026-12-07T22:36:10",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-225x150.png",
+      "slug": "20261207-1",
+      "status": "publish",
+      "tags": [
+        12134,
+        12133,
+        12083,
+        12132,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-960x640.png",
+      "title": {
+        "rendered": "706: Chocolate Chip Cookie 🍪🎀"
+      }
+    },
+    "24463": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-07T22:30:00",
+      "featured_media": 24462,
+      "id": 24463,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-digital-portfolio.png",
+      "link": "https://zine.trevorion.io/aurelia-a-space-of-her-own/",
+      "modified_gmt": "2026-12-08T00:30:01",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-digital-portfolio-225x150.png",
+      "slug": "aurelia-a-space-of-her-own",
+      "status": "publish",
+      "tags": [
+        85,
+        1898,
+        12137,
+        12135,
+        12139
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-digital-portfolio-960x540.png",
+      "title": {
+        "rendered": "💜 Aurelia: A Space of Her Own"
       }
     },
     "2448": {
@@ -25859,6 +25909,42 @@
       "link": "https://zine.trevorion.io/tag/festivetreat/",
       "name": "#FestiveTreat",
       "slug": "festivetreat"
+    },
+    "12132": {
+      "id": 12132,
+      "link": "https://zine.trevorion.io/tag/emiliarossi/",
+      "name": "#EmiliaRossi",
+      "slug": "emiliarossi"
+    },
+    "12133": {
+      "id": 12133,
+      "link": "https://zine.trevorion.io/tag/christmasbaking/",
+      "name": "#ChristmasBaking",
+      "slug": "christmasbaking"
+    },
+    "12134": {
+      "id": 12134,
+      "link": "https://zine.trevorion.io/tag/biscotti/",
+      "name": "#Biscotti",
+      "slug": "biscotti"
+    },
+    "12135": {
+      "id": 12135,
+      "link": "https://zine.trevorion.io/tag/digital-portfolio/",
+      "name": "#DigitalPortfolio",
+      "slug": "digital-portfolio"
+    },
+    "12137": {
+      "id": 12137,
+      "link": "https://zine.trevorion.io/tag/creative-collaboration/",
+      "name": "#CreativeCollaboration",
+      "slug": "creative-collaboration"
+    },
+    "12139": {
+      "id": 12139,
+      "link": "https://zine.trevorion.io/tag/website-launch/",
+      "name": "#WebsiteLaunch",
+      "slug": "website-launch"
     },
     "122": {
       "id": 122,
