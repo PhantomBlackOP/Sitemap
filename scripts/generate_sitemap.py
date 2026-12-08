@@ -102,6 +102,18 @@ CATEGORY_LABELS = {
 
 OWNED_HOSTS = {"trevorion.io", "www.trevorion.io", "zine.trevorion.io"}
 
+# Public sister sites that are not necessarily linked from Google Sites.
+# Redirect aliases and private service endpoints are intentionally excluded.
+PUBLIC_SITE_LINKS = (
+    ("Aurelia", "https://aurelia.trevorion.io/"),
+    ("Aurelia – About", "https://aurelia.trevorion.io/about/"),
+    ("Aurelia – Work", "https://aurelia.trevorion.io/work/"),
+    ("Aurelia – Contact", "https://aurelia.trevorion.io/contact/"),
+    ("Aurelia – Privacy Policy", "https://aurelia.trevorion.io/privacy-policy/"),
+    ("AnimeAI Stream", "https://animeai.trevorion.io/"),
+    ("Trevorion Zine RSS", "https://rss.trevorion.io/"),
+)
+
 HTTP = requests.Session()
 HTTP.headers.update({
     "Accept-Language": "en-US,en;q=0.9",
@@ -1727,6 +1739,15 @@ def main() -> int:
                     "Incremental state is missing cached navigation; "
                     "run once with --full"
                 )
+
+        # Reconcile the public site registry on both full and incremental runs.
+        # Remove previous registry entries first so their titles and order stay canonical.
+        registered_urls = {url.rstrip("/") for _, url in PUBLIC_SITE_LINKS}
+        web = [item for item in web if item.loc.rstrip("/") not in registered_urls]
+        web.extend(
+            Item(loc=url, title=title, category="Webpage")
+            for title, url in PUBLIC_SITE_LINKS
+        )
 
         enrich_post_images(posts, categories)
         page_map = page_inventory(pages)

@@ -79,4 +79,46 @@
     <meta:title>View Articles</meta:title>
     <meta:category>Webpage</meta:category>
   </url>
+  <!--Aurelia-->
+  <url>
+    <loc>https://aurelia.trevorion.io/</loc>
+    <meta:title>Aurelia</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--Aurelia – About-->
+  <url>
+    <loc>https://aurelia.trevorion.io/about/</loc>
+    <meta:title>Aurelia – About</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--Aurelia – Work-->
+  <url>
+    <loc>https://aurelia.trevorion.io/work/</loc>
+    <meta:title>Aurelia – Work</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--Aurelia – Contact-->
+  <url>
+    <loc>https://aurelia.trevorion.io/contact/</loc>
+    <meta:title>Aurelia – Contact</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--Aurelia – Privacy Policy-->
+  <url>
+    <loc>https://aurelia.trevorion.io/privacy-policy/</loc>
+    <meta:title>Aurelia – Privacy Policy</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--AnimeAI Stream-->
+  <url>
+    <loc>https://animeai.trevorion.io/</loc>
+    <meta:title>AnimeAI Stream</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
+  <!--Trevorion Zine RSS-->
+  <url>
+    <loc>https://rss.trevorion.io/</loc>
+    <meta:title>Trevorion Zine RSS</meta:title>
+    <meta:category>Webpage</meta:category>
+  </url>
 </urlset>
