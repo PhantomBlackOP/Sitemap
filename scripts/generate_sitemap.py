@@ -1491,23 +1491,10 @@ def write_html_ui(
     groups: dict[str, list[Item]],
     about: list[Item],
 ) -> None:
-    # Sister-site links are displayed beside their related Zine navigation
-    # entries, while their XML inventory remains in www/webpage.xml.
-    placements = {
-        "/contact": "https://rss.trevorion.io/",
-        "/community": "https://animeai.trevorion.io/",
-    }
-    home_paths = {urlparse(item.loc).path.rstrip("/") for item in home}
-    linked_sites = {item.loc: item for item in web}
-    relocated = {
-        url for path, url in placements.items()
-        if path in home_paths and url in linked_sites
-    }
     web_items = [
         item
         for item in web
         if urlparse(item.loc).netloc.lower() != "zine.trevorion.io"
-        and item.loc not in relocated
     ]
 
     # These are actual client-side tabs in Zine Members account-tabs.js,
@@ -1541,9 +1528,6 @@ def write_html_ui(
             zine_rows.append(details_branch(item, branch(), css_class="branch account-branch"))
         else:
             zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
-        related_url = placements.get(path)
-        if related_url in relocated:
-            zine_rows.append(item_html(linked_sites[related_url]))
 
     body = (
         '<details class="group" open>'
