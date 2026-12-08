@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-08T09:58:29Z",
+  "last_sync": "2026-12-08T10:03:34Z",
   "pages": {
     "120": {
       "content": {
@@ -41398,6 +41398,90 @@
       "tags": null,
       "thumbnail": null,
       "title": "View Articles"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://aurelia.trevorion.io/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Aurelia"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://aurelia.trevorion.io/about/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Aurelia – About"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://aurelia.trevorion.io/work/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Aurelia – Work"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://aurelia.trevorion.io/contact/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Aurelia – Contact"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://aurelia.trevorion.io/privacy-policy/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Aurelia – Privacy Policy"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://animeai.trevorion.io/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "AnimeAI Stream"
+    },
+    {
+      "category": "Webpage",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://rss.trevorion.io/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "Trevorion Zine RSS"
     }
   ]
 }
