@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261209-1/</loc>
+    <lastmod>2026-12-09T13:43:57Z</lastmod>
+    <meta:title>708: Poinsettia 🌺🎄</meta:title>
+    <meta:published>2026-12-09T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#ChristmasFlower", "#Costume", "#FestiveColours", "#LinXiaoyu", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261208-1/</loc>
+    <lastmod>2026-12-08T21:24:09Z</lastmod>
+    <meta:title>707: Christmas Elf 🧝🚂</meta:title>
+    <meta:published>2026-12-08T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Costume", "#NikoLehtinen", "#SantasHelper", "#SchoolPlay", "#Toymaker"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261207-1/</loc>
     <lastmod>2026-12-07T22:36:10Z</lastmod>
     <meta:title>706: Chocolate Chip Cookie 🍪🎀</meta:title>

@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-08T13:53:32Z",
+  "last_sync": "2026-12-09T15:52:27Z",
   "pages": {
     "120": {
       "content": {
@@ -7097,6 +7097,31 @@
         "rendered": "💜 Aurelia: A Space of Her Own"
       }
     },
+    "24476": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-08T11:30:00",
+      "featured_media": 24478,
+      "id": 24476,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png",
+      "link": "https://zine.trevorion.io/20261208-1/",
+      "modified_gmt": "2026-12-08T21:24:09",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-225x150.png",
+      "slug": "20261208-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12140,
+        12142,
+        12084,
+        12141
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-960x640.png",
+      "title": {
+        "rendered": "707: Christmas Elf 🧝🚂"
+      }
+    },
     "2448": {
       "categories": [
         8
@@ -7120,6 +7145,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/264-Sushi-Platter-🍣🍶-960x640.png",
       "title": {
         "rendered": "264: Sushi Platter 🍣🍶"
+      }
+    },
+    "24482": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-09T11:30:00",
+      "featured_media": 24483,
+      "id": 24482,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png",
+      "link": "https://zine.trevorion.io/20261209-1/",
+      "modified_gmt": "2026-12-09T13:43:57",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png",
+      "slug": "20261209-1",
+      "status": "publish",
+      "tags": [
+        12144,
+        12083,
+        12145,
+        12143,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-960x640.png",
+      "title": {
+        "rendered": "708: Poinsettia 🌺🎄"
       }
     },
     "2451": {
@@ -25945,6 +25995,42 @@
       "link": "https://zine.trevorion.io/tag/website-launch/",
       "name": "#WebsiteLaunch",
       "slug": "website-launch"
+    },
+    "12140": {
+      "id": 12140,
+      "link": "https://zine.trevorion.io/tag/nikolehtinen/",
+      "name": "#NikoLehtinen",
+      "slug": "nikolehtinen"
+    },
+    "12141": {
+      "id": 12141,
+      "link": "https://zine.trevorion.io/tag/toymaker/",
+      "name": "#Toymaker",
+      "slug": "toymaker"
+    },
+    "12142": {
+      "id": 12142,
+      "link": "https://zine.trevorion.io/tag/santashelper/",
+      "name": "#SantasHelper",
+      "slug": "santashelper"
+    },
+    "12143": {
+      "id": 12143,
+      "link": "https://zine.trevorion.io/tag/linxiaoyu/",
+      "name": "#LinXiaoyu",
+      "slug": "linxiaoyu"
+    },
+    "12144": {
+      "id": 12144,
+      "link": "https://zine.trevorion.io/tag/christmasflower/",
+      "name": "#ChristmasFlower",
+      "slug": "christmasflower"
+    },
+    "12145": {
+      "id": 12145,
+      "link": "https://zine.trevorion.io/tag/festivecolours/",
+      "name": "#FestiveColours",
+      "slug": "festivecolours"
     },
     "122": {
       "id": 122,
