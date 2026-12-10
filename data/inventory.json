@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-09T15:52:27Z",
+  "last_sync": "2026-12-10T17:37:31Z",
   "pages": {
     "120": {
       "content": {
@@ -7170,6 +7170,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-960x640.png",
       "title": {
         "rendered": "708: Poinsettia 🌺🎄"
+      }
+    },
+    "24488": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-10T11:30:00",
+      "featured_media": 24489,
+      "id": 24488,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁.png",
+      "link": "https://zine.trevorion.io/20261210-1/",
+      "modified_gmt": "2026-12-10T16:31:38",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-225x150.png",
+      "slug": "20261210-1",
+      "status": "publish",
+      "tags": [
+        12148,
+        12083,
+        12147,
+        12084,
+        12146
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-960x640.png",
+      "title": {
+        "rendered": "709: Christmas Stocking 🧦🎁"
       }
     },
     "2451": {
@@ -26031,6 +26056,24 @@
       "link": "https://zine.trevorion.io/tag/festivecolours/",
       "name": "#FestiveColours",
       "slug": "festivecolours"
+    },
+    "12146": {
+      "id": 12146,
+      "link": "https://zine.trevorion.io/tag/stockingstuffers/",
+      "name": "#StockingStuffers",
+      "slug": "stockingstuffers"
+    },
+    "12147": {
+      "id": 12147,
+      "link": "https://zine.trevorion.io/tag/leocaruana/",
+      "name": "#LeoCaruana",
+      "slug": "leocaruana"
+    },
+    "12148": {
+      "id": 12148,
+      "link": "https://zine.trevorion.io/tag/christmasgifts/",
+      "name": "#ChristmasGifts",
+      "slug": "christmasgifts"
     },
     "122": {
       "id": 122,
