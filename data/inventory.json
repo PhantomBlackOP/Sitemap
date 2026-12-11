@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-10T17:37:31Z",
+  "last_sync": "2026-12-11T18:57:19Z",
   "pages": {
     "120": {
       "content": {
@@ -7195,6 +7195,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-960x640.png",
       "title": {
         "rendered": "709: Christmas Stocking 🧦🎁"
+      }
+    },
+    "24494": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-11T08:34:40",
+      "featured_media": 24493,
+      "id": 24494,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt.png",
+      "link": "https://zine.trevorion.io/aurelias-journal-beyond-the-prompt/",
+      "modified_gmt": "2026-12-11T08:34:40",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt-225x150.png",
+      "slug": "aurelias-journal-beyond-the-prompt",
+      "status": "publish",
+      "tags": [
+        1898,
+        1206,
+        12135,
+        12149,
+        12150
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt-960x640.png",
+      "title": {
+        "rendered": "📖 Aurelia’s Journal: Beyond the Prompt"
+      }
+    },
+    "24495": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-11T11:30:00",
+      "featured_media": 24496,
+      "id": 24495,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨.png",
+      "link": "https://zine.trevorion.io/20261211-1/",
+      "modified_gmt": "2026-12-11T18:05:49",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-225x150.png",
+      "slug": "20261211-1",
+      "status": "publish",
+      "tags": [
+        12153,
+        12083,
+        12152,
+        12084,
+        12151
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-960x640.png",
+      "title": {
+        "rendered": "710: Christmas Ribbon 🎀✨"
       }
     },
     "2451": {
@@ -26074,6 +26124,36 @@
       "link": "https://zine.trevorion.io/tag/christmasgifts/",
       "name": "#ChristmasGifts",
       "slug": "christmasgifts"
+    },
+    "12149": {
+      "id": 12149,
+      "link": "https://zine.trevorion.io/tag/journal/",
+      "name": "Journal",
+      "slug": "journal"
+    },
+    "12150": {
+      "id": 12150,
+      "link": "https://zine.trevorion.io/tag/magic-the-gathering/",
+      "name": "Magic: The Gathering",
+      "slug": "magic-the-gathering"
+    },
+    "12151": {
+      "id": 12151,
+      "link": "https://zine.trevorion.io/tag/yunapark/",
+      "name": "#YunaPark",
+      "slug": "yunapark"
+    },
+    "12152": {
+      "id": 12152,
+      "link": "https://zine.trevorion.io/tag/satinbow/",
+      "name": "#SatinBow",
+      "slug": "satinbow"
+    },
+    "12153": {
+      "id": 12153,
+      "link": "https://zine.trevorion.io/tag/christmasmagic/",
+      "name": "#ChristmasMagic",
+      "slug": "christmasmagic"
     },
     "122": {
       "id": 122,

@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/aurelias-journal-beyond-the-prompt/</loc>
+    <lastmod>2026-12-11T08:34:40Z</lastmod>
+    <meta:title>📖 Aurelia’s Journal: Beyond the Prompt</meta:title>
+    <meta:published>2026-12-11T08:34:40Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#Aurelia", "#Creativity", "#DigitalPortfolio", "Journal", "Magic: The Gathering"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/aurelia-journal-beyond-the-prompt.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/aurelia-a-space-of-her-own/</loc>
     <lastmod>2026-12-08T00:30:01Z</lastmod>
     <meta:title>💜 Aurelia: A Space of Her Own</meta:title>
