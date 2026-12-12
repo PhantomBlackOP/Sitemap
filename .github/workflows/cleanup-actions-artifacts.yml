@@ -1,0 +1,97 @@
+name: One-time Actions artifact cleanup
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cleanup-actions-artifacts.yml'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: one-time-artifact-cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Delete stored Actions artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.error
+          repo = os.environ['GITHUB_REPOSITORY']
+          base = 'https://api.github.com/repos/' + repo
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                     'Accept': 'application/vnd.github+json',
+                     'X-GitHub-Api-Version': '2022-11-28',
+                     'User-Agent': 'repository-artifact-cleanup'}
+          def request(url, method='GET'):
+              for attempt in range(10):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers=headers, method=method), timeout=60) as response:
+                          return response.read(), response.headers
+                  except urllib.error.HTTPError as error:
+                      if error.code == 404 and method == 'DELETE':
+                          return b'', error.headers
+                      if error.code in (403, 429):
+                          if error.headers.get('X-RateLimit-Remaining') == '0':
+                              delay = max(1, int(error.headers.get('X-RateLimit-Reset', time.time()+60)) - time.time() + 5)
+                          elif error.headers.get('Retry-After'):
+                              delay = int(error.headers['Retry-After']) + 2
+                          elif b'secondary rate limit' in error.read().lower():
+                              delay = min(300, 60 * (attempt+1))
+                          else:
+                              raise
+                      elif error.code >= 500:
+                          delay = min(60, 2 ** attempt)
+                      else:
+                          raise
+                      print('Retrying after HTTP', error.code, 'in', int(delay), 'seconds', flush=True)
+                      time.sleep(delay)
+              raise RuntimeError('Retry limit reached')
+          ids = {}
+          url = base + '/actions/artifacts?per_page=100'
+          while url:
+              raw, response_headers = request(url)
+              for item in json.loads(raw)['artifacts']:
+                  ids[item['id']] = item
+              url = None
+              for part in response_headers.get('Link', '').split(','):
+                  if 'rel="next"' in part:
+                      url = part.split(';')[0].strip()[1:-1]
+                      assert url.startswith(base + '/actions/artifacts?')
+          print('Discovered', len(ids), 'artifacts', flush=True)
+          deleted = skipped = 0
+          for aid, artifact in ids.items():
+              # A Pages artifact may still be required by a deployment in progress.
+              if artifact.get('name') == 'github-pages':
+                  run_id = (artifact.get('workflow_run') or {}).get('id')
+                  if not run_id:
+                      print('Skipping Pages artifact without run metadata:', aid)
+                      skipped += 1
+                      continue
+                  try:
+                      raw, _ = request(base + '/actions/runs/' + str(run_id))
+                      if json.loads(raw).get('status') != 'completed':
+                          print('Skipping Pages deployment in progress:', aid)
+                          skipped += 1
+                          continue
+                  except urllib.error.HTTPError as error:
+                      if error.code != 404:
+                          raise
+              request(base + '/actions/artifacts/' + str(aid), 'DELETE')
+              deleted += 1
+              if deleted % 50 == 0:
+                  print('Removed or already absent:', deleted, flush=True)
+              time.sleep(0.9)
+          summary = f'Removed or already absent: {deleted}; skipped active or unverifiable Pages artifacts: {skipped}.'
+          print(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write(summary + '\n')
+          PY
