@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-11T18:57:19Z",
+  "last_sync": "2026-12-12T17:40:07Z",
   "pages": {
     "120": {
       "content": {
@@ -7245,6 +7245,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-960x640.png",
       "title": {
         "rendered": "710: Christmas Ribbon 🎀✨"
+      }
+    },
+    "24500": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-12T07:30:00",
+      "featured_media": 24501,
+      "id": 24500,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/09.-Dear-Santa-I-Want-a-Chobit-for-Christmas-Song.png",
+      "link": "https://zine.trevorion.io/dear-santa-i-want-a-chobit-for-christmas/",
+      "modified_gmt": "2026-12-12T07:31:10",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/09.-Dear-Santa-I-Want-a-Chobit-for-Christmas-Song-225x150.png",
+      "slug": "dear-santa-i-want-a-chobit-for-christmas",
+      "status": "publish",
+      "tags": [
+        12154,
+        12155,
+        4484,
+        12156,
+        11887
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/09.-Dear-Santa-I-Want-a-Chobit-for-Christmas-Song-960x540.png",
+      "title": {
+        "rendered": "Dear Santa, I Want a Chobit for Christmas – The Riftwalkers’ Christmas Wish"
       }
     },
     "2451": {
@@ -26154,6 +26179,24 @@
       "link": "https://zine.trevorion.io/tag/christmasmagic/",
       "name": "#ChristmasMagic",
       "slug": "christmasmagic"
+    },
+    "12154": {
+      "id": 12154,
+      "link": "https://zine.trevorion.io/tag/chobits/",
+      "name": "#Chobits",
+      "slug": "chobits"
+    },
+    "12155": {
+      "id": 12155,
+      "link": "https://zine.trevorion.io/tag/christmasmusic/",
+      "name": "#ChristmasMusic",
+      "slug": "christmasmusic"
+    },
+    "12156": {
+      "id": 12156,
+      "link": "https://zine.trevorion.io/tag/symphonicrock/",
+      "name": "#SymphonicRock",
+      "slug": "symphonicrock"
     },
     "122": {
       "id": 122,
