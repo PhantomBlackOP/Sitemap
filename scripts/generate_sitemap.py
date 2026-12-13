@@ -45,12 +45,13 @@ TOP_LEVEL_OUTPUTS = (
     "zine/news.xml",
     "zine/articles.xml",
     "zine/archive.xml",
+    "zine/gallery.xml",
     "zine/comics.xml",
     "zine/shop.xml",
     "zine/about.xml",
 )
 
-MONTHLY_SECTIONS = ("news", "articles", "archive", "comics", "shop")
+MONTHLY_SECTIONS = ("news", "articles", "archive", "gallery", "comics", "shop")
 
 HOME_URLS = (
     ("home", f"{ZINE_ROOT}/"),
@@ -89,6 +90,7 @@ CATEGORY_OUTPUTS = {
     "news": {"news"},
     "articles": {"article", "articles"},
     "archive": {"daily", "dailies", "daily-image", "daily-images", "archive"},
+    "gallery": {"gallery"},
     "comics": {"comic", "comics"},
     "shop": {"advert"},
 }
@@ -96,6 +98,7 @@ CATEGORY_LABELS = {
     "news": "News",
     "articles": "Articles",
     "archive": "Daily",
+    "gallery": "Gallery",
     "comics": "Comics",
     "shop": "Shop",
 }
@@ -661,7 +664,7 @@ def enrich_post_images(posts: list[dict], categories: dict[int, dict]) -> None:
 
     # A Daily may have an in-content image but no featured_media ID.
     # Read the public page only for those exceptional Dailies, never in RSS.
-    aliases = CATEGORY_OUTPUTS["archive"]
+    aliases = CATEGORY_OUTPUTS["archive"] | CATEGORY_OUTPUTS["gallery"]
     fallback_count = 0
     unresolved = []
     for post in posts:
@@ -691,14 +694,14 @@ def enrich_post_images(posts: list[dict], categories: dict[int, dict]) -> None:
 
     if unresolved:
         print(
-            "⚠️ No verified Daily image for WordPress post IDs: "
+            "⚠️ No verified Daily or Gallery image for WordPress post IDs: "
             + ", ".join(unresolved[:30])
             + (" ..." if len(unresolved) > 30 else "")
         )
     print(
         f"🖼️ Image metadata: {resolved} featured-image references resolved, "
-        f"{fallback_count} Daily OG-image fallbacks, "
-        f"{len(unresolved)} Dailies unresolved."
+        f"{fallback_count} artwork OG-image fallbacks, "
+        f"{len(unresolved)} artworks unresolved."
     )
 
 
@@ -1528,6 +1531,10 @@ def write_html_ui(
             zine_rows.append(details_branch(item, branch(), css_class="branch account-branch"))
         else:
             zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
+        if path == "/archive":
+            # UI-only link to the Gallery homepage tab; only canonical posts enter Google XML.
+            gallery = Item(loc=f"{ZINE_ROOT}/?tab=gallery", title="Gallery")
+            zine_rows.append(details_branch(gallery, monthly_tree_html(groups["gallery"])))
 
     body = (
         '<details class="group" open>'
@@ -1654,7 +1661,7 @@ def validate(paths: list[str]) -> None:
             raise SitemapError(f"Non-HTTPS URL inside {rel}")
 
         if rel.startswith("zine/") and re.search(
-            r"/(?:news|articles|archive|comics|shop)/\d{4}-\d{2}\.xml$",
+            r"/(?:news|articles|archive|gallery|comics|shop)/\d{4}-\d{2}\.xml$",
             rel,
         ):
             for node in nodes:
