@@ -45,6 +45,11 @@
     <meta:section>zine</meta:section>
   </sitemap>
   <sitemap>
+    <loc>https://sitemap.trevorion.io/zine/gallery.xml</loc>
+    <meta:title>Gallery</meta:title>
+    <meta:section>zine</meta:section>
+  </sitemap>
+  <sitemap>
     <loc>https://sitemap.trevorion.io/zine/comics.xml</loc>
     <lastmod>2026-11-26T21:18:22Z</lastmod>
     <meta:title>Comics</meta:title>
