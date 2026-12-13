@@ -293,6 +293,146 @@
       "slug": "system",
       "taxonomy": "category"
     },
+    "12162": {
+      "_links": {
+        "about": [
+          {
+            "href": "https://zine.trevorion.io/wp-json/wp/v2/taxonomies/category"
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://zine.trevorion.io/wp-json/wp/v2/categories"
+          }
+        ],
+        "curies": [
+          {
+            "href": "https://api.w.org/{rel}",
+            "name": "wp",
+            "templated": true
+          }
+        ],
+        "self": [
+          {
+            "href": "https://zine.trevorion.io/wp-json/wp/v2/categories/12162",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "wp:post_type": [
+          {
+            "href": "https://zine.trevorion.io/wp-json/wp/v2/posts?categories=12162"
+          }
+        ]
+      },
+      "aioseo_breadcrumb": "<div class=\"aioseo-breadcrumbs\"><span class=\"aioseo-breadcrumb\">\n\t\t\t<a href=\"https://zine.trevorion.io/\" title=\"Home\">Home</a>\n\t\t</span><span class=\"aioseo-breadcrumb-separator\">»</span><span class=\"aioseo-breadcrumb\">\n\t\t\tGallery\n\t\t</span></div>",
+      "aioseo_breadcrumb_json": [
+        {
+          "label": "Home",
+          "link": "https://zine.trevorion.io/"
+        },
+        {
+          "label": "Gallery",
+          "link": "https://zine.trevorion.io/category/gallery/"
+        }
+      ],
+      "aioseo_head": "\n\t\t<!-- All in One SEO 5.0.6.2 - aioseo.com -->\n\t<meta name=\"description\" content=\"A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.\" />\n\t<meta name=\"robots\" content=\"max-image-preview:large\" />\n\t<meta name=\"google-site-verification\" content=\"6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc\" />\n\t<link rel=\"canonical\" href=\"https://zine.trevorion.io/category/gallery/\" />\n\t\t<meta name=\"generator\" content=\"All in One SEO (AIOSEO) 5.0.6.2\" />\n\t\t<script type=\"application/ld+json\" class=\"aioseo-schema\">\n\t\t\t{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\",\"itemListElement\":[{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/zine.trevorion.io\\/\",\"nextItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/gallery\\/#listItem\",\"name\":\"Gallery\"}},{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/category\\/gallery\\/#listItem\",\"position\":2,\"name\":\"Gallery\",\"previousItem\":{\"@type\":\"ListItem\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#listItem\",\"name\":\"Home\"}}]},{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#collectionpage\",\"url\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/\",\"name\":\"Gallery - zine.trevorion.io\",\"description\":\"A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.\",\"inLanguage\":\"en-GB\",\"isPartOf\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#breadcrumblist\"}},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\",\"name\":\"Trevorion\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/wp-json\\/wp\\/v2\\/categories\\/#personImage\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g\",\"width\":96,\"height\":96,\"caption\":\"Trevorion\"}},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/zine.trevorion.io\\/#website\",\"url\":\"https:\\/\\/zine.trevorion.io\\/\",\"name\":\"zine.trevorion.io\",\"description\":\"Existence Publications\",\"inLanguage\":\"en-GB\",\"publisher\":{\"@id\":\"https:\\/\\/zine.trevorion.io\\/#person\"}}]}\n\t\t</script>\n\t\t<!-- All in One SEO -->\n\n",
+      "aioseo_head_json": {
+        "canonical_url": "https://zine.trevorion.io/category/gallery/",
+        "description": "A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.",
+        "keywords": "",
+        "robots": "max-image-preview:large",
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://zine.trevorion.io/wp-json/wp/v2/categories/#breadcrumblist",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@id": "https://zine.trevorion.io/#listItem",
+                  "@type": "ListItem",
+                  "item": "https://zine.trevorion.io/",
+                  "name": "Home",
+                  "nextItem": {
+                    "@id": "https://zine.trevorion.io/category/gallery/#listItem",
+                    "@type": "ListItem",
+                    "name": "Gallery"
+                  },
+                  "position": 1
+                },
+                {
+                  "@id": "https://zine.trevorion.io/category/gallery/#listItem",
+                  "@type": "ListItem",
+                  "name": "Gallery",
+                  "position": 2,
+                  "previousItem": {
+                    "@id": "https://zine.trevorion.io/#listItem",
+                    "@type": "ListItem",
+                    "name": "Home"
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "https://zine.trevorion.io/wp-json/wp/v2/categories/#collectionpage",
+              "@type": "CollectionPage",
+              "breadcrumb": {
+                "@id": "https://zine.trevorion.io/wp-json/wp/v2/categories/#breadcrumblist"
+              },
+              "description": "A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.",
+              "inLanguage": "en-GB",
+              "isPartOf": {
+                "@id": "https://zine.trevorion.io/#website"
+              },
+              "name": "Gallery - zine.trevorion.io",
+              "url": "https://zine.trevorion.io/wp-json/wp/v2/categories/"
+            },
+            {
+              "@id": "https://zine.trevorion.io/#person",
+              "@type": "Person",
+              "image": {
+                "@id": "https://zine.trevorion.io/wp-json/wp/v2/categories/#personImage",
+                "@type": "ImageObject",
+                "caption": "Trevorion",
+                "height": 96,
+                "url": "https://secure.gravatar.com/avatar/35c5ed904204b6087f880eaca9eee4938d5383df59c0dac424beb88c367fb76b?s=96&d=wavatar&r=g",
+                "width": 96
+              },
+              "name": "Trevorion"
+            },
+            {
+              "@id": "https://zine.trevorion.io/#website",
+              "@type": "WebSite",
+              "description": "Existence Publications",
+              "inLanguage": "en-GB",
+              "name": "zine.trevorion.io",
+              "publisher": {
+                "@id": "https://zine.trevorion.io/#person"
+              },
+              "url": "https://zine.trevorion.io/"
+            }
+          ]
+        },
+        "title": "Gallery - zine.trevorion.io",
+        "webmasterTools": {
+          "google-site-verification": "6CZP27Msy3Nki__wee2IqqDuYExrdCGIUzeq0vEy2Cc",
+          "miscellaneous": ""
+        }
+      },
+      "count": 28,
+      "description": "A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.",
+      "id": 12162,
+      "link": "https://zine.trevorion.io/category/gallery/",
+      "meta": [],
+      "name": "Gallery",
+      "parent": 0,
+      "slug": "gallery",
+      "taxonomy": "category"
+    },
     "137": {
       "_links": {
         "about": [
@@ -843,7 +983,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 739,
+      "count": 712,
       "description": "Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.",
       "id": 8,
       "link": "https://zine.trevorion.io/category/daily/",
@@ -994,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-13T18:13:06Z",
+  "last_sync": "2026-12-13T19:34:02Z",
   "pages": {
     "120": {
       "content": {
@@ -1003,7 +1143,7 @@
       "date_gmt": "2025-08-19T03:50:57",
       "id": 120,
       "link": "https://zine.trevorion.io/",
-      "modified_gmt": "2026-11-17T19:19:53",
+      "modified_gmt": "2026-12-13T18:34:01",
       "slug": "home",
       "status": "publish",
       "title": {
@@ -1017,7 +1157,7 @@
       "date_gmt": "2025-08-19T03:51:29",
       "id": 122,
       "link": "https://zine.trevorion.io/profile/",
-      "modified_gmt": "2026-11-08T01:06:33",
+      "modified_gmt": "2026-12-13T19:29:54",
       "slug": "profile",
       "status": "publish",
       "title": {
@@ -1220,6 +1360,20 @@
         "rendered": "Toybox"
       }
     },
+    "24516": {
+      "content": {
+        "protected": false
+      },
+      "date_gmt": "2026-12-13T18:30:32",
+      "id": 24516,
+      "link": "https://zine.trevorion.io/gallery/",
+      "modified_gmt": "2026-12-13T18:30:32",
+      "slug": "gallery",
+      "status": "publish",
+      "title": {
+        "rendered": "Gallery"
+      }
+    },
     "6642": {
       "content": {
         "protected": false
@@ -1303,7 +1457,7 @@
     },
     "10195": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:31:00",
       "featured_media": 10196,
@@ -1330,7 +1484,7 @@
     },
     "10199": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:32:00",
       "featured_media": 10200,
@@ -1355,7 +1509,7 @@
     },
     "10202": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:33:00",
       "featured_media": 10203,
@@ -1381,7 +1535,7 @@
     },
     "10205": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:34:00",
       "featured_media": 10215,
@@ -1407,7 +1561,7 @@
     },
     "10208": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:35:00",
       "featured_media": 10209,
@@ -1432,7 +1586,7 @@
     },
     "10212": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-08-23T10:36:00",
       "featured_media": 10213,
@@ -2198,7 +2352,7 @@
     },
     "12714": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-09-08T10:20:00",
       "featured_media": 12715,
@@ -6396,7 +6550,7 @@
     },
     "24125": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:32:00",
       "featured_media": 24126,
@@ -6422,7 +6576,7 @@
     },
     "24128": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:33:00",
       "featured_media": 24129,
@@ -6447,7 +6601,7 @@
     },
     "24131": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:34:00",
       "featured_media": 24132,
@@ -6473,7 +6627,7 @@
     },
     "24134": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:35:00",
       "featured_media": 24135,
@@ -6498,7 +6652,7 @@
     },
     "24137": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:36:00",
       "featured_media": 24138,
@@ -6524,7 +6678,7 @@
     },
     "24140": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:37:00",
       "featured_media": 24141,
@@ -6549,7 +6703,7 @@
     },
     "24143": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:38:00",
       "featured_media": 24144,
@@ -6575,7 +6729,7 @@
     },
     "24146": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-12-01T11:30:00",
       "featured_media": 24147,
@@ -7344,6 +7498,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/265-Xiao-Yan-🔥⚔️-960x640.png",
       "title": {
         "rendered": "265: Xiao Yan 🔥⚔️"
+      }
+    },
+    "24528": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-13T19:33:13",
+      "featured_media": 24527,
+      "id": 24528,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle.png",
+      "link": "https://zine.trevorion.io/20261213-penguin-huddle/",
+      "modified_gmt": "2026-12-13T19:33:13",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-225x150.png",
+      "slug": "20261213-penguin-huddle",
+      "status": "publish",
+      "tags": [
+        1855,
+        12165,
+        12166,
+        12164,
+        12163
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-960x640.png",
+      "title": {
+        "rendered": "Penguin Huddle 🐧❄️"
       }
     },
     "2459": {
@@ -8287,7 +8466,7 @@
     },
     "3317": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-10-27T11:31:00",
       "featured_media": 3318,
@@ -8313,7 +8492,7 @@
     },
     "3320": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-10-27T11:32:00",
       "featured_media": 3321,
@@ -10201,7 +10380,7 @@
     },
     "3980": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-12-31T21:00:00",
       "featured_media": 3981,
@@ -11341,7 +11520,7 @@
     },
     "5062": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-02-04T11:31:00",
       "featured_media": 5063,
@@ -11366,7 +11545,7 @@
     },
     "5065": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-02-04T11:32:00",
       "featured_media": 5066,
@@ -15805,7 +15984,7 @@
     },
     "5672": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-01-01T11:29:00",
       "featured_media": 5671,
@@ -16458,7 +16637,7 @@
     },
     "5801": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-04-10T10:31:00",
       "featured_media": 5803,
@@ -16483,7 +16662,7 @@
     },
     "5805": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2025-04-10T10:32:00",
       "featured_media": 5806,
@@ -19049,7 +19228,7 @@
     },
     "6843": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-05-15T10:42:00",
       "featured_media": 6845,
@@ -19075,7 +19254,7 @@
     },
     "6847": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-05-15T10:43:00",
       "featured_media": 6848,
@@ -19101,7 +19280,7 @@
     },
     "6850": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-05-15T10:44:00",
       "featured_media": 6851,
@@ -19127,7 +19306,7 @@
     },
     "6853": {
       "categories": [
-        8
+        12162
       ],
       "date_gmt": "2026-05-15T10:45:00",
       "featured_media": 6854,
@@ -23088,6 +23267,18 @@
       "category": "Page",
       "image": null,
       "lastmod": null,
+      "loc": "https://zine.trevorion.io/gallery/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "gallery"
+    },
+    {
+      "category": "Page",
+      "image": null,
+      "lastmod": null,
       "loc": "https://zine.trevorion.io/articles/",
       "mosaic": null,
       "period": null,
@@ -23100,18 +23291,6 @@
       "category": "Page",
       "image": null,
       "lastmod": null,
-      "loc": "https://zine.trevorion.io/news/",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "news"
-    },
-    {
-      "category": "Page",
-      "image": null,
-      "lastmod": null,
       "loc": "https://zine.trevorion.io/comics/",
       "mosaic": null,
       "period": null,
@@ -23119,6 +23298,18 @@
       "tags": null,
       "thumbnail": null,
       "title": "comics"
+    },
+    {
+      "category": "Page",
+      "image": null,
+      "lastmod": null,
+      "loc": "https://zine.trevorion.io/news/",
+      "mosaic": null,
+      "period": null,
+      "published": null,
+      "tags": null,
+      "thumbnail": null,
+      "title": "news"
     },
     {
       "category": "Section",
@@ -26247,6 +26438,30 @@
       "link": "https://zine.trevorion.io/tag/festivespirit/",
       "name": "#FestiveSpirit",
       "slug": "festivespirit"
+    },
+    "12163": {
+      "id": 12163,
+      "link": "https://zine.trevorion.io/tag/penguins/",
+      "name": "Penguins",
+      "slug": "penguins"
+    },
+    "12164": {
+      "id": 12164,
+      "link": "https://zine.trevorion.io/tag/emperorpenguin/",
+      "name": "EmperorPenguin",
+      "slug": "emperorpenguin"
+    },
+    "12165": {
+      "id": 12165,
+      "link": "https://zine.trevorion.io/tag/antarctica/",
+      "name": "Antarctica",
+      "slug": "antarctica"
+    },
+    "12166": {
+      "id": 12166,
+      "link": "https://zine.trevorion.io/tag/discordartchallenge/",
+      "name": "DiscordArtChallenge",
+      "slug": "discordartchallenge"
     },
     "122": {
       "id": 122,
@@ -41555,7 +41770,7 @@
       "slug": "battlestance"
     }
   },
-  "version": 2,
+  "version": 3,
   "web": [
     {
       "category": "Webpage",

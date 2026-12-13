@@ -1,20 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://zine.trevorion.io/20251231-2/</loc>
-    <lastmod>2026-11-19T00:25:02Z</lastmod>
-    <meta:title>Happy New Year 👋🎆</meta:title>
-    <meta:published>2025-12-31T21:00:00Z</meta:published>
-    <meta:category>Daily</meta:category>
-    <meta:tags>["#Aurelia", "#Chibi", "#FestiveVibes", "#Goodbye2025", "#Hello2026"]</meta:tags>
-    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2025/12/365-Special-Happy-New-Year.png</meta:og_image>
-    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2025/12/365-Special-Happy-New-Year-960x640.png</meta:thumbnail_image>
-    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2025/12/365-Special-Happy-New-Year-225x150.png</meta:mosaic_image>
-    <image:image>
-      <image:loc>https://zine.trevorion.io/wp-content/uploads/2025/12/365-Special-Happy-New-Year.png</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://zine.trevorion.io/20251231-1/</loc>
     <lastmod>2026-11-19T00:28:05Z</lastmod>
     <meta:title>365: Christmas Lights ✨🎄</meta:title>

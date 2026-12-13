@@ -2,7 +2,7 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zine.trevorion.io/</loc>
-    <lastmod>2026-11-17T19:19:53Z</lastmod>
+    <lastmod>2026-12-13T18:34:01Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/%f0%9f%8e%82-happy-birthday-trevorion-%f0%9f%92%9b/</loc>
@@ -5185,6 +5185,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://zine.trevorion.io/20261213-penguin-huddle/</loc>
+    <lastmod>2026-12-13T19:33:13Z</lastmod>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/275-candied-apple-%f0%9f%8d%8e%f0%9f%91%98/</loc>
     <lastmod>2026-11-19T00:33:34Z</lastmod>
     <image:image>
@@ -5683,6 +5690,10 @@
     </image:image>
   </url>
   <url>
+    <loc>https://zine.trevorion.io/gallery/</loc>
+    <lastmod>2026-12-13T18:30:32Z</lastmod>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/gamesroom/</loc>
     <lastmod>2026-12-06T05:43:58Z</lastmod>
   </url>
@@ -5843,7 +5854,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/profile/</loc>
-    <lastmod>2026-11-08T01:06:33Z</lastmod>
+    <lastmod>2026-12-13T19:29:54Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/shop/</loc>

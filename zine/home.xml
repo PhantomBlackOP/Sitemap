@@ -3,7 +3,7 @@
   <!--Home-->
   <url>
     <loc>https://zine.trevorion.io/</loc>
-    <lastmod>2026-11-17T19:19:53Z</lastmod>
+    <lastmod>2026-12-13T18:34:01Z</lastmod>
     <meta:title>Home</meta:title>
     <meta:published>2025-08-19T03:50:57Z</meta:published>
     <meta:category>Page</meta:category>
@@ -11,7 +11,7 @@
   <!--Profile-->
   <url>
     <loc>https://zine.trevorion.io/profile/</loc>
-    <lastmod>2026-11-08T01:06:33Z</lastmod>
+    <lastmod>2026-12-13T19:29:54Z</lastmod>
     <meta:title>Profile</meta:title>
     <meta:published>2025-08-19T03:51:29Z</meta:published>
     <meta:category>Page</meta:category>
@@ -46,6 +46,14 @@
     <lastmod>2026-11-04T23:03:03Z</lastmod>
     <meta:title>Archive</meta:title>
     <meta:published>2025-08-19T03:57:41Z</meta:published>
+    <meta:category>Page</meta:category>
+  </url>
+  <!--Gallery-->
+  <url>
+    <loc>https://zine.trevorion.io/gallery/</loc>
+    <lastmod>2026-12-13T18:30:32Z</lastmod>
+    <meta:title>Gallery</meta:title>
+    <meta:published>2026-12-13T18:30:32Z</meta:published>
     <meta:category>Page</meta:category>
   </url>
   <!--Comics-->

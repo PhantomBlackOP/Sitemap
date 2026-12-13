@@ -434,18 +434,4 @@
       <image:loc>https://zine.trevorion.io/wp-content/uploads/2025/01/1-Back-in-the-day.png</image:loc>
     </image:image>
   </url>
-  <url>
-    <loc>https://zine.trevorion.io/20250101-0/</loc>
-    <lastmod>2026-02-14T09:20:50Z</lastmod>
-    <meta:title>000: USS Grok 🛸🌌</meta:title>
-    <meta:published>2025-01-01T11:29:00Z</meta:published>
-    <meta:category>Daily</meta:category>
-    <meta:tags>["#IntoTheUnknown", "#Journey", "#Starship"]</meta:tags>
-    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/02/000.png</meta:og_image>
-    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/02/000-853x640.png</meta:thumbnail_image>
-    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/02/000-225x150.png</meta:mosaic_image>
-    <image:image>
-      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/02/000.png</image:loc>
-    </image:image>
-  </url>
 </urlset>

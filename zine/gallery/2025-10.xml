@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zine.trevorion.io/20251027-3/</loc>
+    <lastmod>2026-11-19T00:32:12Z</lastmod>
+    <meta:title>💫 The 300th Chronicle 🌆</meta:title>
+    <meta:published>2025-10-27T11:32:00Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AIart", "#ArtJourney", "#Creation", "#Futurism", "#Inspiration", "#Milestone"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Chronicle.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Chronicle-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Chronicle-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Chronicle.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20251027-2/</loc>
+    <lastmod>2026-11-19T00:32:15Z</lastmod>
+    <meta:title>🔥 The Spartan Way ⚔️</meta:title>
+    <meta:published>2025-10-27T11:31:00Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AIart", "#Creation", "#Inspiration", "#MarchingOn", "#Milestone", "#NeverGiveUp"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Spartan.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Spartan-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Spartan-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2025/10/300-Special-Spartan.png</image:loc>
+    </image:image>
+  </url>
+</urlset>
