@@ -30,7 +30,7 @@ WP_API = f"{ZINE_ROOT}/wp-json/wp/v2"
 START_DATE = date(2025, 1, 1)
 TIMEOUT = 60
 STATE_PATH = ROOT / "data/inventory.json"
-STATE_VERSION = 2
+STATE_VERSION = 3
 
 META_NS = f"{SITEMAP_HOST}/ns/meta"
 ET.register_namespace("meta", META_NS)
@@ -60,6 +60,7 @@ HOME_URLS = (
     ("news", f"{ZINE_ROOT}/news/"),
     ("articles", f"{ZINE_ROOT}/articles/"),
     ("archive", f"{ZINE_ROOT}/archive/"),
+    ("gallery", f"{ZINE_ROOT}/gallery/"),
     ("comics", f"{ZINE_ROOT}/comics/"),
     ("shop", f"{ZINE_ROOT}/shop/"),
     ("about", f"{ZINE_ROOT}/about/"),
@@ -74,9 +75,10 @@ HOME_URLS = (
 
 PROFILE_SECTIONS = {
     "daily": ("daily", "archive"),
+    "gallery": ("gallery",),
     "articles": ("articles", "article"),
-    "news": ("news",),
     "comics": ("comics", "comic"),
+    "news": ("news",),
 }
 PROFILE_LABEL_ONLY_SECTIONS = ("tag cloud",)
 
@@ -1519,6 +1521,7 @@ def write_html_ui(
         "/news": lambda: monthly_tree_html(groups["news"]),
         "/articles": lambda: monthly_tree_html(groups["articles"]),
         "/archive": lambda: monthly_tree_html(groups["archive"]),
+        "/gallery": lambda: monthly_tree_html(groups["gallery"]),
         "/comics": lambda: monthly_tree_html(groups["comics"]),
         "/shop": lambda: monthly_tree_html(groups["shop"]),
         "/about": lambda: page_tree_html(about),
@@ -1531,10 +1534,6 @@ def write_html_ui(
             zine_rows.append(details_branch(item, branch(), css_class="branch account-branch"))
         else:
             zine_rows.append(details_branch(item, branch()) if branch else item_html(item))
-        if path == "/archive":
-            # UI-only link to the Gallery homepage tab; only canonical posts enter Google XML.
-            gallery = Item(loc=f"{ZINE_ROOT}/?tab=gallery", title="Gallery")
-            zine_rows.append(details_branch(gallery, monthly_tree_html(groups["gallery"])))
 
     body = (
         '<details class="group" open>'
