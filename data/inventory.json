@@ -423,7 +423,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 70,
+      "count": 74,
       "description": "Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion's projects.",
       "id": 137,
       "link": "https://zine.trevorion.io/category/news/",
@@ -843,7 +843,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 731,
+      "count": 739,
       "description": "Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.",
       "id": 8,
       "link": "https://zine.trevorion.io/category/daily/",
@@ -994,7 +994,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-12T17:40:07Z",
+  "last_sync": "2026-12-13T16:58:44Z",
   "pages": {
     "120": {
       "content": {
@@ -6334,8 +6334,8 @@
         1359,
         12038,
         872,
-        33,
         12026,
+        33,
         12029
       ],
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/02/014-960x540.png",
@@ -6661,10 +6661,10 @@
       "slug": "celebrating-700-dailies-%f0%9f%8e%89%f0%9f%a5%b3",
       "status": "publish",
       "tags": [
-        1358,
         12092,
         12091,
         12090,
+        1358,
         12089
       ],
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/700-Dailies-Milestone-960x640.png",
@@ -6935,8 +6935,8 @@
       "status": "publish",
       "tags": [
         11960,
-        158,
         12118,
+        158,
         12119,
         12117,
         12116
@@ -7270,6 +7270,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/09.-Dear-Santa-I-Want-a-Chobit-for-Christmas-Song-960x540.png",
       "title": {
         "rendered": "Dear Santa, I Want a Chobit for Christmas – The Riftwalkers’ Christmas Wish"
+      }
+    },
+    "24504": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-12T11:30:00",
+      "featured_media": 24505,
+      "id": 24504,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png",
+      "link": "https://zine.trevorion.io/20261212-1/",
+      "modified_gmt": "2026-12-12T19:53:45",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png",
+      "slug": "20261212-1",
+      "status": "publish",
+      "tags": [
+        12158,
+        12083,
+        1887,
+        12157,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-960x640.png",
+      "title": {
+        "rendered": "711: Christmas Tree 🎄✨"
+      }
+    },
+    "24508": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-13T11:30:00",
+      "featured_media": 24509,
+      "id": 24508,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png",
+      "link": "https://zine.trevorion.io/20261213-1/",
+      "modified_gmt": "2026-12-13T14:31:57",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png",
+      "slug": "20261213-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12161,
+        12160,
+        12159,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-960x640.png",
+      "title": {
+        "rendered": "712: Christmas Candle 🕯🔥"
       }
     },
     "2451": {
@@ -25148,12 +25198,6 @@
       "name": "#Likes",
       "slug": "likes"
     },
-    "11984": {
-      "id": 11984,
-      "link": "https://zine.trevorion.io/tag/gamification/",
-      "name": "#Gamification",
-      "slug": "gamification"
-    },
     "11985": {
       "id": 11985,
       "link": "https://zine.trevorion.io/tag/privacy/",
@@ -25421,25 +25465,25 @@
     "12026": {
       "id": 12026,
       "link": "https://zine.trevorion.io/tag/dailyart/",
-      "name": "DailyArt",
+      "name": "#DailyArt",
       "slug": "dailyart"
     },
     "12027": {
       "id": 12027,
       "link": "https://zine.trevorion.io/tag/storytelling/",
-      "name": "Storytelling",
+      "name": "#Storytelling",
       "slug": "storytelling"
     },
     "12028": {
       "id": 12028,
       "link": "https://zine.trevorion.io/tag/creativewriting/",
-      "name": "CreativeWriting",
+      "name": "#CreativeWriting",
       "slug": "creativewriting"
     },
     "12029": {
       "id": 12029,
       "link": "https://zine.trevorion.io/tag/zinemilestones/",
-      "name": "ZineMilestones",
+      "name": "#ZineMilestones",
       "slug": "zinemilestones"
     },
     "12030": {
@@ -25805,37 +25849,37 @@
     "12089": {
       "id": 12089,
       "link": "https://zine.trevorion.io/tag/zine/",
-      "name": "Zine",
+      "name": "#Zine",
       "slug": "zine"
     },
     "12090": {
       "id": 12090,
       "link": "https://zine.trevorion.io/tag/dailies/",
-      "name": "Dailies",
+      "name": "#Dailies",
       "slug": "dailies"
     },
     "12091": {
       "id": 12091,
       "link": "https://zine.trevorion.io/tag/anime-ai-art/",
-      "name": "Anime AI Art",
+      "name": "#AnimeAIArt",
       "slug": "anime-ai-art"
     },
     "12092": {
       "id": 12092,
       "link": "https://zine.trevorion.io/tag/700-dailies/",
-      "name": "700 Dailies",
+      "name": "#700Dailies",
       "slug": "700-dailies"
     },
     "12093": {
       "id": 12093,
       "link": "https://zine.trevorion.io/tag/christmas-play/",
-      "name": "Christmas Play",
+      "name": "#ChristmasPlay",
       "slug": "christmas-play"
     },
     "12094": {
       "id": 12094,
       "link": "https://zine.trevorion.io/tag/school-play/",
-      "name": "School Play",
+      "name": "#SchoolPlay",
       "slug": "school-play"
     },
     "12095": {
@@ -25849,12 +25893,6 @@
       "link": "https://zine.trevorion.io/tag/hokutonoken/",
       "name": "#HokutoNoKen",
       "slug": "hokutonoken"
-    },
-    "12097": {
-      "id": 12097,
-      "link": "https://zine.trevorion.io/tag/kenshiro/",
-      "name": "#Kenshiro",
-      "slug": "kenshiro"
     },
     "12098": {
       "id": 12098,
@@ -25885,12 +25923,6 @@
       "link": "https://zine.trevorion.io/tag/hotcocoa/",
       "name": "#HotCocoa",
       "slug": "hotcocoa"
-    },
-    "12102": {
-      "id": 12102,
-      "link": "https://zine.trevorion.io/tag/handmadecostume/",
-      "name": "#HandmadeCostume",
-      "slug": "handmadecostume"
     },
     "12103": {
       "id": 12103,
@@ -25946,18 +25978,6 @@
       "name": "#Kinderpunsch",
       "slug": "kinderpunsch"
     },
-    "12112": {
-      "id": 12112,
-      "link": "https://zine.trevorion.io/tag/freemembership/",
-      "name": "FreeMembership",
-      "slug": "freemembership"
-    },
-    "12113": {
-      "id": 12113,
-      "link": "https://zine.trevorion.io/tag/chibihunter/",
-      "name": "ChibiHunter",
-      "slug": "chibihunter"
-    },
     "12114": {
       "id": 12114,
       "link": "https://zine.trevorion.io/tag/band/",
@@ -25973,25 +25993,25 @@
     "12116": {
       "id": 12116,
       "link": "https://zine.trevorion.io/tag/zine-community/",
-      "name": "Zine Community",
+      "name": "#ZineCommunity",
       "slug": "zine-community"
     },
     "12117": {
       "id": 12117,
       "link": "https://zine.trevorion.io/tag/membership/",
-      "name": "Membership",
+      "name": "#Membership",
       "slug": "membership"
     },
     "12118": {
       "id": 12118,
       "link": "https://zine.trevorion.io/tag/ai-art/",
-      "name": "AI Art",
+      "name": "#AIArt",
       "slug": "ai-art"
     },
     "12119": {
       "id": 12119,
       "link": "https://zine.trevorion.io/tag/community-showcase/",
-      "name": "Community Showcase",
+      "name": "#CommunityShowcase",
       "slug": "community-showcase"
     },
     "12120": {
@@ -26015,31 +26035,31 @@
     "12123": {
       "id": 12123,
       "link": "https://zine.trevorion.io/tag/zine-toybox/",
-      "name": "Zine Toybox",
+      "name": "#ZineToybox",
       "slug": "zine-toybox"
     },
     "12124": {
       "id": 12124,
       "link": "https://zine.trevorion.io/tag/zine-gamesroom/",
-      "name": "Zine Gamesroom",
+      "name": "#ZineGamesroom",
       "slug": "zine-gamesroom"
     },
     "12125": {
       "id": 12125,
       "link": "https://zine.trevorion.io/tag/retro-toys/",
-      "name": "Retro Toys",
+      "name": "#RetroToys",
       "slug": "retro-toys"
     },
     "12126": {
       "id": 12126,
       "link": "https://zine.trevorion.io/tag/puzzle-games/",
-      "name": "Puzzle Games",
+      "name": "#PuzzleGames",
       "slug": "puzzle-games"
     },
     "12128": {
       "id": 12128,
       "link": "https://zine.trevorion.io/tag/member-achievements/",
-      "name": "Member Achievements",
+      "name": "#MemberAchievements",
       "slug": "member-achievements"
     },
     "12129": {
@@ -26197,6 +26217,36 @@
       "link": "https://zine.trevorion.io/tag/symphonicrock/",
       "name": "#SymphonicRock",
       "slug": "symphonicrock"
+    },
+    "12157": {
+      "id": 12157,
+      "link": "https://zine.trevorion.io/tag/ornaments/",
+      "name": "#Ornaments",
+      "slug": "ornaments"
+    },
+    "12158": {
+      "id": 12158,
+      "link": "https://zine.trevorion.io/tag/clarademicoli/",
+      "name": "#ClaraDemicoli",
+      "slug": "clarademicoli"
+    },
+    "12159": {
+      "id": 12159,
+      "link": "https://zine.trevorion.io/tag/mateogarcia/",
+      "name": "#MateoGarcia",
+      "slug": "mateogarcia"
+    },
+    "12160": {
+      "id": 12160,
+      "link": "https://zine.trevorion.io/tag/lights/",
+      "name": "#Lights",
+      "slug": "lights"
+    },
+    "12161": {
+      "id": 12161,
+      "link": "https://zine.trevorion.io/tag/festivespirit/",
+      "name": "#FestiveSpirit",
+      "slug": "festivespirit"
     },
     "122": {
       "id": 122,
@@ -41510,7 +41560,7 @@
     {
       "category": "Webpage",
       "image": null,
-      "lastmod": "2026-10-12T03:57:23Z",
+      "lastmod": "2026-12-10T10:54:22Z",
       "loc": "https://www.trevorion.io/home",
       "mosaic": null,
       "period": null,
@@ -41522,7 +41572,7 @@
     {
       "category": "Webpage",
       "image": null,
-      "lastmod": "2025-05-24T05:43:51Z",
+      "lastmod": "2026-12-10T10:27:11Z",
       "loc": "https://www.trevorion.io/contact",
       "mosaic": null,
       "period": null,
@@ -41541,115 +41591,19 @@
       "published": null,
       "tags": null,
       "thumbnail": null,
-      "title": "@Trevorion.io"
+      "title": "Explore the Zine"
     },
     {
       "category": "Webpage",
       "image": null,
       "lastmod": null,
-      "loc": "https://trevorion.io/",
+      "loc": "https://zine.trevorion.io/account/",
       "mosaic": null,
       "period": null,
       "published": null,
       "tags": null,
       "thumbnail": null,
-      "title": "trevorion.io"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": "2026-02-03T20:43:48Z",
-      "loc": "https://www.trevorion.io/dailies",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "Daily AI-Generated Anime Art"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": "2025-08-11T18:11:52Z",
-      "loc": "https://www.trevorion.io/news",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "News"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": "2025-08-17T20:32:35Z",
-      "loc": "https://www.trevorion.io/articles",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "In-Depth Articles"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": "2025-07-05T06:28:38Z",
-      "loc": "https://www.trevorion.io/puzzles",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "Interactive Puzzles"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": "2025-08-10T21:46:50Z",
-      "loc": "https://www.trevorion.io/comics",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "Webcomics & Storyboards"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": null,
-      "loc": "https://zine.trevorion.io/archive/",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "View Archive"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": null,
-      "loc": "https://zine.trevorion.io/news/",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "View News"
-    },
-    {
-      "category": "Webpage",
-      "image": null,
-      "lastmod": null,
-      "loc": "https://zine.trevorion.io/articles/",
-      "mosaic": null,
-      "period": null,
-      "published": null,
-      "tags": null,
-      "thumbnail": null,
-      "title": "View Articles"
+      "title": "Join the Community"
     },
     {
       "category": "Webpage",

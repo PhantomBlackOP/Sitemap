@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261213-1/</loc>
+    <lastmod>2026-12-13T14:31:57Z</lastmod>
+    <meta:title>712: Christmas Candle 🕯🔥</meta:title>
+    <meta:published>2026-12-13T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Costume", "#FestiveSpirit", "#Lights", "#MateoGarcia", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261212-1/</loc>
+    <lastmod>2026-12-12T19:53:45Z</lastmod>
+    <meta:title>711: Christmas Tree 🎄✨</meta:title>
+    <meta:published>2026-12-12T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#ClaraDemicoli", "#Costume", "#Evergreen", "#Ornaments", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261211-1/</loc>
     <lastmod>2026-12-11T18:05:49Z</lastmod>
     <meta:title>710: Christmas Ribbon 🎀✨</meta:title>
