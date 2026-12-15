@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-14T18:23:00Z",
+  "last_sync": "2026-12-15T22:33:10Z",
   "pages": {
     "120": {
       "content": {
@@ -7523,6 +7523,106 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-960x640.png",
       "title": {
         "rendered": "Penguin Huddle 🐧❄️"
+      }
+    },
+    "24535": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-14T11:30:00",
+      "featured_media": 24536,
+      "id": 24535,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽.png",
+      "link": "https://zine.trevorion.io/20261214-1/",
+      "modified_gmt": "2026-12-14T20:58:39",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽-225x150.png",
+      "slug": "20261214-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12169,
+        12084,
+        12167,
+        12168
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽-960x640.png",
+      "title": {
+        "rendered": "713: Christmas Angel 👼🪽"
+      }
+    },
+    "24540": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-14T21:07:18",
+      "featured_media": 24539,
+      "id": 24540,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys.png",
+      "link": "https://zine.trevorion.io/20261214-hot-spring-monkeys/",
+      "modified_gmt": "2026-12-14T21:07:18",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-225x150.png",
+      "slug": "20261214-hot-spring-monkeys",
+      "status": "publish",
+      "tags": [
+        1855,
+        12166,
+        12172,
+        12170,
+        12171
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-960x640.png",
+      "title": {
+        "rendered": "Hot Spring Monkeys 🐒❄️"
+      }
+    },
+    "24543": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-15T11:30:00",
+      "featured_media": 24544,
+      "id": 24543,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄.png",
+      "link": "https://zine.trevorion.io/20261215-1/",
+      "modified_gmt": "2026-12-15T15:54:56",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-225x150.png",
+      "slug": "20261215-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        2764,
+        12084,
+        1839,
+        12173
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-960x640.png",
+      "title": {
+        "rendered": "714: Nutcracker 💂🎄"
+      }
+    },
+    "24550": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-15T17:10:49",
+      "featured_media": 24549,
+      "id": 24550,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence.png",
+      "link": "https://zine.trevorion.io/20261215-intimism/",
+      "modified_gmt": "2026-12-15T17:10:49",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png",
+      "slug": "20261215-intimism",
+      "status": "publish",
+      "tags": [
+        3361,
+        1855,
+        12166,
+        12174,
+        12175
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-960x640.png",
+      "title": {
+        "rendered": "Intimism 🎨📖"
       }
     },
     "2459": {
@@ -26462,6 +26562,60 @@
       "link": "https://zine.trevorion.io/tag/discordartchallenge/",
       "name": "DiscordArtChallenge",
       "slug": "discordartchallenge"
+    },
+    "12167": {
+      "id": 12167,
+      "link": "https://zine.trevorion.io/tag/seraphinelaurent/",
+      "name": "#SéraphineLaurent",
+      "slug": "seraphinelaurent"
+    },
+    "12168": {
+      "id": 12168,
+      "link": "https://zine.trevorion.io/tag/spirit/",
+      "name": "#Spirit",
+      "slug": "spirit"
+    },
+    "12169": {
+      "id": 12169,
+      "link": "https://zine.trevorion.io/tag/heavenly/",
+      "name": "#Heavenly",
+      "slug": "heavenly"
+    },
+    "12170": {
+      "id": 12170,
+      "link": "https://zine.trevorion.io/tag/japanesemacaque/",
+      "name": "JapaneseMacaque",
+      "slug": "japanesemacaque"
+    },
+    "12171": {
+      "id": 12171,
+      "link": "https://zine.trevorion.io/tag/snowmonkeys/",
+      "name": "SnowMonkeys",
+      "slug": "snowmonkeys"
+    },
+    "12172": {
+      "id": 12172,
+      "link": "https://zine.trevorion.io/tag/hotsprings/",
+      "name": "HotSprings",
+      "slug": "hotsprings"
+    },
+    "12173": {
+      "id": 12173,
+      "link": "https://zine.trevorion.io/tag/viktornovak/",
+      "name": "#ViktorNovák",
+      "slug": "viktornovak"
+    },
+    "12174": {
+      "id": 12174,
+      "link": "https://zine.trevorion.io/tag/intimism/",
+      "name": "Intimism",
+      "slug": "intimism"
+    },
+    "12175": {
+      "id": 12175,
+      "link": "https://zine.trevorion.io/tag/techniquetuesday/",
+      "name": "TechniqueTuesday",
+      "slug": "techniquetuesday"
     },
     "122": {
       "id": 122,

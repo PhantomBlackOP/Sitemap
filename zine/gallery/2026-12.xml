@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261215-intimism/</loc>
+    <lastmod>2026-12-15T17:10:49Z</lastmod>
+    <meta:title>Intimism 🎨📖</meta:title>
+    <meta:published>2026-12-15T17:10:49Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#OilPainting", "#Winter", "DiscordArtChallenge", "Intimism", "TechniqueTuesday"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261214-hot-spring-monkeys/</loc>
+    <lastmod>2026-12-14T21:07:18Z</lastmod>
+    <meta:title>Hot Spring Monkeys 🐒❄️</meta:title>
+    <meta:published>2026-12-14T21:07:18Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#Winter", "DiscordArtChallenge", "HotSprings", "JapaneseMacaque", "SnowMonkeys"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261213-penguin-huddle/</loc>
     <lastmod>2026-12-13T19:44:09Z</lastmod>
     <meta:title>Penguin Huddle 🐧❄️</meta:title>
