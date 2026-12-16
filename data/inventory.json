@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-15T22:33:10Z",
+  "last_sync": "2026-12-16T13:55:09Z",
   "pages": {
     "120": {
       "content": {
@@ -7623,6 +7623,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-960x640.png",
       "title": {
         "rendered": "Intimism 🎨📖"
+      }
+    },
+    "24552": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-16T11:30:00",
+      "featured_media": 24553,
+      "id": 24552,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕.png",
+      "link": "https://zine.trevorion.io/20261216-1/",
+      "modified_gmt": "2026-12-16T11:39:23",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-225x150.png",
+      "slug": "20261216-1",
+      "status": "publish",
+      "tags": [
+        12178,
+        12176,
+        12177,
+        12084,
+        12179
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-960x640.png",
+      "title": {
+        "rendered": "715: Rabbit 🐇🥕"
       }
     },
     "2459": {
@@ -26616,6 +26641,30 @@
       "link": "https://zine.trevorion.io/tag/techniquetuesday/",
       "name": "TechniqueTuesday",
       "slug": "techniquetuesday"
+    },
+    "12176": {
+      "id": 12176,
+      "link": "https://zine.trevorion.io/tag/elsalindberg/",
+      "name": "#ElsaLindberg",
+      "slug": "elsalindberg"
+    },
+    "12177": {
+      "id": 12177,
+      "link": "https://zine.trevorion.io/tag/fluffycostume/",
+      "name": "#FluffyCostume",
+      "slug": "fluffycostume"
+    },
+    "12178": {
+      "id": 12178,
+      "link": "https://zine.trevorion.io/tag/bunny/",
+      "name": "#Bunny",
+      "slug": "bunny"
+    },
+    "12179": {
+      "id": 12179,
+      "link": "https://zine.trevorion.io/tag/winterwonderland/",
+      "name": "#WinterWonderland",
+      "slug": "winterwonderland"
     },
     "122": {
       "id": 122,
