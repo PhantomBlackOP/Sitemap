@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261216-star-pinata/</loc>
+    <lastmod>2026-12-16T18:24:46Z</lastmod>
+    <meta:title>Star Piñata 🪅⭐</meta:title>
+    <meta:published>2026-12-16T18:24:46Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#Christmas", "#Mexico", "DiscordArtChallenge", "LasPosadas", "Piñata"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261215-intimism/</loc>
     <lastmod>2026-12-15T17:10:49Z</lastmod>
     <meta:title>Intimism 🎨📖</meta:title>

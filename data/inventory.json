@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-16T13:55:09Z",
+  "last_sync": "2026-12-17T09:11:27Z",
   "pages": {
     "120": {
       "content": {
@@ -7634,7 +7634,7 @@
       "id": 24552,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕.png",
       "link": "https://zine.trevorion.io/20261216-1/",
-      "modified_gmt": "2026-12-16T11:39:23",
+      "modified_gmt": "2026-12-16T15:13:38",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-225x150.png",
       "slug": "20261216-1",
       "status": "publish",
@@ -7648,6 +7648,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-960x640.png",
       "title": {
         "rendered": "715: Rabbit 🐇🥕"
+      }
+    },
+    "24559": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-16T18:24:46",
+      "featured_media": 24558,
+      "id": 24559,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata.png",
+      "link": "https://zine.trevorion.io/20261216-star-pinata/",
+      "modified_gmt": "2026-12-16T18:24:46",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-225x150.png",
+      "slug": "20261216-star-pinata",
+      "status": "publish",
+      "tags": [
+        1842,
+        4199,
+        12166,
+        12180,
+        12181
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-960x640.png",
+      "title": {
+        "rendered": "Star Piñata 🪅⭐"
       }
     },
     "2459": {
@@ -26665,6 +26690,18 @@
       "link": "https://zine.trevorion.io/tag/winterwonderland/",
       "name": "#WinterWonderland",
       "slug": "winterwonderland"
+    },
+    "12180": {
+      "id": 12180,
+      "link": "https://zine.trevorion.io/tag/lasposadas/",
+      "name": "LasPosadas",
+      "slug": "lasposadas"
+    },
+    "12181": {
+      "id": 12181,
+      "link": "https://zine.trevorion.io/tag/pinata/",
+      "name": "Piñata",
+      "slug": "pinata"
     },
     "122": {
       "id": 122,
