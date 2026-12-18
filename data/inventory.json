@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-17T09:11:27Z",
+  "last_sync": "2026-12-18T09:04:46Z",
   "pages": {
     "120": {
       "content": {
@@ -7673,6 +7673,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-960x640.png",
       "title": {
         "rendered": "Star Piñata 🪅⭐"
+      }
+    },
+    "24560": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-17T11:30:00",
+      "featured_media": 24561,
+      "id": 24560,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄.png",
+      "link": "https://zine.trevorion.io/20261217-1/",
+      "modified_gmt": "2026-12-17T19:49:15",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-225x150.png",
+      "slug": "20261217-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12184,
+        12182,
+        12084,
+        12183
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-960x640.png",
+      "title": {
+        "rendered": "716: Christmas Carol Singer 🎶🎄"
+      }
+    },
+    "24566": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-17T18:00:00",
+      "featured_media": 24565,
+      "id": 24566,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight.webp",
+      "link": "https://zine.trevorion.io/20261217-first-flight/",
+      "modified_gmt": "2026-12-18T07:26:39",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight-225x150.webp",
+      "slug": "20261217-first-flight",
+      "status": "publish",
+      "tags": [
+        1180,
+        12166,
+        12187,
+        12185,
+        12186
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight-960x640.webp",
+      "title": {
+        "rendered": "First Flight ✈️"
       }
     },
     "2459": {
@@ -26702,6 +26752,42 @@
       "link": "https://zine.trevorion.io/tag/pinata/",
       "name": "Piñata",
       "slug": "pinata"
+    },
+    "12182": {
+      "id": 12182,
+      "link": "https://zine.trevorion.io/tag/gabrielhernandez/",
+      "name": "#GabrielHernández",
+      "slug": "gabrielhernandez"
+    },
+    "12183": {
+      "id": 12183,
+      "link": "https://zine.trevorion.io/tag/songbook/",
+      "name": "#Songbook",
+      "slug": "songbook"
+    },
+    "12184": {
+      "id": 12184,
+      "link": "https://zine.trevorion.io/tag/festivesinging/",
+      "name": "#FestiveSinging",
+      "slug": "festivesinging"
+    },
+    "12185": {
+      "id": 12185,
+      "link": "https://zine.trevorion.io/tag/wrightbrothers/",
+      "name": "WrightBrothers",
+      "slug": "wrightbrothers"
+    },
+    "12186": {
+      "id": 12186,
+      "link": "https://zine.trevorion.io/tag/wrightflyer/",
+      "name": "WrightFlyer",
+      "slug": "wrightflyer"
+    },
+    "12187": {
+      "id": 12187,
+      "link": "https://zine.trevorion.io/tag/firstflight/",
+      "name": "FirstFlight",
+      "slug": "firstflight"
     },
     "122": {
       "id": 122,
