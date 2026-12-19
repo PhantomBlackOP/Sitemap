@@ -2,7 +2,7 @@
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zine.trevorion.io/</loc>
-    <lastmod>2026-12-13T19:40:40Z</lastmod>
+    <lastmod>2026-12-18T19:34:02Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/%f0%9f%8e%82-happy-birthday-trevorion-%f0%9f%92%9b/</loc>
@@ -5248,6 +5248,20 @@
     </image:image>
   </url>
   <url>
+    <loc>https://zine.trevorion.io/20261218-1/</loc>
+    <lastmod>2026-12-18T12:05:39Z</lastmod>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261218-ugly-sweater/</loc>
+    <lastmod>2026-12-18T17:31:36Z</lastmod>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/275-candied-apple-%f0%9f%8d%8e%f0%9f%91%98/</loc>
     <lastmod>2026-11-19T00:33:34Z</lastmod>
     <image:image>
@@ -5298,11 +5312,11 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/about/</loc>
-    <lastmod>2026-11-04T23:01:10Z</lastmod>
+    <lastmod>2026-12-18T22:54:53Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/account/</loc>
-    <lastmod>2026-11-13T19:52:29Z</lastmod>
+    <lastmod>2026-12-18T22:54:35Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/ai-seiyuu-when-a-waifu-finds-a-neural-voice/</loc>
@@ -5355,7 +5369,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/archive/</loc>
-    <lastmod>2026-11-04T23:03:03Z</lastmod>
+    <lastmod>2026-12-18T22:54:47Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/article-01/</loc>
@@ -5646,7 +5660,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/articles/</loc>
-    <lastmod>2026-11-04T23:04:06Z</lastmod>
+    <lastmod>2026-12-18T22:54:59Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/asunaki-tabi-a-journey-without-tomorrow/</loc>
@@ -5692,19 +5706,19 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/comics/</loc>
-    <lastmod>2026-11-04T23:05:12Z</lastmod>
+    <lastmod>2026-12-18T22:54:44Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/community/</loc>
-    <lastmod>2026-12-05T00:54:33Z</lastmod>
+    <lastmod>2026-12-18T22:54:13Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/contact/</loc>
-    <lastmod>2026-11-04T23:05:51Z</lastmod>
+    <lastmod>2026-12-18T22:54:50Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/copyright-usage-policy/</loc>
-    <lastmod>2026-12-01T00:20:30Z</lastmod>
+    <lastmod>2026-12-18T22:54:41Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/crown-of-ashes-a-dark-elven-lyric-video-takes-the-stage/</loc>
@@ -5729,7 +5743,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/explore/</loc>
-    <lastmod>2026-11-04T23:07:49Z</lastmod>
+    <lastmod>2026-12-18T22:55:05Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/fists-of-rage-xarkhan-unleashes-the-eighth-riftwalkers-song/</loc>
@@ -5747,11 +5761,11 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/gallery/</loc>
-    <lastmod>2026-12-13T18:30:32Z</lastmod>
+    <lastmod>2026-12-18T22:54:07Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/gamesroom/</loc>
-    <lastmod>2026-12-06T05:43:58Z</lastmod>
+    <lastmod>2026-12-18T22:54:16Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/grok-fractal-art/</loc>
@@ -5825,7 +5839,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/lyseth/</loc>
-    <lastmod>2026-11-27T02:04:31Z</lastmod>
+    <lastmod>2026-12-18T22:54:32Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/master-of-the-rift-the-lyric-video-arrives-on-youtube/</loc>
@@ -5850,7 +5864,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/news/</loc>
-    <lastmod>2026-11-08T00:29:23Z</lastmod>
+    <lastmod>2026-12-18T22:55:02Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/no-king-above-me-an-original-fantasy-one-shot/</loc>
@@ -5910,11 +5924,11 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/profile/</loc>
-    <lastmod>2026-12-13T19:29:54Z</lastmod>
+    <lastmod>2026-12-18T22:55:08Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/shop/</loc>
-    <lastmod>2026-11-04T23:11:29Z</lastmod>
+    <lastmod>2026-12-18T22:54:56Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/sitemap-and-rss-the-creative-archive-restored/</loc>
@@ -5925,7 +5939,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/sitemap/</loc>
-    <lastmod>2026-11-04T23:12:24Z</lastmod>
+    <lastmod>2026-12-18T22:54:38Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/tarzan/</loc>
@@ -5996,9 +6010,9 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/the-zine-takes-shape-a-dedicated-wordpress-home/</loc>
-    <lastmod>2026-11-08T06:21:53Z</lastmod>
+    <lastmod>2026-12-18T23:00:37Z</lastmod>
     <image:image>
-      <image:loc>https://zine.trevorion.io/wp-content/uploads/2025/08/cover.png</image:loc>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/cover.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -6010,7 +6024,7 @@
   </url>
   <url>
     <loc>https://zine.trevorion.io/toybox/</loc>
-    <lastmod>2026-12-06T11:23:19Z</lastmod>
+    <lastmod>2026-12-18T22:54:10Z</lastmod>
   </url>
   <url>
     <loc>https://zine.trevorion.io/trevorion-actionfigure/</loc>

@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-18T09:04:46Z",
+  "last_sync": "2026-12-19T08:51:22Z",
   "pages": {
     "120": {
       "content": {
@@ -1143,7 +1143,7 @@
       "date_gmt": "2025-08-19T03:50:57",
       "id": 120,
       "link": "https://zine.trevorion.io/",
-      "modified_gmt": "2026-12-13T19:40:40",
+      "modified_gmt": "2026-12-18T19:34:02",
       "slug": "home",
       "status": "publish",
       "title": {
@@ -1157,7 +1157,7 @@
       "date_gmt": "2025-08-19T03:51:29",
       "id": 122,
       "link": "https://zine.trevorion.io/profile/",
-      "modified_gmt": "2026-12-13T19:29:54",
+      "modified_gmt": "2026-12-18T22:55:08",
       "slug": "profile",
       "status": "publish",
       "title": {
@@ -1171,7 +1171,7 @@
       "date_gmt": "2025-08-19T03:51:51",
       "id": 124,
       "link": "https://zine.trevorion.io/explore/",
-      "modified_gmt": "2026-11-04T23:07:49",
+      "modified_gmt": "2026-12-18T22:55:05",
       "slug": "explore",
       "status": "publish",
       "title": {
@@ -1185,7 +1185,7 @@
       "date_gmt": "2025-08-19T03:52:23",
       "id": 126,
       "link": "https://zine.trevorion.io/news/",
-      "modified_gmt": "2026-11-08T00:29:23",
+      "modified_gmt": "2026-12-18T22:55:02",
       "slug": "news",
       "status": "publish",
       "title": {
@@ -1199,7 +1199,7 @@
       "date_gmt": "2025-08-19T03:52:50",
       "id": 128,
       "link": "https://zine.trevorion.io/articles/",
-      "modified_gmt": "2026-11-04T23:04:06",
+      "modified_gmt": "2026-12-18T22:54:59",
       "slug": "articles",
       "status": "publish",
       "title": {
@@ -1213,7 +1213,7 @@
       "date_gmt": "2025-08-19T03:55:18",
       "id": 130,
       "link": "https://zine.trevorion.io/shop/",
-      "modified_gmt": "2026-11-04T23:11:29",
+      "modified_gmt": "2026-12-18T22:54:56",
       "slug": "shop",
       "status": "publish",
       "title": {
@@ -1227,7 +1227,7 @@
       "date_gmt": "2025-08-19T03:55:45",
       "id": 132,
       "link": "https://zine.trevorion.io/about/",
-      "modified_gmt": "2026-11-04T23:01:10",
+      "modified_gmt": "2026-12-18T22:54:53",
       "slug": "about",
       "status": "publish",
       "title": {
@@ -1241,7 +1241,7 @@
       "date_gmt": "2025-08-19T03:56:11",
       "id": 134,
       "link": "https://zine.trevorion.io/contact/",
-      "modified_gmt": "2026-11-04T23:05:51",
+      "modified_gmt": "2026-12-18T22:54:50",
       "slug": "contact",
       "status": "publish",
       "title": {
@@ -1255,7 +1255,7 @@
       "date_gmt": "2025-08-19T03:57:41",
       "id": 136,
       "link": "https://zine.trevorion.io/archive/",
-      "modified_gmt": "2026-11-04T23:03:03",
+      "modified_gmt": "2026-12-18T22:54:47",
       "slug": "archive",
       "status": "publish",
       "title": {
@@ -1269,7 +1269,7 @@
       "date_gmt": "2026-10-07T09:15:17",
       "id": 16906,
       "link": "https://zine.trevorion.io/sitemap/",
-      "modified_gmt": "2026-11-04T23:12:24",
+      "modified_gmt": "2026-12-18T22:54:38",
       "slug": "sitemap",
       "status": "publish",
       "title": {
@@ -1283,7 +1283,7 @@
       "date_gmt": "2026-10-29T09:45:07",
       "id": 20523,
       "link": "https://zine.trevorion.io/account/",
-      "modified_gmt": "2026-11-13T19:52:29",
+      "modified_gmt": "2026-12-18T22:54:35",
       "slug": "account",
       "status": "publish",
       "title": {
@@ -1297,7 +1297,7 @@
       "date_gmt": "2026-11-09T17:26:15",
       "id": 22894,
       "link": "https://zine.trevorion.io/lyseth/",
-      "modified_gmt": "2026-11-27T02:04:31",
+      "modified_gmt": "2026-12-18T22:54:32",
       "slug": "lyseth",
       "status": "publish",
       "title": {
@@ -1311,7 +1311,7 @@
       "date_gmt": "2026-11-09T17:57:56",
       "id": 22895,
       "link": "https://zine.trevorion.io/gamesroom/",
-      "modified_gmt": "2026-12-06T05:43:58",
+      "modified_gmt": "2026-12-18T22:54:16",
       "slug": "gamesroom",
       "status": "publish",
       "title": {
@@ -1339,7 +1339,7 @@
       "date_gmt": "2026-12-04T23:59:46",
       "id": 24311,
       "link": "https://zine.trevorion.io/community/",
-      "modified_gmt": "2026-12-05T00:54:33",
+      "modified_gmt": "2026-12-18T22:54:13",
       "slug": "community",
       "status": "publish",
       "title": {
@@ -1353,7 +1353,7 @@
       "date_gmt": "2026-12-05T22:44:36",
       "id": 24402,
       "link": "https://zine.trevorion.io/toybox/",
-      "modified_gmt": "2026-12-06T11:23:19",
+      "modified_gmt": "2026-12-18T22:54:10",
       "slug": "toybox",
       "status": "publish",
       "title": {
@@ -1367,7 +1367,7 @@
       "date_gmt": "2026-12-13T18:30:32",
       "id": 24516,
       "link": "https://zine.trevorion.io/gallery/",
-      "modified_gmt": "2026-12-13T18:30:32",
+      "modified_gmt": "2026-12-18T22:54:07",
       "slug": "gallery",
       "status": "publish",
       "title": {
@@ -1381,7 +1381,7 @@
       "date_gmt": "2026-04-25T04:47:23",
       "id": 6642,
       "link": "https://zine.trevorion.io/comics/",
-      "modified_gmt": "2026-11-04T23:05:12",
+      "modified_gmt": "2026-12-18T22:54:44",
       "slug": "comics",
       "status": "publish",
       "title": {
@@ -1395,7 +1395,7 @@
       "date_gmt": "2026-04-25T09:19:36",
       "id": 6677,
       "link": "https://zine.trevorion.io/copyright-usage-policy/",
-      "modified_gmt": "2026-12-01T00:20:30",
+      "modified_gmt": "2026-12-18T22:54:41",
       "slug": "copyright-usage-policy",
       "status": "publish",
       "title": {
@@ -5054,12 +5054,12 @@
         137
       ],
       "date_gmt": "2025-08-19T10:00:00",
-      "featured_media": 216,
+      "featured_media": 24578,
       "id": 22579,
-      "image_url": "https://zine.trevorion.io/wp-content/uploads/2025/08/cover.png",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/cover.webp",
       "link": "https://zine.trevorion.io/the-zine-takes-shape-a-dedicated-wordpress-home/",
-      "modified_gmt": "2026-11-08T06:21:53",
-      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2025/08/cover-225x150.png",
+      "modified_gmt": "2026-12-18T23:00:37",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/cover-225x150.webp",
       "slug": "the-zine-takes-shape-a-dedicated-wordpress-home",
       "status": "publish",
       "tags": [
@@ -5068,7 +5068,7 @@
         11899,
         11850
       ],
-      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/08/cover-960x478.png",
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/cover-960x478.webp",
       "title": {
         "rendered": "The Zine Takes Shape &#8211; A Dedicated WordPress Home"
       }
@@ -7723,6 +7723,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight-960x640.webp",
       "title": {
         "rendered": "First Flight ✈️"
+      }
+    },
+    "24569": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-18T11:30:00",
+      "featured_media": 24570,
+      "id": 24569,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀.png",
+      "link": "https://zine.trevorion.io/20261218-1/",
+      "modified_gmt": "2026-12-18T12:05:39",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀-225x150.png",
+      "slug": "20261218-1",
+      "status": "publish",
+      "tags": [
+        12188,
+        12083,
+        12190,
+        12084,
+        12189
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀-960x640.png",
+      "title": {
+        "rendered": "717: Drummer Girl 🥁🎀"
+      }
+    },
+    "24576": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-18T17:31:36",
+      "featured_media": 24575,
+      "id": 24576,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final.png",
+      "link": "https://zine.trevorion.io/20261218-ugly-sweater/",
+      "modified_gmt": "2026-12-18T17:31:36",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final-225x150.png",
+      "slug": "20261218-ugly-sweater",
+      "status": "publish",
+      "tags": [
+        1842,
+        2774,
+        1859,
+        12166,
+        12191
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final-960x640.png",
+      "title": {
+        "rendered": "Ugly Sweater 🎄🦌"
       }
     },
     "2459": {
@@ -26788,6 +26838,30 @@
       "link": "https://zine.trevorion.io/tag/firstflight/",
       "name": "FirstFlight",
       "slug": "firstflight"
+    },
+    "12188": {
+      "id": 12188,
+      "link": "https://zine.trevorion.io/tag/anikapatel/",
+      "name": "#AnikaPatel",
+      "slug": "anikapatel"
+    },
+    "12189": {
+      "id": 12189,
+      "link": "https://zine.trevorion.io/tag/snaredrum/",
+      "name": "#SnareDrum",
+      "slug": "snaredrum"
+    },
+    "12190": {
+      "id": 12190,
+      "link": "https://zine.trevorion.io/tag/marchingband/",
+      "name": "#MarchingBand",
+      "slug": "marchingband"
+    },
+    "12191": {
+      "id": 12191,
+      "link": "https://zine.trevorion.io/tag/uglysweater/",
+      "name": "UglySweater",
+      "slug": "uglysweater"
     },
     "122": {
       "id": 122,
