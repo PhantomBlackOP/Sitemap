@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261219-1/</loc>
+    <lastmod>2026-12-19T08:56:33Z</lastmod>
+    <meta:title>718: Red Nosed Reindeer 🦌🔴</meta:title>
+    <meta:published>2026-12-19T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#Costume", "#DennisMitchell", "#MrWilson", "#Rudolph", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261218-1/</loc>
     <lastmod>2026-12-18T12:05:39Z</lastmod>
     <meta:title>717: Drummer Girl 🥁🎀</meta:title>
