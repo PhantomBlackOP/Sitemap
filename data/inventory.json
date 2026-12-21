@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-20T08:57:47Z",
+  "last_sync": "2026-12-21T10:00:08Z",
   "pages": {
     "120": {
       "content": {
@@ -7847,6 +7847,57 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261219-pond-skating-960x640.png",
       "title": {
         "rendered": "Pond Skating ⛸️❄️"
+      }
+    },
+    "24616": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-20T11:30:00",
+      "featured_media": 24617,
+      "id": 24616,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔.png",
+      "link": "https://zine.trevorion.io/20261220-1/",
+      "modified_gmt": "2026-12-20T18:41:59",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔-225x150.png",
+      "slug": "20261220-1",
+      "status": "publish",
+      "tags": [
+        12199,
+        12200,
+        12198,
+        12084,
+        12201
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔-960x640.png",
+      "title": {
+        "rendered": "719: Christmas Sheep 🐑🔔"
+      }
+    },
+    "24622": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-20T18:59:26",
+      "featured_media": 24621,
+      "id": 24622,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel.png",
+      "link": "https://zine.trevorion.io/20261220-clementine-peel/",
+      "modified_gmt": "2026-12-20T18:59:26",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel-225x150.png",
+      "slug": "20261220-clementine-peel",
+      "status": "publish",
+      "tags": [
+        1855,
+        12204,
+        12202,
+        12166,
+        12203,
+        12197
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel-960x640.png",
+      "title": {
+        "rendered": "Clementine Peel 🍊❄️"
       }
     },
     "2469": {
@@ -26949,11 +27000,53 @@
       "name": "Snow",
       "slug": "snow"
     },
+    "12198": {
+      "id": 12198,
+      "link": "https://zine.trevorion.io/tag/lamb/",
+      "name": "#Lamb",
+      "slug": "lamb"
+    },
+    "12199": {
+      "id": 12199,
+      "link": "https://zine.trevorion.io/tag/daisyvandijk/",
+      "name": "#DaisyVanDijk",
+      "slug": "daisyvandijk"
+    },
     "122": {
       "id": 122,
       "link": "https://zine.trevorion.io/tag/sunset/",
       "name": "#Sunset",
       "slug": "sunset"
+    },
+    "12200": {
+      "id": 12200,
+      "link": "https://zine.trevorion.io/tag/fleece/",
+      "name": "#Fleece",
+      "slug": "fleece"
+    },
+    "12201": {
+      "id": 12201,
+      "link": "https://zine.trevorion.io/tag/woollycostume/",
+      "name": "#WoollyCostume",
+      "slug": "woollycostume"
+    },
+    "12202": {
+      "id": 12202,
+      "link": "https://zine.trevorion.io/tag/clementine/",
+      "name": "Clementine",
+      "slug": "clementine"
+    },
+    "12203": {
+      "id": 12203,
+      "link": "https://zine.trevorion.io/tag/kotatsu/",
+      "name": "Kotatsu",
+      "slug": "kotatsu"
+    },
+    "12204": {
+      "id": 12204,
+      "link": "https://zine.trevorion.io/tag/cat/",
+      "name": "Cat",
+      "slug": "cat"
     },
     "123": {
       "id": 123,
