@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261221-solstice-stones/</loc>
+    <lastmod>2026-12-21T20:11:06Z</lastmod>
+    <meta:title>Solstice Stones ☀️🪨</meta:title>
+    <meta:published>2026-12-21T19:26:01Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#Libation", "#Winter", "DiscordArtChallenge", "Priestess", "StandingStones", "WinterSolstice"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261220-clementine-peel/</loc>
     <lastmod>2026-12-20T18:59:26Z</lastmod>
     <meta:title>Clementine Peel 🍊❄️</meta:title>

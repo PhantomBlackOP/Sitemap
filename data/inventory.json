@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-21T10:00:08Z",
+  "last_sync": "2026-12-22T09:47:09Z",
   "pages": {
     "120": {
       "content": {
@@ -7858,7 +7858,7 @@
       "id": 24616,
       "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔.png",
       "link": "https://zine.trevorion.io/20261220-1/",
-      "modified_gmt": "2026-12-20T18:41:59",
+      "modified_gmt": "2026-12-21T10:27:59",
       "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔-225x150.png",
       "slug": "20261220-1",
       "status": "publish",
@@ -7898,6 +7898,57 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel-960x640.png",
       "title": {
         "rendered": "Clementine Peel 🍊❄️"
+      }
+    },
+    "24624": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-20T23:00:00",
+      "featured_media": 24623,
+      "id": 24624,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd.webp",
+      "link": "https://zine.trevorion.io/20261221-1/",
+      "modified_gmt": "2026-12-21T11:50:27",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd-225x150.webp",
+      "slug": "20261221-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12084,
+        12207,
+        12206,
+        12205
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd-960x640.webp",
+      "title": {
+        "rendered": "720: Christmas Shepherd 🐑🪵"
+      }
+    },
+    "24630": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-21T19:26:01",
+      "featured_media": 24636,
+      "id": 24630,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed.png",
+      "link": "https://zine.trevorion.io/20261221-solstice-stones/",
+      "modified_gmt": "2026-12-21T20:11:06",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-225x150.png",
+      "slug": "20261221-solstice-stones",
+      "status": "publish",
+      "tags": [
+        3669,
+        1855,
+        12166,
+        12210,
+        12209,
+        12208
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-960x640.png",
+      "title": {
+        "rendered": "Solstice Stones ☀️🪨"
       }
     },
     "2469": {
@@ -27047,6 +27098,42 @@
       "link": "https://zine.trevorion.io/tag/cat/",
       "name": "Cat",
       "slug": "cat"
+    },
+    "12205": {
+      "id": 12205,
+      "link": "https://zine.trevorion.io/tag/yusufhaddad/",
+      "name": "YusufHaddad",
+      "slug": "yusufhaddad"
+    },
+    "12206": {
+      "id": 12206,
+      "link": "https://zine.trevorion.io/tag/sheepherder/",
+      "name": "Sheepherder",
+      "slug": "sheepherder"
+    },
+    "12207": {
+      "id": 12207,
+      "link": "https://zine.trevorion.io/tag/nativityfigure/",
+      "name": "NativityFigure",
+      "slug": "nativityfigure"
+    },
+    "12208": {
+      "id": 12208,
+      "link": "https://zine.trevorion.io/tag/wintersolstice/",
+      "name": "WinterSolstice",
+      "slug": "wintersolstice"
+    },
+    "12209": {
+      "id": 12209,
+      "link": "https://zine.trevorion.io/tag/standingstones/",
+      "name": "StandingStones",
+      "slug": "standingstones"
+    },
+    "12210": {
+      "id": 12210,
+      "link": "https://zine.trevorion.io/tag/priestess/",
+      "name": "Priestess",
+      "slug": "priestess"
     },
     "123": {
       "id": 123,
