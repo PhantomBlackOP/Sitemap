@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261222-1/</loc>
+    <lastmod>2026-12-22T15:32:31Z</lastmod>
+    <meta:title>721: Christmas Cow 🐄🔔</meta:title>
+    <meta:published>2026-12-22T11:30:00Z</meta:published>
+    <meta:category>Daily</meta:category>
+    <meta:tags>["#AmaniMwangi", "#Costume", "#Manger", "#Nativity", "#SchoolPlay"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261221-1/</loc>
     <lastmod>2026-12-21T11:50:27Z</lastmod>
     <meta:title>720: Christmas Shepherd 🐑🪵</meta:title>

@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-22T09:47:09Z",
+  "last_sync": "2026-12-23T09:29:14Z",
   "pages": {
     "120": {
       "content": {
@@ -7949,6 +7949,81 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-960x640.png",
       "title": {
         "rendered": "Solstice Stones ☀️🪨"
+      }
+    },
+    "24641": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-22T11:30:00",
+      "featured_media": 24642,
+      "id": 24641,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔.png",
+      "link": "https://zine.trevorion.io/20261222-1/",
+      "modified_gmt": "2026-12-22T15:32:31",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-225x150.png",
+      "slug": "20261222-1",
+      "status": "publish",
+      "tags": [
+        12211,
+        12083,
+        1876,
+        1879,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-960x640.png",
+      "title": {
+        "rendered": "721: Christmas Cow 🐄🔔"
+      }
+    },
+    "24653": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-22T20:11:03",
+      "featured_media": 24652,
+      "id": 24653,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261222-cobalt-bowl.png",
+      "link": "https://zine.trevorion.io/20261222-cobalt-bowl/",
+      "modified_gmt": "2026-12-22T20:17:38",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261222-cobalt-bowl-225x150.png",
+      "slug": "20261222-cobalt-bowl",
+      "status": "publish",
+      "tags": [
+        2374,
+        2099,
+        12215,
+        12166,
+        12214
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261222-cobalt-bowl-960x640.png",
+      "title": {
+        "rendered": "The Cobalt Bowl 💙"
+      }
+    },
+    "24656": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-23T08:00:00",
+      "featured_media": 24659,
+      "id": 24656,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier.png",
+      "link": "https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/",
+      "modified_gmt": "2026-12-23T08:42:56",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier-225x150.png",
+      "slug": "clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85",
+      "status": "publish",
+      "tags": [
+        8326,
+        12216,
+        12219,
+        12218,
+        12217
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier-960x640.png",
+      "title": {
+        "rendered": "The Last Cowboy 🤠🌅"
       }
     },
     "2469": {
@@ -27134,6 +27209,48 @@
       "link": "https://zine.trevorion.io/tag/priestess/",
       "name": "Priestess",
       "slug": "priestess"
+    },
+    "12211": {
+      "id": 12211,
+      "link": "https://zine.trevorion.io/tag/amanimwangi/",
+      "name": "#AmaniMwangi",
+      "slug": "amanimwangi"
+    },
+    "12214": {
+      "id": 12214,
+      "link": "https://zine.trevorion.io/tag/pottery/",
+      "name": "Pottery",
+      "slug": "pottery"
+    },
+    "12215": {
+      "id": 12215,
+      "link": "https://zine.trevorion.io/tag/cobaltblue/",
+      "name": "CobaltBlue",
+      "slug": "cobaltblue"
+    },
+    "12216": {
+      "id": 12216,
+      "link": "https://zine.trevorion.io/tag/clinteastwood/",
+      "name": "#ClintEastwood",
+      "slug": "clinteastwood"
+    },
+    "12217": {
+      "id": 12217,
+      "link": "https://zine.trevorion.io/tag/western/",
+      "name": "#Western",
+      "slug": "western"
+    },
+    "12218": {
+      "id": 12218,
+      "link": "https://zine.trevorion.io/tag/sergioleone/",
+      "name": "#SergioLeone",
+      "slug": "sergioleone"
+    },
+    "12219": {
+      "id": 12219,
+      "link": "https://zine.trevorion.io/tag/enniomorricone/",
+      "name": "#EnnioMorricone",
+      "slug": "enniomorricone"
     },
     "123": {
       "id": 123,
