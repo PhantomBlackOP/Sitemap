@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261223-cold-moon/</loc>
+    <lastmod>2026-12-23T19:51:55Z</lastmod>
+    <meta:title>Cold Moon 🌕❄️</meta:title>
+    <meta:published>2026-12-23T19:51:55Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#FullMoon", "#Winter", "ColdMoon", "DiscordArtChallenge", "Snow"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/</loc>
     <lastmod>2026-12-23T08:42:56Z</lastmod>
     <meta:title>The Last Cowboy 🤠🌅</meta:title>

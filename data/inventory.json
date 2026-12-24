@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-23T09:29:14Z",
+  "last_sync": "2026-12-24T09:45:55Z",
   "pages": {
     "120": {
       "content": {
@@ -8024,6 +8024,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier-960x640.png",
       "title": {
         "rendered": "The Last Cowboy 🤠🌅"
+      }
+    },
+    "24662": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-23T11:30:00",
+      "featured_media": 24663,
+      "id": 24662,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔.png",
+      "link": "https://zine.trevorion.io/20261223-1/",
+      "modified_gmt": "2026-12-23T19:45:12",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔-225x150.png",
+      "slug": "20261223-1",
+      "status": "publish",
+      "tags": [
+        12220,
+        12221,
+        1876,
+        1879,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔-960x640.png",
+      "title": {
+        "rendered": "722: Christmas Donkey 🫏🔔"
+      }
+    },
+    "24668": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-23T19:51:55",
+      "featured_media": 24667,
+      "id": 24668,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon.png",
+      "link": "https://zine.trevorion.io/20261223-cold-moon/",
+      "modified_gmt": "2026-12-23T19:51:55",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon-225x150.png",
+      "slug": "20261223-cold-moon",
+      "status": "publish",
+      "tags": [
+        76,
+        1855,
+        12222,
+        12166,
+        12197
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon-960x640.png",
+      "title": {
+        "rendered": "Cold Moon 🌕❄️"
       }
     },
     "2469": {
@@ -27251,6 +27301,24 @@
       "link": "https://zine.trevorion.io/tag/enniomorricone/",
       "name": "#EnnioMorricone",
       "slug": "enniomorricone"
+    },
+    "12220": {
+      "id": 12220,
+      "link": "https://zine.trevorion.io/tag/feltcostume/",
+      "name": "#FeltCostume",
+      "slug": "feltcostume"
+    },
+    "12221": {
+      "id": 12221,
+      "link": "https://zine.trevorion.io/tag/idriselamrani/",
+      "name": "#IdrisElAmrani",
+      "slug": "idriselamrani"
+    },
+    "12222": {
+      "id": 12222,
+      "link": "https://zine.trevorion.io/tag/coldmoon/",
+      "name": "ColdMoon",
+      "slug": "coldmoon"
     },
     "123": {
       "id": 123,
