@@ -1,6 +1,76 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261225-3/</loc>
+    <lastmod>2026-12-25T23:23:10Z</lastmod>
+    <meta:title>The Unopened Gift🎄🎁</meta:title>
+    <meta:published>2026-12-25T22:59:00Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#ChristmasShadow", "#Forgotten", "#Loneliness", "#Neglect", "#UnopenedGift"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261225-christmas-morning/</loc>
+    <lastmod>2026-12-25T20:03:24Z</lastmod>
+    <meta:title>Christmas Morning 🎄🎁</meta:title>
+    <meta:published>2026-12-25T19:42:15Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AnimeAIArt", "#Christmas", "#Family", "Christmas Morning", "Discord"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261225-2/</loc>
+    <lastmod>2026-12-25T12:08:38Z</lastmod>
+    <meta:title>724: Intermission 🎭🎄</meta:title>
+    <meta:published>2026-12-25T11:00:00Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#Costume", "#MissBennett", "#SchoolPlay", "#Special", "#StageChange"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261224-cookies-for-santa/</loc>
+    <lastmod>2026-12-24T20:23:49Z</lastmod>
+    <meta:title>Cookies for Santa 🎅🍪</meta:title>
+    <meta:published>2026-12-24T20:23:49Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#Christmas", "#ChristmasEve", "#Cookies", "DiscordArtChallenge", "Santa"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/20261224-2/</loc>
+    <lastmod>2026-12-24T20:10:29Z</lastmod>
+    <meta:title>723: Santa Claus 🎅🎁</meta:title>
+    <meta:published>2026-12-24T11:31:00Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#ChristmasEve", "#Costume", "#MatthewVella", "#Presents", "#SchoolPlay", "#Special"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261223-cold-moon/</loc>
     <lastmod>2026-12-23T19:51:55Z</lastmod>
     <meta:title>Cold Moon 🌕❄️</meta:title>

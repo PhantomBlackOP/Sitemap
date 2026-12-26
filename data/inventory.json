@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-24T09:45:55Z",
+  "last_sync": "2026-12-26T09:20:54Z",
   "pages": {
     "120": {
       "content": {
@@ -8076,6 +8076,57 @@
         "rendered": "Cold Moon 🌕❄️"
       }
     },
+    "24670": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-24T11:30:00",
+      "featured_media": 24674,
+      "id": 24670,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪.png",
+      "link": "https://zine.trevorion.io/20261224-1/",
+      "modified_gmt": "2026-12-24T18:27:07",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪-225x150.png",
+      "slug": "20261224-1",
+      "status": "publish",
+      "tags": [
+        12223,
+        12083,
+        12225,
+        12224,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪-960x640.png",
+      "title": {
+        "rendered": "723 Mrs Claus 🤶🍪"
+      }
+    },
+    "24680": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-24T11:31:00",
+      "featured_media": 24681,
+      "id": 24680,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁.png",
+      "link": "https://zine.trevorion.io/20261224-2/",
+      "modified_gmt": "2026-12-24T20:10:29",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁-225x150.png",
+      "slug": "20261224-2",
+      "status": "publish",
+      "tags": [
+        1875,
+        12083,
+        12226,
+        12224,
+        12084,
+        651
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁-960x640.png",
+      "title": {
+        "rendered": "723: Santa Claus 🎅🎁"
+      }
+    },
     "2469": {
       "categories": [
         8
@@ -8098,6 +8149,181 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/267-Lava-Golem-🌋🗿-960x640.png",
       "title": {
         "rendered": "267: Lava Golem 🌋🗿"
+      }
+    },
+    "24693": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-24T20:23:49",
+      "featured_media": 24692,
+      "id": 24693,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here.png",
+      "link": "https://zine.trevorion.io/20261224-cookies-for-santa/",
+      "modified_gmt": "2026-12-24T20:23:49",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here-225x150.png",
+      "slug": "20261224-cookies-for-santa",
+      "status": "publish",
+      "tags": [
+        1842,
+        1875,
+        12223,
+        12166,
+        12227
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here-960x640.png",
+      "title": {
+        "rendered": "Cookies for Santa 🎅🍪"
+      }
+    },
+    "24695": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-25T11:00:00",
+      "featured_media": 24694,
+      "id": 24695,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Empty-Stage.webp",
+      "link": "https://zine.trevorion.io/our-christmas-play-the-curtain-rises-again-%f0%9f%8e%84%f0%9f%8e%ad/",
+      "modified_gmt": "2026-12-25T11:43:12",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Empty-Stage-225x150.webp",
+      "slug": "our-christmas-play-the-curtain-rises-again-%f0%9f%8e%84%f0%9f%8e%ad",
+      "status": "publish",
+      "tags": [
+        1842,
+        12094,
+        12230,
+        12229,
+        12228
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Empty-Stage-960x640.webp",
+      "title": {
+        "rendered": "The Curtain Rises for the Second Part of Our Christmas School Play🎄🎭"
+      }
+    },
+    "24698": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-25T11:00:00",
+      "featured_media": 24699,
+      "id": 24698,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄.png",
+      "link": "https://zine.trevorion.io/20261225-2/",
+      "modified_gmt": "2026-12-25T12:08:38",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄-225x150.png",
+      "slug": "20261225-2",
+      "status": "publish",
+      "tags": [
+        12083,
+        12231,
+        12084,
+        651,
+        12230
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄-960x640.png",
+      "title": {
+        "rendered": "724: Intermission 🎭🎄"
+      }
+    },
+    "24724": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-25T11:30:00",
+      "featured_media": 24725,
+      "id": 24724,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼.png",
+      "link": "https://zine.trevorion.io/20261225-1/",
+      "modified_gmt": "2026-12-25T15:54:49",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-225x150.png",
+      "slug": "20261225-1",
+      "status": "publish",
+      "tags": [
+        1878,
+        12083,
+        12233,
+        12232,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-960x640.png",
+      "title": {
+        "rendered": "724: The Nativity ⭐👼"
+      }
+    },
+    "24730": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-25T19:18:48",
+      "featured_media": 24729,
+      "id": 24730,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Across-the-Christmas-Rift.png",
+      "link": "https://zine.trevorion.io/across-the-christmas-rift/",
+      "modified_gmt": "2026-12-25T19:18:48",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Across-the-Christmas-Rift-225x150.png",
+      "slug": "across-the-christmas-rift",
+      "status": "publish",
+      "tags": [
+        12234,
+        1842,
+        664,
+        12004,
+        11887
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Across-the-Christmas-Rift-960x540.png",
+      "title": {
+        "rendered": "Across the Christmas Rift – A Lysethian Christmas Odyssey"
+      }
+    },
+    "24732": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-25T19:42:15",
+      "featured_media": 24731,
+      "id": 24732,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png",
+      "link": "https://zine.trevorion.io/20261225-christmas-morning/",
+      "modified_gmt": "2026-12-25T20:03:24",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png",
+      "slug": "20261225-christmas-morning",
+      "status": "publish",
+      "tags": [
+        12091,
+        1842,
+        3605,
+        12235,
+        12236
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-960x640.png",
+      "title": {
+        "rendered": "Christmas Morning 🎄🎁"
+      }
+    },
+    "24734": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-25T22:59:00",
+      "featured_media": 24735,
+      "id": 24734,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated.png",
+      "link": "https://zine.trevorion.io/20261225-3/",
+      "modified_gmt": "2026-12-25T23:23:10",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-225x150.png",
+      "slug": "20261225-3",
+      "status": "publish",
+      "tags": [
+        12237,
+        2686,
+        2600,
+        12239,
+        12238
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-960x640.png",
+      "title": {
+        "rendered": "The Unopened Gift🎄🎁"
       }
     },
     "2476": {
@@ -27319,6 +27545,108 @@
       "link": "https://zine.trevorion.io/tag/coldmoon/",
       "name": "ColdMoon",
       "slug": "coldmoon"
+    },
+    "12223": {
+      "id": 12223,
+      "link": "https://zine.trevorion.io/tag/cookies/",
+      "name": "#Cookies",
+      "slug": "cookies"
+    },
+    "12224": {
+      "id": 12224,
+      "link": "https://zine.trevorion.io/tag/presents/",
+      "name": "#Presents",
+      "slug": "presents"
+    },
+    "12225": {
+      "id": 12225,
+      "link": "https://zine.trevorion.io/tag/nataliemiller/",
+      "name": "#NatalieMiller",
+      "slug": "nataliemiller"
+    },
+    "12226": {
+      "id": 12226,
+      "link": "https://zine.trevorion.io/tag/matthewvella/",
+      "name": "#MatthewVella",
+      "slug": "matthewvella"
+    },
+    "12227": {
+      "id": 12227,
+      "link": "https://zine.trevorion.io/tag/santa/",
+      "name": "Santa",
+      "slug": "santa"
+    },
+    "12228": {
+      "id": 12228,
+      "link": "https://zine.trevorion.io/tag/intermission/",
+      "name": "Intermission",
+      "slug": "intermission"
+    },
+    "12229": {
+      "id": 12229,
+      "link": "https://zine.trevorion.io/tag/christmas-traditions/",
+      "name": "Christmas Traditions",
+      "slug": "christmas-traditions"
+    },
+    "12230": {
+      "id": 12230,
+      "link": "https://zine.trevorion.io/tag/stagechange/",
+      "name": "#StageChange",
+      "slug": "stagechange"
+    },
+    "12231": {
+      "id": 12231,
+      "link": "https://zine.trevorion.io/tag/missbennett/",
+      "name": "#MissBennett",
+      "slug": "missbennett"
+    },
+    "12232": {
+      "id": 12232,
+      "link": "https://zine.trevorion.io/tag/noelkhoury/",
+      "name": "#NoelKhoury",
+      "slug": "noelkhoury"
+    },
+    "12233": {
+      "id": 12233,
+      "link": "https://zine.trevorion.io/tag/elenidemetriou/",
+      "name": "#EleniDemetriou",
+      "slug": "elenidemetriou"
+    },
+    "12234": {
+      "id": 12234,
+      "link": "https://zine.trevorion.io/tag/acrossthechristmasrift/",
+      "name": "#AcrossTheChristmasRift",
+      "slug": "acrossthechristmasrift"
+    },
+    "12235": {
+      "id": 12235,
+      "link": "https://zine.trevorion.io/tag/christmas-morning/",
+      "name": "Christmas Morning",
+      "slug": "christmas-morning"
+    },
+    "12236": {
+      "id": 12236,
+      "link": "https://zine.trevorion.io/tag/discord/",
+      "name": "Discord",
+      "slug": "discord"
+    },
+    "12237": {
+      "id": 12237,
+      "link": "https://zine.trevorion.io/tag/christmasshadow/",
+      "name": "#ChristmasShadow",
+      "slug": "christmasshadow"
+    },
+    "12238": {
+      "id": 12238,
+      "link": "https://zine.trevorion.io/tag/unopenedgift/",
+      "name": "#UnopenedGift",
+      "slug": "unopenedgift"
+    },
+    "12239": {
+      "id": 12239,
+      "link": "https://zine.trevorion.io/tag/neglect/",
+      "name": "#Neglect",
+      "slug": "neglect"
     },
     "123": {
       "id": 123,
