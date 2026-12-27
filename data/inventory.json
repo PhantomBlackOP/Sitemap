@@ -423,7 +423,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 34,
+      "count": 45,
       "description": "A collection of original artwork beyond the numbered Dailies, including Specials, Discord art challenges, concept art and creative experiments.",
       "id": 12162,
       "link": "https://zine.trevorion.io/category/gallery/",
@@ -563,7 +563,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 74,
+      "count": 76,
       "description": "Official Zine announcements, creative milestones, monthly artwork retrospectives, original releases, and developments across Trevorion's projects.",
       "id": 137,
       "link": "https://zine.trevorion.io/category/news/",
@@ -983,7 +983,7 @@
           "miscellaneous": ""
         }
       },
-      "count": 718,
+      "count": 725,
       "description": "Daily anime-style images, each one a unique fusion of AI imagination, emotion, and aesthetic craft. From surreal cityscapes and quiet countryside moments to mythic portraits and whimsical creatures, no two days are alike. Every image is a standalone story, designed to evoke curiosity, comfort, or a sense of awe.",
       "id": 8,
       "link": "https://zine.trevorion.io/category/daily/",
@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-26T09:20:54Z",
+  "last_sync": "2026-12-27T09:45:57Z",
   "pages": {
     "120": {
       "content": {
@@ -8324,6 +8324,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-960x640.png",
       "title": {
         "rendered": "The Unopened Gift🎄🎁"
+      }
+    },
+    "24747": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-26T11:30:00",
+      "featured_media": 24748,
+      "id": 24747,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀.png",
+      "link": "https://zine.trevorion.io/20261226-1/",
+      "modified_gmt": "2026-12-26T18:59:19",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-225x150.png",
+      "slug": "20261226-1",
+      "status": "publish",
+      "tags": [
+        1878,
+        12083,
+        3495,
+        12240,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-960x640.png",
+      "title": {
+        "rendered": "725: Christmas Present"
+      }
+    },
+    "24753": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-26T19:04:46",
+      "featured_media": 24752,
+      "id": 24753,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame.png",
+      "link": "https://zine.trevorion.io/20261226-kinara-glow/",
+      "modified_gmt": "2026-12-26T19:04:46",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png",
+      "slug": "20261226-kinara-glow",
+      "status": "publish",
+      "tags": [
+        12091,
+        3605,
+        12236,
+        12242,
+        12241
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-960x640.png",
+      "title": {
+        "rendered": "Kinara Glow 🕯️🌽"
       }
     },
     "2476": {
@@ -27492,6 +27542,18 @@
       "name": "#AmaniMwangi",
       "slug": "amanimwangi"
     },
+    "12212": {
+      "id": 12212,
+      "link": "https://zine.trevorion.io/tag/clockmaker/",
+      "name": "Clockmaker",
+      "slug": "clockmaker"
+    },
+    "12213": {
+      "id": 12213,
+      "link": "https://zine.trevorion.io/tag/pocketwatch/",
+      "name": "PocketWatch",
+      "slug": "pocketwatch"
+    },
     "12214": {
       "id": 12214,
       "link": "https://zine.trevorion.io/tag/pottery/",
@@ -27647,6 +27709,24 @@
       "link": "https://zine.trevorion.io/tag/neglect/",
       "name": "#Neglect",
       "slug": "neglect"
+    },
+    "12240": {
+      "id": 12240,
+      "link": "https://zine.trevorion.io/tag/mayaputri/",
+      "name": "#MayaPutri",
+      "slug": "mayaputri"
+    },
+    "12241": {
+      "id": 12241,
+      "link": "https://zine.trevorion.io/tag/kwanzaa/",
+      "name": "Kwanzaa",
+      "slug": "kwanzaa"
+    },
+    "12242": {
+      "id": 12242,
+      "link": "https://zine.trevorion.io/tag/kinara/",
+      "name": "Kinara",
+      "slug": "kinara"
     },
     "123": {
       "id": 123,
@@ -42954,7 +43034,7 @@
     {
       "category": "Webpage",
       "image": null,
-      "lastmod": "2026-12-10T10:54:22Z",
+      "lastmod": "2026-12-25T08:30:59Z",
       "loc": "https://www.trevorion.io/home",
       "mosaic": null,
       "period": null,
