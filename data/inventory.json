@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-27T09:45:57Z",
+  "last_sync": "2026-12-28T10:45:44Z",
   "pages": {
     "120": {
       "content": {
@@ -8376,6 +8376,31 @@
         "rendered": "Kinara Glow 🕯️🌽"
       }
     },
+    "24755": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-27T11:30:00",
+      "featured_media": 24756,
+      "id": 24755,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄.png",
+      "link": "https://zine.trevorion.io/20261227-1/",
+      "modified_gmt": "2026-12-27T19:43:42",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-225x150.png",
+      "slug": "20261227-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12245,
+        12243,
+        12244,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-960x640.png",
+      "title": {
+        "rendered": "726: Eggnog 🥛🎄"
+      }
+    },
     "2476": {
       "categories": [
         8
@@ -8399,6 +8424,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/268-Lifeguard-🌊☀️-960x640.png",
       "title": {
         "rendered": "268: Lifeguard 🌊☀️"
+      }
+    },
+    "24764": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-27T20:03:03",
+      "featured_media": 24766,
+      "id": 24764,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised.png",
+      "link": "https://zine.trevorion.io/20261227-wrapping-aftermath/",
+      "modified_gmt": "2026-12-27T20:14:49",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-225x150.png",
+      "slug": "20261227-wrapping-aftermath",
+      "status": "publish",
+      "tags": [
+        12091,
+        1842,
+        12204,
+        12236,
+        12246
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-960x640.png",
+      "title": {
+        "rendered": "Wrapping Aftermath 🐈📦"
       }
     },
     "2481": {
@@ -27727,6 +27777,30 @@
       "link": "https://zine.trevorion.io/tag/kinara/",
       "name": "Kinara",
       "slug": "kinara"
+    },
+    "12243": {
+      "id": 12243,
+      "link": "https://zine.trevorion.io/tag/gavintremblay/",
+      "name": "#GavinTremblay",
+      "slug": "gavintremblay"
+    },
+    "12244": {
+      "id": 12244,
+      "link": "https://zine.trevorion.io/tag/nutmeg/",
+      "name": "#Nutmeg",
+      "slug": "nutmeg"
+    },
+    "12245": {
+      "id": 12245,
+      "link": "https://zine.trevorion.io/tag/festivedrink/",
+      "name": "#FestiveDrink",
+      "slug": "festivedrink"
+    },
+    "12246": {
+      "id": 12246,
+      "link": "https://zine.trevorion.io/tag/wrapping-paper/",
+      "name": "Wrapping Paper",
+      "slug": "wrapping-paper"
     },
     "123": {
       "id": 123,
