@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261228-first-picture-show/</loc>
+    <lastmod>2026-12-28T19:53:38Z</lastmod>
+    <meta:title>First Picture Show 🎞️🎥</meta:title>
+    <meta:published>2026-12-28T19:53:38Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AnimeAIArt", "#Cinema", "Discord", "Lumière Brothers", "Paris"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261227-wrapping-aftermath/</loc>
     <lastmod>2026-12-27T20:14:49Z</lastmod>
     <meta:title>Wrapping Aftermath 🐈📦</meta:title>

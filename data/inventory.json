@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-28T10:45:44Z",
+  "last_sync": "2026-12-29T10:21:58Z",
   "pages": {
     "120": {
       "content": {
@@ -8449,6 +8449,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-960x640.png",
       "title": {
         "rendered": "Wrapping Aftermath 🐈📦"
+      }
+    },
+    "24768": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-27T23:30:00",
+      "featured_media": 24771,
+      "id": 24768,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄.png",
+      "link": "https://zine.trevorion.io/20261228-1/",
+      "modified_gmt": "2026-12-28T12:12:10",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-225x150.png",
+      "slug": "20261228-1",
+      "status": "publish",
+      "tags": [
+        12249,
+        12248,
+        12083,
+        12247,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-960x640.png",
+      "title": {
+        "rendered": "727: Gingerbread 🍪🎄"
+      }
+    },
+    "24775": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-28T19:53:38",
+      "featured_media": 24774,
+      "id": 24775,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png",
+      "link": "https://zine.trevorion.io/20261228-first-picture-show/",
+      "modified_gmt": "2026-12-28T19:53:38",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png",
+      "slug": "20261228-first-picture-show",
+      "status": "publish",
+      "tags": [
+        12091,
+        8326,
+        12236,
+        12250,
+        12251
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-960x640.png",
+      "title": {
+        "rendered": "First Picture Show 🎞️🎥"
       }
     },
     "2481": {
@@ -27801,6 +27851,36 @@
       "link": "https://zine.trevorion.io/tag/wrapping-paper/",
       "name": "Wrapping Paper",
       "slug": "wrapping-paper"
+    },
+    "12247": {
+      "id": 12247,
+      "link": "https://zine.trevorion.io/tag/mainguyen/",
+      "name": "#MaiNguyễn",
+      "slug": "mainguyen"
+    },
+    "12248": {
+      "id": 12248,
+      "link": "https://zine.trevorion.io/tag/christmascookie/",
+      "name": "#ChristmasCookie",
+      "slug": "christmascookie"
+    },
+    "12249": {
+      "id": 12249,
+      "link": "https://zine.trevorion.io/tag/candybuttons/",
+      "name": "#CandyButtons",
+      "slug": "candybuttons"
+    },
+    "12250": {
+      "id": 12250,
+      "link": "https://zine.trevorion.io/tag/lumiere-brothers/",
+      "name": "Lumière Brothers",
+      "slug": "lumiere-brothers"
+    },
+    "12251": {
+      "id": 12251,
+      "link": "https://zine.trevorion.io/tag/paris/",
+      "name": "Paris",
+      "slug": "paris"
     },
     "123": {
       "id": 123,
