@@ -1,12 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261229-augmented-reality-art/</loc>
+    <lastmod>2026-12-29T20:21:10Z</lastmod>
+    <meta:title>Augmented Reality Art 🏛️📱</meta:title>
+    <meta:published>2026-12-29T20:21:10Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AncientRome", "#AnimeAIArt", "#Archaeology", "#AugmentedReality", "#Discord"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261228-first-picture-show/</loc>
     <lastmod>2026-12-28T19:53:38Z</lastmod>
     <meta:title>First Picture Show 🎞️🎥</meta:title>
     <meta:published>2026-12-28T19:53:38Z</meta:published>
     <meta:category>Gallery</meta:category>
-    <meta:tags>["#AnimeAIArt", "#Cinema", "Discord", "Lumière Brothers", "Paris"]</meta:tags>
+    <meta:tags>["#AnimeAIArt", "#Cinema", "#Discord", "Lumière Brothers", "Paris"]</meta:tags>
     <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png</meta:og_image>
     <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-960x640.png</meta:thumbnail_image>
     <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png</meta:mosaic_image>
@@ -20,7 +34,7 @@
     <meta:title>Wrapping Aftermath 🐈📦</meta:title>
     <meta:published>2026-12-27T20:03:03Z</meta:published>
     <meta:category>Gallery</meta:category>
-    <meta:tags>["#AnimeAIArt", "#Christmas", "Cat", "Discord", "Wrapping Paper"]</meta:tags>
+    <meta:tags>["#AnimeAIArt", "#Christmas", "Cat", "#Discord", "Wrapping Paper"]</meta:tags>
     <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised.png</meta:og_image>
     <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-960x640.png</meta:thumbnail_image>
     <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-225x150.png</meta:mosaic_image>
@@ -34,7 +48,7 @@
     <meta:title>Kinara Glow 🕯️🌽</meta:title>
     <meta:published>2026-12-26T19:04:46Z</meta:published>
     <meta:category>Gallery</meta:category>
-    <meta:tags>["#AnimeAIArt", "#Family", "Discord", "Kinara", "Kwanzaa"]</meta:tags>
+    <meta:tags>["#AnimeAIArt", "#Family", "#Discord", "Kinara", "Kwanzaa"]</meta:tags>
     <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame.png</meta:og_image>
     <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-960x640.png</meta:thumbnail_image>
     <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png</meta:mosaic_image>
@@ -62,7 +76,7 @@
     <meta:title>Christmas Morning 🎄🎁</meta:title>
     <meta:published>2026-12-25T19:42:15Z</meta:published>
     <meta:category>Gallery</meta:category>
-    <meta:tags>["#AnimeAIArt", "#Christmas", "#Family", "Christmas Morning", "Discord"]</meta:tags>
+    <meta:tags>["#AnimeAIArt", "#Christmas", "#Family", "Christmas Morning", "#Discord"]</meta:tags>
     <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png</meta:og_image>
     <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-960x640.png</meta:thumbnail_image>
     <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png</meta:mosaic_image>

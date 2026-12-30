@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-29T10:21:58Z",
+  "last_sync": "2026-12-30T10:13:05Z",
   "pages": {
     "120": {
       "content": {
@@ -8499,6 +8499,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-960x640.png",
       "title": {
         "rendered": "First Picture Show 🎞️🎥"
+      }
+    },
+    "24777": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-29T11:30:00",
+      "featured_media": 24778,
+      "id": 24777,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨.png",
+      "link": "https://zine.trevorion.io/20261229-1/",
+      "modified_gmt": "2026-12-29T20:07:23",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-225x150.png",
+      "slug": "20261229-1",
+      "status": "publish",
+      "tags": [
+        12253,
+        12083,
+        12254,
+        12252,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-960x640.png",
+      "title": {
+        "rendered": "728: Christmas Bauble 🪩✨"
+      }
+    },
+    "24782": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-29T20:21:10",
+      "featured_media": 24781,
+      "id": 24782,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past.png",
+      "link": "https://zine.trevorion.io/20261229-augmented-reality-art/",
+      "modified_gmt": "2026-12-29T20:21:10",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-225x150.png",
+      "slug": "20261229-augmented-reality-art",
+      "status": "publish",
+      "tags": [
+        3458,
+        12091,
+        2379,
+        12255,
+        12236
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-960x640.png",
+      "title": {
+        "rendered": "Augmented Reality Art 🏛️📱"
       }
     },
     "2481": {
@@ -27789,7 +27839,7 @@
     "12236": {
       "id": 12236,
       "link": "https://zine.trevorion.io/tag/discord/",
-      "name": "Discord",
+      "name": "#Discord",
       "slug": "discord"
     },
     "12237": {
@@ -27881,6 +27931,30 @@
       "link": "https://zine.trevorion.io/tag/paris/",
       "name": "Paris",
       "slug": "paris"
+    },
+    "12252": {
+      "id": 12252,
+      "link": "https://zine.trevorion.io/tag/kofimensah/",
+      "name": "#KofiMensah",
+      "slug": "kofimensah"
+    },
+    "12253": {
+      "id": 12253,
+      "link": "https://zine.trevorion.io/tag/christmasornament/",
+      "name": "#ChristmasOrnament",
+      "slug": "christmasornament"
+    },
+    "12254": {
+      "id": 12254,
+      "link": "https://zine.trevorion.io/tag/goldenstars/",
+      "name": "#GoldenStars",
+      "slug": "goldenstars"
+    },
+    "12255": {
+      "id": 12255,
+      "link": "https://zine.trevorion.io/tag/augmented-reality/",
+      "name": "#AugmentedReality",
+      "slug": "augmented-reality"
     },
     "123": {
       "id": 123,
