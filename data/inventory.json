@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-31T10:05:31Z",
+  "last_sync": "2026-12-31T15:41:46Z",
   "pages": {
     "120": {
       "content": {
@@ -8599,6 +8599,31 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-960x640.png",
       "title": {
         "rendered": "Aurora Curtain 🦊🌌"
+      }
+    },
+    "24792": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-31T11:30:00",
+      "featured_media": 24793,
+      "id": 24792,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟.png",
+      "link": "https://zine.trevorion.io/20261231-1/",
+      "modified_gmt": "2026-12-31T15:27:29",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-225x150.png",
+      "slug": "20261231-1",
+      "status": "publish",
+      "tags": [
+        12083,
+        12262,
+        12084,
+        12263,
+        12264
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-960x640.png",
+      "title": {
+        "rendered": "730: Christmas Star 🪄🌟"
       }
     },
     "2481": {
@@ -28035,6 +28060,24 @@
       "link": "https://zine.trevorion.io/tag/frozenlake/",
       "name": "#FrozenLake",
       "slug": "frozenlake"
+    },
+    "12262": {
+      "id": 12262,
+      "link": "https://zine.trevorion.io/tag/goldenwand/",
+      "name": "#GoldenWand",
+      "slug": "goldenwand"
+    },
+    "12263": {
+      "id": 12263,
+      "link": "https://zine.trevorion.io/tag/starofbethlehem/",
+      "name": "#StarOfBethlehem",
+      "slug": "starofbethlehem"
+    },
+    "12264": {
+      "id": 12264,
+      "link": "https://zine.trevorion.io/tag/stellapapadopoulos/",
+      "name": "#StellaPapadopoulos",
+      "slug": "stellapapadopoulos"
     },
     "123": {
       "id": 123,
