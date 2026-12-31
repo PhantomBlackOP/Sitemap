@@ -1,6 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/20261230-aurora-curtain/</loc>
+    <lastmod>2026-12-30T18:07:17Z</lastmod>
+    <meta:title>Aurora Curtain 🦊🌌</meta:title>
+    <meta:published>2026-12-30T18:07:17Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AnimeAIArt", "#Aurora", "#Discord", "#FrozenLake", "#RedFox"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/20261229-augmented-reality-art/</loc>
     <lastmod>2026-12-29T20:21:10Z</lastmod>
     <meta:title>Augmented Reality Art 🏛️📱</meta:title>

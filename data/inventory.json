@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-30T10:13:05Z",
+  "last_sync": "2026-12-31T10:05:31Z",
   "pages": {
     "120": {
       "content": {
@@ -8549,6 +8549,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-960x640.png",
       "title": {
         "rendered": "Augmented Reality Art 🏛️📱"
+      }
+    },
+    "24784": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2026-12-30T11:30:00",
+      "featured_media": 24785,
+      "id": 24784,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈.png",
+      "link": "https://zine.trevorion.io/20261230-1/",
+      "modified_gmt": "2026-12-30T12:00:22",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈-225x150.png",
+      "slug": "20261230-1",
+      "status": "publish",
+      "tags": [
+        12258,
+        12083,
+        12259,
+        12257,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈-960x640.png",
+      "title": {
+        "rendered": "729: Lollipop 🍭🌈"
+      }
+    },
+    "24790": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-30T18:07:17",
+      "featured_media": 24789,
+      "id": 24790,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws.png",
+      "link": "https://zine.trevorion.io/20261230-aurora-curtain/",
+      "modified_gmt": "2026-12-30T18:07:17",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-225x150.png",
+      "slug": "20261230-aurora-curtain",
+      "status": "publish",
+      "tags": [
+        12091,
+        117,
+        12236,
+        12261,
+        12260
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-960x640.png",
+      "title": {
+        "rendered": "Aurora Curtain 🦊🌌"
       }
     },
     "2481": {
@@ -27955,6 +28005,36 @@
       "link": "https://zine.trevorion.io/tag/augmented-reality/",
       "name": "#AugmentedReality",
       "slug": "augmented-reality"
+    },
+    "12257": {
+      "id": 12257,
+      "link": "https://zine.trevorion.io/tag/rainbowswirl/",
+      "name": "#RainbowSwirl",
+      "slug": "rainbowswirl"
+    },
+    "12258": {
+      "id": 12258,
+      "link": "https://zine.trevorion.io/tag/christmascandy/",
+      "name": "#ChristmasCandy",
+      "slug": "christmascandy"
+    },
+    "12259": {
+      "id": 12259,
+      "link": "https://zine.trevorion.io/tag/oksanakovalenko/",
+      "name": "#OksanaKovalenko",
+      "slug": "oksanakovalenko"
+    },
+    "12260": {
+      "id": 12260,
+      "link": "https://zine.trevorion.io/tag/redfox/",
+      "name": "#RedFox",
+      "slug": "redfox"
+    },
+    "12261": {
+      "id": 12261,
+      "link": "https://zine.trevorion.io/tag/frozenlake/",
+      "name": "#FrozenLake",
+      "slug": "frozenlake"
     },
     "123": {
       "id": 123,
