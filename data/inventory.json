@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2026-12-31T15:41:46Z",
+  "last_sync": "2027-01-01T10:36:37Z",
   "pages": {
     "120": {
       "content": {
@@ -8624,6 +8624,81 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-960x640.png",
       "title": {
         "rendered": "730: Christmas Star 🪄🌟"
+      }
+    },
+    "24796": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-31T16:09:45",
+      "featured_media": 24793,
+      "id": 24796,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟.png",
+      "link": "https://zine.trevorion.io/zine-monthly-review-december-2026/",
+      "modified_gmt": "2026-12-31T16:09:47",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-225x150.png",
+      "slug": "zine-monthly-review-december-2026",
+      "status": "publish",
+      "tags": [
+        12093,
+        11830,
+        12265,
+        11829,
+        11887
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-960x640.png",
+      "title": {
+        "rendered": "Zine Monthly Review &#8211; December 2026"
+      }
+    },
+    "24802": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2026-12-31T17:23:57",
+      "featured_media": 24801,
+      "id": 24802,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261231-one-second-to-forever.png",
+      "link": "https://zine.trevorion.io/20261231-countdown-toast/",
+      "modified_gmt": "2026-12-31T17:25:47",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261231-one-second-to-forever-225x150.png",
+      "slug": "20261231-countdown-toast",
+      "status": "publish",
+      "tags": [
+        12091,
+        12267,
+        12268,
+        12236,
+        12266
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/20261231-one-second-to-forever-960x640.png",
+      "title": {
+        "rendered": "Countdown Toast 🥂🎉"
+      }
+    },
+    "24805": {
+      "categories": [
+        137
+      ],
+      "date_gmt": "2026-12-31T23:27:34",
+      "featured_media": 24808,
+      "id": 24805,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square.png",
+      "link": "https://zine.trevorion.io/welcome-2027/",
+      "modified_gmt": "2026-12-31T23:46:21",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square-225x150.png",
+      "slug": "welcome-2027",
+      "status": "publish",
+      "tags": [
+        1901,
+        1905,
+        925,
+        12266,
+        3036
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square-960x640.png",
+      "title": {
+        "rendered": "Welcome, 2027!"
       }
     },
     "2481": {
@@ -28078,6 +28153,30 @@
       "link": "https://zine.trevorion.io/tag/stellapapadopoulos/",
       "name": "#StellaPapadopoulos",
       "slug": "stellapapadopoulos"
+    },
+    "12265": {
+      "id": 12265,
+      "link": "https://zine.trevorion.io/tag/december2026/",
+      "name": "#December2026",
+      "slug": "december2026"
+    },
+    "12266": {
+      "id": 12266,
+      "link": "https://zine.trevorion.io/tag/newyearseve/",
+      "name": "#NewYearsEve",
+      "slug": "newyearseve"
+    },
+    "12267": {
+      "id": 12267,
+      "link": "https://zine.trevorion.io/tag/champagne/",
+      "name": "#Champagne",
+      "slug": "champagne"
+    },
+    "12268": {
+      "id": 12268,
+      "link": "https://zine.trevorion.io/tag/countdown/",
+      "name": "#Countdown",
+      "slug": "countdown"
     },
     "123": {
       "id": 123,

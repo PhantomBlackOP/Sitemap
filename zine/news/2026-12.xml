@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://zine.trevorion.io/welcome-2027/</loc>
+    <lastmod>2026-12-31T23:46:21Z</lastmod>
+    <meta:title>Welcome, 2027!</meta:title>
+    <meta:published>2026-12-31T23:27:34Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#Celebration", "#HappyNewYear", "#Malta", "#NewYearsEve", "#Valletta"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2027/01/Welcome-2027-St-Georges-Square.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zine.trevorion.io/zine-monthly-review-december-2026/</loc>
+    <lastmod>2026-12-31T16:09:47Z</lastmod>
+    <meta:title>Zine Monthly Review – December 2026</meta:title>
+    <meta:published>2026-12-31T16:09:45Z</meta:published>
+    <meta:category>News</meta:category>
+    <meta:tags>["#ChristmasPlay", "#DailyAnimeArt", "#December2026", "#MonthlyReview", "#TheRiftwalkers"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://zine.trevorion.io/across-the-christmas-rift/</loc>
     <lastmod>2026-12-25T19:18:48Z</lastmod>
     <meta:title>Across the Christmas Rift – A Lysethian Christmas Odyssey</meta:title>
