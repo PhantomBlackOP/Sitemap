@@ -22,7 +22,7 @@
   </sitemap>
   <sitemap>
     <loc>https://sitemap.trevorion.io/zine/explore.xml</loc>
-    <lastmod>2026-12-31T23:46:21Z</lastmod>
+    <lastmod>2027-01-01T20:09:22Z</lastmod>
     <meta:title>Explore</meta:title>
     <meta:section>zine</meta:section>
   </sitemap>
@@ -40,13 +40,13 @@
   </sitemap>
   <sitemap>
     <loc>https://sitemap.trevorion.io/zine/archive.xml</loc>
-    <lastmod>2026-12-31T15:27:29Z</lastmod>
+    <lastmod>2027-01-01T19:53:18Z</lastmod>
     <meta:title>Archive</meta:title>
     <meta:section>zine</meta:section>
   </sitemap>
   <sitemap>
     <loc>https://sitemap.trevorion.io/zine/gallery.xml</loc>
-    <lastmod>2026-12-31T17:25:47Z</lastmod>
+    <lastmod>2027-01-01T20:09:22Z</lastmod>
     <meta:title>Gallery</meta:title>
     <meta:section>zine</meta:section>
   </sitemap>

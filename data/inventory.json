@@ -1134,7 +1134,7 @@
       "taxonomy": "category"
     }
   },
-  "last_sync": "2027-01-01T10:36:37Z",
+  "last_sync": "2027-01-02T09:50:53Z",
   "pages": {
     "120": {
       "content": {
@@ -8723,6 +8723,56 @@
       "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2025/09/269-The-Chimney-Sweeper-👣🔥-960x640.png",
       "title": {
         "rendered": "269: The Chimney Sweeper 👣🔥"
+      }
+    },
+    "24812": {
+      "categories": [
+        8
+      ],
+      "date_gmt": "2027-01-01T11:30:00",
+      "featured_media": 24813,
+      "id": 24812,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/731-Champagne-Flute-🍾🥂.png",
+      "link": "https://zine.trevorion.io/20270101-1/",
+      "modified_gmt": "2027-01-01T19:53:18",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/731-Champagne-Flute-🍾🥂-225x150.png",
+      "slug": "20270101-1",
+      "status": "publish",
+      "tags": [
+        12270,
+        12083,
+        1905,
+        12269,
+        12084
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/731-Champagne-Flute-🍾🥂-960x640.png",
+      "title": {
+        "rendered": "731: Champagne Flute 🍾🥂"
+      }
+    },
+    "24817": {
+      "categories": [
+        12162
+      ],
+      "date_gmt": "2027-01-01T20:09:22",
+      "featured_media": 24816,
+      "id": 24817,
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it.png",
+      "link": "https://zine.trevorion.io/20270101-first-sunrise/",
+      "modified_gmt": "2027-01-01T20:09:22",
+      "mosaic_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it-225x150.png",
+      "slug": "20270101-first-sunrise",
+      "status": "publish",
+      "tags": [
+        12091,
+        12236,
+        3948,
+        1905,
+        640
+      ],
+      "thumbnail_url": "https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it-960x640.png",
+      "title": {
+        "rendered": "First Sunrise 🌅☕"
       }
     },
     "2485": {
@@ -28177,6 +28227,18 @@
       "link": "https://zine.trevorion.io/tag/countdown/",
       "name": "#Countdown",
       "slug": "countdown"
+    },
+    "12269": {
+      "id": 12269,
+      "link": "https://zine.trevorion.io/tag/julesdubois/",
+      "name": "#JulesDubois",
+      "slug": "julesdubois"
+    },
+    "12270": {
+      "id": 12270,
+      "link": "https://zine.trevorion.io/tag/bubbly/",
+      "name": "#Bubbly",
+      "slug": "bubbly"
     },
     "123": {
       "id": 123,

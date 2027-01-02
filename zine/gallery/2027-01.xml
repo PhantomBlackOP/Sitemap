@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:meta="https://sitemap.trevorion.io/ns/meta" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zine.trevorion.io/20270101-first-sunrise/</loc>
+    <lastmod>2027-01-01T20:09:22Z</lastmod>
+    <meta:title>First Sunrise 🌅☕</meta:title>
+    <meta:published>2027-01-01T20:09:22Z</meta:published>
+    <meta:category>Gallery</meta:category>
+    <meta:tags>["#AnimeAIArt", "#Discord", "#Friends", "#HappyNewYear", "#Sunrise"]</meta:tags>
+    <meta:og_image>https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it.png</meta:og_image>
+    <meta:thumbnail_image>https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it-960x640.png</meta:thumbnail_image>
+    <meta:mosaic_image>https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it-225x150.png</meta:mosaic_image>
+    <image:image>
+      <image:loc>https://zine.trevorion.io/wp-content/uploads/2027/01/20270101-youre-going-to-miss-it.png</image:loc>
+    </image:image>
+  </url>
+</urlset>
